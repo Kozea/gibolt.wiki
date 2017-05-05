@@ -45,7 +45,26 @@ _List all issues for Kozea assigned to the authenticated user:_
 
 
 ```json
-"labels": [
+[
+  {
+    "url": "https://api.github.com/repos/Kozea/gibolt/issues/44",
+    "repository_url": "https://api.github.com/repos/Kozea/gibolt",
+    "labels_url": "https://api.github.com/repos/Kozea/gibolt/issues/44/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Kozea/gibolt/issues/44/comments",
+    "html_url": "https://github.com/Kozea/gibolt/issues/44",
+    "id": 211734332,
+    "number": 44,
+    "title": "L'API est codée",
+    "body": ""
+    "user": {
+      "login": "liZe",
+      "id": 952243,
+      "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+      "url": "https://api.github.com/users/liZe",
+      "html_url": "https://github.com/liZe",
+      "type": "User"
+    },
+    "labels": [
       {
         "id": 514462113,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
@@ -61,6 +80,102 @@ _List all issues for Kozea assigned to the authenticated user:_
         "default": false
       }
     ],
+    "state": "open",
+    "locked": false,
+    "assignee": {
+      "login": "Romlie",
+      "id": 25310926,
+      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+      "url": "https://api.github.com/users/Romlie",
+      "html_url": "https://github.com/Romlie",
+      "type": "User"
+
+    },
+    "assignees": [
+      {
+        "login": "Romlie",
+        "id": 25310926,
+        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+        "url": "https://api.github.com/users/Romlie",
+        "html_url": "https://github.com/Romlie",
+        "type": "User"
+      },
+      {
+        "login": "Maellepnt",
+        "id": 27198899,
+        "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
+        "url": "https://api.github.com/users/Maellepnt",
+        "html_url": "https://github.com/Maellepnt",
+        "type": "User"
+      }
+    ],
+    "milestone": {
+      "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+      "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
+      "id": 2238860,
+      "number": 5,
+      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "description": "",
+      "open_issues": 8,
+      "closed_issues": 2,
+      "state": "open",
+      "created_at": "2017-01-09T21:47:57Z",
+      "updated_at": "2017-03-27T15:46:56Z",
+      "due_on": "2017-04-30T07:00:00Z",
+      "closed_at": null
+    },
+    "comments": 0,
+    "created_at": "2017-03-03T16:22:23Z",
+    "updated_at": "2017-05-02T11:50:17Z",
+    "closed_at": null,
+    "repository": {
+      "id": 33362563,
+      "name": "gibolt",
+      "full_name": "Kozea/gibolt",
+      "private": false,
+      "html_url": "https://github.com/Kozea/gibolt",
+      "description": "Git for Usain Bolt",
+      "url": "https://api.github.com/repos/Kozea/gibolt",
+      "collaborators_url": "https://api.github.com/repos/Kozea/gibolt/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/Kozea/gibolt/teams",
+      "hooks_url": "https://api.github.com/repos/Kozea/gibolt/hooks",
+      "issue_events_url": "https://api.github.com/repos/Kozea/gibolt/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/Kozea/gibolt/events",
+      "assignees_url": "https://api.github.com/repos/Kozea/gibolt/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/Kozea/gibolt/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/Kozea/gibolt/tags",
+      "blobs_url": "https://api.github.com/repos/Kozea/gibolt/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/Kozea/gibolt/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Kozea/gibolt/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/Kozea/gibolt/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/Kozea/gibolt/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/Kozea/gibolt/languages",
+      "stargazers_url": "https://api.github.com/repos/Kozea/gibolt/stargazers",
+      "contributors_url": "https://api.github.com/repos/Kozea/gibolt/contributors",
+      "subscribers_url": "https://api.github.com/repos/Kozea/gibolt/subscribers",
+      "subscription_url": "https://api.github.com/repos/Kozea/gibolt/subscription",
+      "commits_url": "https://api.github.com/repos/Kozea/gibolt/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/Kozea/gibolt/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/Kozea/gibolt/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/Kozea/gibolt/issues/comments{/number}",
+      "issues_url": "https://api.github.com/repos/Kozea/gibolt/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/Kozea/gibolt/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/Kozea/gibolt/milestones{/number}",
+      "labels_url": "https://api.github.com/repos/Kozea/gibolt/labels{/name}",
+      "created_at": "2015-04-03T12:38:03Z",
+      "updated_at": "2016-11-22T09:56:25Z",
+      "pushed_at": "2017-03-24T17:28:41Z",
+      "homepage": null,
+      "size": 489,
+      "language": "JavaScript",
+      "has_issues": true,
+      "open_issues_count": 9,
+      "open_issues": 9,
+    },
+  },
+]
+
 
 ```
 ***
