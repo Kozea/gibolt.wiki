@@ -7,15 +7,15 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ## Summary
-* Issues
-* Assignees
-* Comments
-* Labels
-* Milestones
-* Organization
-* Repositories
-* Collaborators
-* Search
+* ### Issues
+* ### Assignees
+* ### Comments
+* ### Labels
+* ### Milestones
+* ### Organization
+* ### Repositories
+* ### Collaborators
+* ### Search
 
 ![get](https://i.imgur.com/19sGqFi.png)
 ![put](https://i.imgur.com/LrJWD3J.png)
