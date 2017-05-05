@@ -56,7 +56,7 @@ _List all issues for Kozea assigned to the authenticated user:_
     "id": 211734332,
     "number": 44,
     "title": "L'API est codée",
-    "body": ""
+    "body": "",
     "user": {
       "login": "liZe",
       "id": 952243,
@@ -214,7 +214,7 @@ _List all issues for a repository from Kozea:_
     "id": 217262486,
     "number": 46,
     "title": "Les wireframes de la gestion des tickets sont dessinés",
-    "body": ""
+    "body": "",
     "user": {
       "login": "hugobernard",
       "id": 20473458,
