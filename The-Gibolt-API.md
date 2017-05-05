@@ -33,7 +33,7 @@ _List all tickets for Kozea :_
 
 `/tickets`
 
-#### Parameters 
+##### Parameters 
 
 
 | Name  | Type | Description |
@@ -47,7 +47,7 @@ _List all tickets for Kozea :_
 | since | string  | Only issues updated at or after this time are returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 | repo | string  | A list of comma separated repo names. Example: gibolt, hydra  |
 
-#### Response 
+##### Response 
 
 ```json
 [
