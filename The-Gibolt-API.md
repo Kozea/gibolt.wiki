@@ -160,6 +160,17 @@ _List all tickets for Kozea :_
 ***
 ***
 ### Assignees
+#### Assignees - List assignees 
+![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
+![post](https://i.imgur.com/NtGNajW.png)
+
+_List all assignees for Kozea :_
+
+`/assignees`
+
+#### Parameters 
+
 ***
 ***
 ### Comments
