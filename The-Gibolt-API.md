@@ -29,7 +29,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 #### Tickets - List Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all tickets for Kozea assigned to the authenticated user:_
+_List all tickets for Kozea :_
 
 `/tickets`
 
@@ -40,8 +40,12 @@ _List all tickets for Kozea assigned to the authenticated user:_
 | ------------- | ------------- | ------------- |
 | filter | string  | Indicates which sorts of issues to return. Can be one of: <ul><li>`assigned`: Issues assigned to you</li><li>`created`: Issues created by you</li><li>`all`: All issues the authenticated user can see, regardless of participation or creation</li></ul>Default: `assigned`| See the list | from the first column |
 | state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` |
+| creator | string | The user that created the issue |
+| mentioned | string | A user that's mentioned in the issue |
 | labels | string  | A list of comma separated label names. Example: Urgent, Dévops |
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
+| since | string  | Only issues updated at or after this time are returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
+| repo | string  | A list of comma separated repo names. Example: gibolt, hydra  |
 
 #### Response 
 
@@ -118,8 +122,6 @@ _List all tickets for Kozea assigned to the authenticated user:_
       "number": 5,
       "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
       "description": "",
-      "open_issues": 8,
-      "closed_issues": 2,
       "state": "open",
       "created_at": "2017-01-09T21:47:57Z",
       "updated_at": "2017-03-27T15:46:56Z",
@@ -138,32 +140,6 @@ _List all tickets for Kozea assigned to the authenticated user:_
       "html_url": "https://github.com/Kozea/gibolt",
       "description": "Git for Usain Bolt",
       "url": "https://api.github.com/repos/Kozea/gibolt",
-      "collaborators_url": "https://api.github.com/repos/Kozea/gibolt/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/Kozea/gibolt/teams",
-      "hooks_url": "https://api.github.com/repos/Kozea/gibolt/hooks",
-      "issue_events_url": "https://api.github.com/repos/Kozea/gibolt/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/Kozea/gibolt/events",
-      "assignees_url": "https://api.github.com/repos/Kozea/gibolt/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/Kozea/gibolt/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/Kozea/gibolt/tags",
-      "blobs_url": "https://api.github.com/repos/Kozea/gibolt/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/Kozea/gibolt/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/Kozea/gibolt/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/Kozea/gibolt/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/Kozea/gibolt/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/Kozea/gibolt/languages",
-      "stargazers_url": "https://api.github.com/repos/Kozea/gibolt/stargazers",
-      "contributors_url": "https://api.github.com/repos/Kozea/gibolt/contributors",
-      "subscribers_url": "https://api.github.com/repos/Kozea/gibolt/subscribers",
-      "subscription_url": "https://api.github.com/repos/Kozea/gibolt/subscription",
-      "commits_url": "https://api.github.com/repos/Kozea/gibolt/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/Kozea/gibolt/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/Kozea/gibolt/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/Kozea/gibolt/issues/comments{/number}",
-      "issues_url": "https://api.github.com/repos/Kozea/gibolt/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/Kozea/gibolt/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/Kozea/gibolt/milestones{/number}",
-      "labels_url": "https://api.github.com/repos/Kozea/gibolt/labels{/name}",
       "created_at": "2015-04-03T12:38:03Z",
       "updated_at": "2016-11-22T09:56:25Z",
       "pushed_at": "2017-03-24T17:28:41Z",
