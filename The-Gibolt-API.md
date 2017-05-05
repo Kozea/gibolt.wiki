@@ -201,8 +201,111 @@ _List all issues for a repository from Kozea:_
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 | since | string  | Only issues updated at or after this time are returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 
-#### Parameters 
+#### Response
 
+[```json
+[
+  {
+    "url": "https://api.github.com/repos/Kozea/gibolt/issues/46",
+    "repository_url": "https://api.github.com/repos/Kozea/gibolt",
+    "labels_url": "https://api.github.com/repos/Kozea/gibolt/issues/46/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Kozea/gibolt/issues/46/comments",
+    "html_url": "https://github.com/Kozea/gibolt/issues/46",
+    "id": 217262486,
+    "number": 46,
+    "title": "Les wireframes de la gestion des tickets sont dessinés",
+    "body": ""
+    "user": {
+      "login": "hugobernard",
+      "id": 20473458,
+      "avatar_url": "https://avatars1.githubusercontent.com/u/20473458?v=3",
+      "url": "https://api.github.com/users/hugobernard",
+      "html_url": "https://github.com/hugobernard",
+      "type": "User"
+    },
+    "labels": [
+      {
+        "id": 514462113,
+        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+        "name": "Bientôt",
+        "color": "f1c40f",
+        "default": false
+      },
+      {
+        "id": 514462139,
+        "url": "https://api.github.com/repos/Kozea/gibolt/labels/D%C3%A9vops",
+        "name": "Dévops",
+        "color": "6e6186",
+        "default": false
+      },
+      {
+        "id": 514462136,
+        "url": "https://api.github.com/repos/Kozea/gibolt/labels/En%20cours",
+        "name": "En cours",
+        "color": "2980b9",
+        "default": false
+      },
+      {
+        "id": 514462149,
+        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Vu",
+        "name": "Vu",
+        "color": "b7b7b7",
+        "default": false
+      }
+    ],
+    "state": "open",
+    "locked": false,
+    "assignee": {
+      "login": "hugobernard",
+      "id": 20473458,
+      "avatar_url": "https://avatars1.githubusercontent.com/u/20473458?v=3",
+      "url": "https://api.github.com/users/hugobernard",
+      "html_url": "https://github.com/hugobernard",
+      "type": "User"
+    },
+    "assignees": [
+      {
+        "login": "hugobernard",
+        "id": 20473458,
+        "avatar_url": "https://avatars1.githubusercontent.com/u/20473458?v=3",
+        "url": "https://api.github.com/users/hugobernard",
+        "html_url": "https://github.com/hugobernard",
+        "type": "User"
+      }
+    ],
+    "milestone": {
+      "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+      "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
+      "id": 2238860,
+      "number": 5,
+      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "description": "",
+      "creator": {
+        "login": "liZe",
+        "id": 952243,
+        "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+        "url": "https://api.github.com/users/liZe",
+        "html_url": "https://github.com/liZe",
+        "type": "User"
+      },
+      "open_issues": 8,
+      "closed_issues": 2,
+      "state": "open",
+      "created_at": "2017-01-09T21:47:57Z",
+      "updated_at": "2017-03-27T15:46:56Z",
+      "due_on": "2017-04-30T07:00:00Z",
+      "closed_at": null
+    },
+    "comments": 0,
+    "created_at": "2017-03-27T14:22:51Z",
+    "updated_at": "2017-03-28T12:54:31Z",
+    "closed_at": null,
+    "body": ""
+  },
+]
+
+```
 
 ***
 ***
