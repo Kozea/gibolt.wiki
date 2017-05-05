@@ -153,8 +153,15 @@ _List all tickets for Kozea :_
   },
 ]
 
-
 ```
+***
+#### Tickets - Create Ticket
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a ticket :_
+
+`/tickets`
+
 
 ***
 ***
