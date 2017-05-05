@@ -203,7 +203,7 @@ _List all issues for a repository from Kozea:_
 
 #### Response
 
-[```json
+```json
 [
   {
     "url": "https://api.github.com/repos/Kozea/gibolt/issues/46",
