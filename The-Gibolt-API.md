@@ -179,6 +179,9 @@ _List all issues for Kozea assigned to the authenticated user:_
 
 ```
 ***
+#### Issues - List Issues for a Repository 
+![get](https://i.imgur.com/19sGqFi.png)
+***
 ***
 ### Assignees
 ***
