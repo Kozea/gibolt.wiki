@@ -200,6 +200,10 @@ _List all issues for a repository from Kozea:_
 | labels | string  | A list of comma separated label names. Example: Urgent, Dévops |
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 | since | string  | Only issues updated at or after this time are returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
+
+#### Parameters 
+
+
 ***
 ***
 ### Assignees
