@@ -40,7 +40,7 @@ _List all issues for Kozea assigned to the authenticated user:_
 | ------------- | ------------- | ------------- |
 | filter | string  | Indicates which sorts of issues to return. Can be one of: <ul><li>`assigned`: Issues assigned to you</li><li>`created`: Issues created by you</li><li>`all`: All issues the authenticated user can see, regardless of participation or creation</li></ul>Default: `assigned`| See the list | from the first column |
 | state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` |
-| labels | string  | A list of comma separated label names. Example: Urgent,Dévops |
+| labels | string  | A list of comma separated label names. Example: Urgent, Dévops |
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 
 
@@ -191,10 +191,14 @@ _List all issues for Kozea assigned to the authenticated user:_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| filter | string  | Indicates which sorts of issues to return. Can be one of: <ul><li>`assigned`: Issues assigned to you</li><li>`created`: Issues created by you</li><li>`all`: All issues the authenticated user can see, regardless of participation or creation</li></ul>Default: `assigned`| See the list | from the first column |
+| milestone | integer or string  | If an `integer` is passed, it should refer to a milestone by its `number` field. If the string `*` is passed, issues with any milestone are accepted. If the string `none` is passed, issues without milestones are returned |
 | state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` |
-| labels | string  | A list of comma separated label names. Example: Urgent,Dévops |
+| assignee | string | Can be the name of a user. Pass in `none` for issues with no assigned user, and `*` for issues assigned to any user |
+| creator | string | The user that created the issue |
+| mentioned | string | A user that's mentioned in the issue |
+| labels | string  | A list of comma separated label names. Example: Urgent, Dévops |
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
+| since | string  | Only issues updated at or after this time are returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 ***
 ***
 ### Assignees
