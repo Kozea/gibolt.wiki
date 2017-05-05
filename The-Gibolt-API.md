@@ -181,7 +181,20 @@ _List all issues for Kozea assigned to the authenticated user:_
 ***
 #### Issues - List Issues for a Repository 
 ![get](https://i.imgur.com/19sGqFi.png)
+
 _List all issues for Kozea assigned to the authenticated user:_
+
+`/repo/:repo/tickets`
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| filter | string  | Indicates which sorts of issues to return. Can be one of: <ul><li>`assigned`: Issues assigned to you</li><li>`created`: Issues created by you</li><li>`all`: All issues the authenticated user can see, regardless of participation or creation</li></ul>Default: `assigned`| See the list | from the first column |
+| state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` |
+| labels | string  | A list of comma separated label names. Example: Urgent,Dévops |
+| sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 ***
 ***
 ### Assignees
