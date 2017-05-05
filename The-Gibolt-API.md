@@ -43,6 +43,7 @@ _List all issues for Kozea assigned to the authenticated user:_
 | labels | string  | A list of comma separated label names. Example: Urgent, Dévops |
 | sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 
+#### Response 
 
 ```json
 [
