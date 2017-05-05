@@ -182,7 +182,7 @@ _List all issues for Kozea assigned to the authenticated user:_
 #### Issues - List Issues for a Repository 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all issues for Kozea assigned to the authenticated user:_
+_List all issues for a repository from Kozea:_
 
 `/repo/:repo/tickets`
 
