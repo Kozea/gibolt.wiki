@@ -7,7 +7,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ## Summary
-* ### Issues
+* ### Tickets
 * ### Assignees
 * ### Comments
 * ### Labels
@@ -25,11 +25,11 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 
 ***
 ***
-### Issues
-#### Issues - List Issues 
+### Tickets
+#### Tickets - List Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all issues for Kozea assigned to the authenticated user:_
+_List all tickets for Kozea assigned to the authenticated user:_
 
 `/tickets`
 
@@ -180,10 +180,10 @@ _List all issues for Kozea assigned to the authenticated user:_
 
 ```
 ***
-#### Issues - List Issues for a Repository 
+#### Tickets - List Tickets for a Repository 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all issues for a repository from Kozea:_
+_List all tickets for a repository from Kozea:_
 
 `/repo/:repo/tickets`
 
