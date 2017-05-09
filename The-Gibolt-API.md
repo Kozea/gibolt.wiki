@@ -10,10 +10,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Tickets
 * ### Comments
 * ### Milestones
-* ### Organization
 * ### Repositories
-* ### Collaborators
-* ### Search
 * ### Users
 
 ![get](https://i.imgur.com/19sGqFi.png)
@@ -173,9 +170,6 @@ _List all comments from a repository :_
 ### Milestones
 ***
 ***
-### Organization
-***
-***
 ### Repositories
 #### Repositories - List Repositories 
 ![get](https://i.imgur.com/19sGqFi.png)
@@ -187,12 +181,6 @@ _List all repositories from Kozea :_
 
 #### Parameters 
 
-***
-***
-### Collaborators
-***
-***
-### Search
 ***
 ***
 ### Users
