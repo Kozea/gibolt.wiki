@@ -207,7 +207,7 @@ _List all users from Kozea :_
 ```json
 [
   {
-    "username": "liZe",
+    "login": "liZe",
     "id": 952243,
     "circles": [
       {
