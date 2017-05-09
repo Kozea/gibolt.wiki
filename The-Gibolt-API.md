@@ -169,6 +169,14 @@ _List all comments from a repository :_
 ***
 ***
 ### Milestones
+#### Milestones - List Milestones 
+![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_List all milestones from Kozea :_
+
+#### Parameters
+
 ***
 ***
 ### Repositories
