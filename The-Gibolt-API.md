@@ -246,7 +246,11 @@ _Get a selected user from Kozea :_
     "roles": [
       {
         "name": "1er lien"
-      }
+      },
+      {
+        "name": "",
+        "repo": ""
+      },
     ],
   },
 ]
