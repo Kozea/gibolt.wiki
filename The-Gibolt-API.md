@@ -10,6 +10,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Tickets
 * ### Comments
 * ### Milestones
+* ### Labels
 * ### Repositories
 * ### Users
 
@@ -193,7 +194,7 @@ _List all milestones from a repository :_
 
     {
         "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-        "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
+        "labels_url": "https://giboltapi.kozea.fr/gibolt/milestones/5/labels",
         "id": 2238860,
         "number": 5,
         "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -216,7 +217,21 @@ _List all milestones from a repository :_
 
 ]
 ```
+***
+***
+### Labels
+#### Labels - List Labels
+![get](https://i.imgur.com/19sGqFi.png)
 
+_List all labels from a milestone :_
+
+`/:repo/milestones/:number/labels`
+
+#### Response 
+
+```json
+
+```
 ***
 ***
 ### Repositories
