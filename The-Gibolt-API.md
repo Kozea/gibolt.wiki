@@ -154,28 +154,13 @@ _List all comments from a repository :_
 ```json
 [
     {
-        "url": "https://api.github.com/repos/Kozea/gibolt/issues/comments/282739049",
         "html_url": "https://github.com/Kozea/gibolt/issues/43#issuecomment-282739049",
-        "issue_url": "https://api.github.com/repos/Kozea/gibolt/issues/43",
         "id": 282739049,
         "user": {
             "login": "JordanKozea",
             "id": 25582218,
             "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/JordanKozea",
             "html_url": "https://github.com/JordanKozea",
-            "followers_url": "https://api.github.com/users/JordanKozea/followers",
-            "following_url": "https://api.github.com/users/JordanKozea/following{/other_user}",
-            "gists_url": "https://api.github.com/users/JordanKozea/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/JordanKozea/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/JordanKozea/subscriptions",
-            "organizations_url": "https://api.github.com/users/JordanKozea/orgs",
-            "repos_url": "https://api.github.com/users/JordanKozea/repos",
-            "events_url": "https://api.github.com/users/JordanKozea/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/JordanKozea/received_events",
-            "type": "User",
-            "site_admin": false
         },
         "created_at": "2017-02-27T14:42:46Z",
         "updated_at": "2017-02-27T14:42:46Z",
@@ -246,11 +231,7 @@ _Get a selected user from Kozea :_
     "roles": [
       {
         "name": "1er lien"
-      },
-      {
-        "name": "",
-        "repo": ""
-      },
+      }
     ],
   },
 ]
