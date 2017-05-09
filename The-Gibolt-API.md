@@ -52,7 +52,6 @@ _List all tickets from Kozea :_
 ```json
 [
   {
-    "comments_url": "https://giboltapi.kozea.fr/tickets/44/comments",
     "html_url": "https://github.com/Kozea/gibolt/issues/44",
     "id": 211734332,
     "number": 44,
@@ -148,9 +147,42 @@ _List all tickets from Kozea :_
 #### Comments - List Ticket's comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all comments from an issue :_
+_List all comments from a repository :_
+/:repo/tickets/comments`
 
-`/tickets/:number/comments`
+```json
+[
+    {
+        "url": "https://api.github.com/repos/Kozea/gibolt/issues/comments/282739049",
+        "html_url": "https://github.com/Kozea/gibolt/issues/43#issuecomment-282739049",
+        "issue_url": "https://api.github.com/repos/Kozea/gibolt/issues/43",
+        "id": 282739049,
+        "user": {
+            "login": "JordanKozea",
+            "id": 25582218,
+            "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/JordanKozea",
+            "html_url": "https://github.com/JordanKozea",
+            "followers_url": "https://api.github.com/users/JordanKozea/followers",
+            "following_url": "https://api.github.com/users/JordanKozea/following{/other_user}",
+            "gists_url": "https://api.github.com/users/JordanKozea/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/JordanKozea/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/JordanKozea/subscriptions",
+            "organizations_url": "https://api.github.com/users/JordanKozea/orgs",
+            "repos_url": "https://api.github.com/users/JordanKozea/repos",
+            "events_url": "https://api.github.com/users/JordanKozea/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/JordanKozea/received_events",
+            "type": "User",
+            "site_admin": false
+        },
+        "created_at": "2017-02-27T14:42:46Z",
+        "updated_at": "2017-02-27T14:42:46Z",
+        "body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
+    }
+]
+
+```
 
 #### Response 
 
@@ -182,13 +214,12 @@ _List all repositories from Kozea :_
 ***
 ***
 ### Users
-#### Users - List Users
+#### Users - Get a single user
 ![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
 
-_List all the users from Kozea :_
+_Get a selected user from Kozea :_
 
-`/users`
+`/users/:username`
 
 #### Parameters 
 
