@@ -188,7 +188,6 @@ _List all users from Kozea :_
 
 #### Response 
 
-```json
 
 ```json
 [
