@@ -39,8 +39,6 @@ _List all repositories from Kozea :_
     "pushed_at": "2017-01-20T14:13:16Z",
     "has_issues": true,
     "has_projects": true,
-    "open_issues_count": 70,
-    "open_issues": 70,
     "default_branch": "master",
     "permissions": {
       "admin": false,
