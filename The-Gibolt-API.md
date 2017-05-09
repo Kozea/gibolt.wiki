@@ -154,7 +154,6 @@ _List all comments from an issue :_
 
 #### Response 
 
-```json
 ***
 ***
 ### Milestones
