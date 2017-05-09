@@ -14,7 +14,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Users
 * ### Circles
 * ### Roles
-* ### Reports
+* ### Compte-rendus
 ***
 ***
 ### Repositories
@@ -32,8 +32,7 @@ _List all repositories from Kozea :_
   {
     "id": 1851271,
     "name": "Multicorn",
-    "description": "Data Access Library",
-    "pushed_at": "2017-01-20T14:13:16Z",
+    "description": "Data Access Library"
   },
 ]
 ```
@@ -69,13 +68,11 @@ _List all milestones from a repository :_
             "login": "liZe",
             "id": 952243,
             "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-            "html_url": "https://github.com/liZe",
-             "site_admin": false
+            "html_url": "https://github.com/liZe"
         },
         "open_issues": 8,
         "closed_issues": 2,
         "state": "open",
-        "created_at": "2017-01-09T21:47:57Z",
         "updated_at": "2017-03-27T15:46:56Z",
         "due_on": "2017-04-30T07:00:00Z",
         "closed_at": null
@@ -178,21 +175,14 @@ _List all tickets from Kozea :_
       "closed_at": null
     },
     "comments": 0,
-    "created_at": "2017-03-03T16:22:23Z",
     "updated_at": "2017-05-02T11:50:17Z",
     "closed_at": null,
     "repository": {
       "id": 33362563,
       "name": "gibolt",
-      "full_name": "Kozea/gibolt",
-      "private": false,
       "html_url": "https://github.com/Kozea/gibolt",
       "description": "Git for Usain Bolt",
-      "created_at": "2015-04-03T12:38:03Z",
-      "updated_at": "2016-11-22T09:56:25Z",
-      "pushed_at": "2017-03-24T17:28:41Z",
-      "language": "JavaScript",
-      "open_issues": 9
+      "updated_at": "2016-11-22T09:56:25Z"
     }
   }
 
