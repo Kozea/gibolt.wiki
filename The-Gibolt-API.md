@@ -186,9 +186,9 @@ _List all repositories from Kozea :_
 #### Users - List Users 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all users from Kozea :_
+_List a selected user from Kozea :_
 
-`/users`
+`/users/:user`
 
 #### Parameters 
 
