@@ -59,7 +59,6 @@ _List all milestones from a repository :_
 
     {
         "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-        "labels_url": "https://giboltapi.kozea.fr/gibolt/milestones/5/labels",
         "id": 2238860,
         "number": 5,
         "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -113,7 +112,6 @@ _List all tickets from Kozea :_
 
   {
     "html_url": "https://github.com/Kozea/gibolt/tickets/44",
-    "comments_url": "https://gibolapi.kozea.fr/gibolt/tickets/comments",
     "id": 211734332,
     "number": 44,
     "title": "L'API est codée",
