@@ -182,12 +182,12 @@ _List all repositories from Kozea :_
 ***
 ***
 ### Users
-#### Users - List Users 
+#### Users - Get a single user
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List a selected user from Kozea :_
+_Get a selected user from Kozea :_
 
-`/users/:user`
+`/users/:username`
 
 #### Parameters 
 
@@ -203,10 +203,7 @@ _List a selected user from Kozea :_
 ```json
 [
   {
-    "login": "liZe",
-    "id": 952243,
-    "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-    "html_url": "https://github.com/liZe",
+    "username": "liZe",
     "circles": [
       {
         "id": 2,
