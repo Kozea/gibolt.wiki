@@ -52,7 +52,7 @@ _List all tickets from Kozea :_
 ```json
 [
   {
-    "html_url": "https://github.com/Kozea/gibolt/issues/44",
+    "html_url": "https://github.com/Kozea/gibolt/tickets/44",
     "id": 211734332,
     "number": 44,
     "title": "L'API est codée",
@@ -66,14 +66,12 @@ _List all tickets from Kozea :_
     "labels": [
       {
         "id": 514462113,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
         "name": "Bientôt",
         "color": "f1c40f",
         "default": false
       },
       {
         "id": 514462139,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/D%C3%A9vops",
         "name": "Dévops",
         "color": "6e6186",
         "default": false
@@ -104,9 +102,8 @@ _List all tickets from Kozea :_
       }
     ],
     "milestone": {
-      "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
+      "url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
       "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-      "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
       "id": 2238860,
       "number": 5,
       "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -128,7 +125,6 @@ _List all tickets from Kozea :_
       "private": false,
       "html_url": "https://github.com/Kozea/gibolt",
       "description": "Git for Usain Bolt",
-      "url": "https://api.github.com/repos/Kozea/gibolt",
       "created_at": "2015-04-03T12:38:03Z",
       "updated_at": "2016-11-22T09:56:25Z",
       "pushed_at": "2017-03-24T17:28:41Z",
