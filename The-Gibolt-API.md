@@ -282,18 +282,41 @@ _List all labels from a milestone :_
 ### Repositories
 #### Repositories - List Repositories 
 ![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
 
 _List all repositories from Kozea :_
 
 `/repos`
 
-#### Parameters 
+#### Response 
 
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+```json
+[
+
+    {
+        "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+        "labels_url": "https://giboltapi.kozea.fr/gibolt/milestones/5/labels",
+        "id": 2238860,
+        "number": 5,
+        "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+        "description": "",
+        "creator": {
+            "login": "liZe",
+            "id": 952243,
+            "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+            "html_url": "https://github.com/liZe",
+             "site_admin": false
+        },
+        "open_issues": 8,
+        "closed_issues": 2,
+        "state": "open",
+        "created_at": "2017-01-09T21:47:57Z",
+        "updated_at": "2017-03-27T15:46:56Z",
+        "due_on": "2017-04-30T07:00:00Z",
+        "closed_at": null
+    }
+
+]
+```
 
 ***
 ***
