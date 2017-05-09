@@ -25,7 +25,7 @@ _List all repositories from Kozea :_
 
 #### Response 
 
-```js
+```html
 [
   {
     "id": 1851271,
