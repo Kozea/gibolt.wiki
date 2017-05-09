@@ -48,6 +48,7 @@ _List all tickets from Kozea :_
 
 ```json
 [
+
   {
     "html_url": "https://github.com/Kozea/gibolt/tickets/44",
     "comments_url": "https://gibolapi.kozea.fr/gibolt/tickets/comments",
@@ -59,7 +60,7 @@ _List all tickets from Kozea :_
       "login": "liZe",
       "id": 952243,
       "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-      "html_url": "https://github.com/liZe",
+      "html_url": "https://github.com/liZe"
     },
     "labels": [
       {
@@ -81,7 +82,7 @@ _List all tickets from Kozea :_
       "login": "Romlie",
       "id": 25310926,
       "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "html_url": "https://github.com/Romlie",
+      "html_url": "https://github.com/Romlie"
 
     },
     "assignees": [
@@ -89,14 +90,13 @@ _List all tickets from Kozea :_
         "login": "Romlie",
         "id": 25310926,
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie",
-        "type": "User"
+        "html_url": "https://github.com/Romlie"
       },
       {
         "login": "Maellepnt",
         "id": 27198899,
         "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
-        "html_url": "https://github.com/Maellepnt",
+        "html_url": "https://github.com/Maellepnt"
       }
     ],
     "milestone": {
@@ -127,9 +127,10 @@ _List all tickets from Kozea :_
       "updated_at": "2016-11-22T09:56:25Z",
       "pushed_at": "2017-03-24T17:28:41Z",
       "language": "JavaScript",
-      "open_issues": 9,
-    },
-  },
+      "open_issues": 9
+    }
+  }
+
 ]
 
 ```
@@ -149,6 +150,7 @@ _List all comments from a repository :_
 
 ```json
 [
+
     {
         "html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
         "id": 282734049,
@@ -163,6 +165,7 @@ _List all comments from a repository :_
         "updated_at": "2017-02-27T14:42:46Z",
         "body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
     }
+
 ]
 
 ```
@@ -170,6 +173,63 @@ _List all comments from a repository :_
 ***
 ***
 ### Milestones
+#### Milestones - List Milestones
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all milestones from a repository :_
+
+`/:repo/milestones`
+
+#### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` || sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
+
+#### Response 
+
+```json
+[
+
+    {
+        "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
+        "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+        "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
+        "id": 2238860,
+        "number": 5,
+        "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+        "description": "",
+        "creator": {
+            "login": "liZe",
+            "id": 952243,
+            "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/liZe",
+            "html_url": "https://github.com/liZe",
+            "followers_url": "https://api.github.com/users/liZe/followers",
+            "following_url": "https://api.github.com/users/liZe/following{/other_user}",
+            "gists_url": "https://api.github.com/users/liZe/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/liZe/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/liZe/subscriptions",
+            "organizations_url": "https://api.github.com/users/liZe/orgs",
+            "repos_url": "https://api.github.com/users/liZe/repos",
+            "events_url": "https://api.github.com/users/liZe/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/liZe/received_events",
+            "type": "User",
+            "site_admin": false
+        },
+        "open_issues": 8,
+        "closed_issues": 2,
+        "state": "open",
+        "created_at": "2017-01-09T21:47:57Z",
+        "updated_at": "2017-03-27T15:46:56Z",
+        "due_on": "2017-04-30T07:00:00Z",
+        "closed_at": null
+    }
+
+]
+```
+
 ***
 ***
 ### Repositories
@@ -182,6 +242,11 @@ _List all repositories from Kozea :_
 `/repos`
 
 #### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
+| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
 
 ***
 ***
