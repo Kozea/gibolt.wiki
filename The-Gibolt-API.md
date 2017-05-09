@@ -200,12 +200,13 @@ _List all repositories from Kozea :_
 ***
 ***
 ### Users
-#### Users - Get a single user
+#### Users - List users
 ![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
-_Get a selected user from Kozea :_
+_List all users from Kozea :_
 
-`/users/:username`
+`/users'
 
 #### Parameters 
 
