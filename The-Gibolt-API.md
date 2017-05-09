@@ -140,7 +140,7 @@ _List all tickets from Kozea :_
 ***
 ### Comments
 
-#### Comments - List Ticket's comments
+#### Comments - List Ticket's Comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all comments from a repository :_
