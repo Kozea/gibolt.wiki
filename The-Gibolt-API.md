@@ -178,7 +178,6 @@ _List all tickets from Kozea :_
 #### Repositories - List Repositories 
 ![get](https://i.imgur.com/19sGqFi.png)
 ![put](https://i.imgur.com/LrJWD3J.png)
-![post](https://i.imgur.com/NtGNajW.png)
 
 _List all repositories from Kozea :_
 
