@@ -195,7 +195,7 @@ _Get a selected user from Kozea :_
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
-| role | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
 
 #### Response 
 
@@ -210,7 +210,7 @@ _Get a selected user from Kozea :_
         "name": "DevOp's"
       },
     ],
-    "role": [
+    "roles": [
       {
        "id": "1",
        "name": "1er lien"
