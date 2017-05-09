@@ -212,8 +212,7 @@ _Get a selected user from Kozea :_
     ],
     "roles": [
       {
-       "id": "1",
-       "name": "1er lien"
+        "name": "1er lien"
       }
     ],
   },
