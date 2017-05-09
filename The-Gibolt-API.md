@@ -69,7 +69,6 @@ _List all tickets from Kozea :_
       "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
       "url": "https://api.github.com/users/liZe",
       "html_url": "https://github.com/liZe",
-      "type": "User"
     },
     "labels": [
       {
@@ -95,7 +94,6 @@ _List all tickets from Kozea :_
       "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
       "url": "https://api.github.com/users/Romlie",
       "html_url": "https://github.com/Romlie",
-      "type": "User"
 
     },
     "assignees": [
@@ -113,7 +111,6 @@ _List all tickets from Kozea :_
         "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
         "url": "https://api.github.com/users/Maellepnt",
         "html_url": "https://github.com/Maellepnt",
-        "type": "User"
       }
     ],
     "milestone": {
