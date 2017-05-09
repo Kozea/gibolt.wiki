@@ -5,7 +5,7 @@ _____This describes the resources that make up the Gibolt API._____
 All API access from the https://giboltapi.kozea.fr. All data is sent and received as JSON.
 ***
 ***
-# Summary
+## Summary
 * ### Repositories
 * ### Milestones
 * ### Tickets
