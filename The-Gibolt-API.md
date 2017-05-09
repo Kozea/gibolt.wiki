@@ -182,7 +182,7 @@ _List all tickets from Kozea :_
 
 _List all repositories from Kozea :_
 
-`/tickets`
+`/repositories`
 
 #### Parameters 
 
