@@ -13,6 +13,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Labels
 * ### Repositories
 * ### Users
+* ### Circles
 
 ![get](https://i.imgur.com/19sGqFi.png)
 ![put](https://i.imgur.com/LrJWD3J.png)
@@ -349,6 +350,42 @@ _List all users from Kozea :_
         "name": "1er lien",
         "repos": null,
         "milestones" : null
+      },
+    ],
+  },
+]
+```
+
+***
+***
+### Circles
+#### Circles - List circles
+![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_List all circles from Kozea :_
+
+`/circles'
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+
+#### Response 
+
+```json
+[
+  {
+    "id": 1,
+    "name": "1er cercle",
+    "roles": [
+      {
+        "name": "1er lien",
+        "login": "liZe",
+        "id": 952243
       },
     ],
   },
