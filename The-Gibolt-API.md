@@ -145,6 +145,8 @@ _List all comments from a repository :_
 
 `/:repo/tickets/comments`
 
+#### Response 
+
 ```json
 [
     {
@@ -164,8 +166,6 @@ _List all comments from a repository :_
 ]
 
 ```
-
-#### Response 
 
 ***
 ***
