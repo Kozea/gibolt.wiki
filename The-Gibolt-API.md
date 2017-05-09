@@ -148,7 +148,7 @@ _List all tickets from Kozea :_
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all comments from a repository :_
-/:repo/tickets/comments`
+`/:repo/tickets/comments`
 
 ```json
 [
