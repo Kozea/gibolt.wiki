@@ -51,7 +51,6 @@ _List all tickets from Kozea :_
 ```json
 [
   {
-    "url": "https://api.github.com/repos/Kozea/gibolt/issues/44",
     "repository_url": "https://api.github.com/repos/Kozea/gibolt",
     "comments_url": "https://api.github.com/repos/Kozea/gibolt/issues/44/comments",
     "html_url": "https://github.com/Kozea/gibolt/issues/44",
