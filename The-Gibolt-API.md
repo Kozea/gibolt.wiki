@@ -184,7 +184,8 @@ _List all users from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-
+| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
+| role | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
 
 #### Response 
 
