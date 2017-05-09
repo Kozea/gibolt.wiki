@@ -144,6 +144,17 @@ _List all tickets from Kozea :_
 ***
 ***
 ### Comments
+
+#### Comments - List Ticket's comments
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all comments from an issue :_
+
+`/tickets/:number/comments`
+
+#### Response 
+
+```json
 ***
 ***
 ### Milestones
