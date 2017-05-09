@@ -25,7 +25,7 @@ _List all repositories from Kozea :_
 
 #### Response 
 
-```javascript
+```json
 [
   {
     "id": 1851271,
@@ -44,8 +44,9 @@ _List all repositories from Kozea :_
       "admin": false,
       "push": false,
       "pull": true
-    }
+    },
   },
+]
 ```
 ***
 ***
