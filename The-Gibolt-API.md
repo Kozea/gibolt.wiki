@@ -148,8 +148,9 @@ _List all comments from a repository :_
 ```json
 [
     {
-        "html_url": "https://github.com/Kozea/gibolt/issues/43#issuecomment-282739049",
-        "id": 282739049,
+        "html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
+        "id": 282734049,
+        "issue_id": 211734332,
         "user": {
             "login": "JordanKozea",
             "id": 25582218,
@@ -207,7 +208,7 @@ _List all users from Kozea :_
 ```json
 [
   {
-    "login": "liZe",
+    "username": "liZe",
     "id": 952243,
     "circles": [
       {
