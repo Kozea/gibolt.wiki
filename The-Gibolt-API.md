@@ -206,6 +206,7 @@ _List all users from Kozea :_
       {
        "id": "1",
        "name": "1er lien"
+      }
     ],
   },
 ]
