@@ -185,7 +185,7 @@ _List all milestones from a repository :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| state | string | Indicates the state of the issues to return. Can be either `open`, `closed`, or `all`. Default: `open` || sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
+| state | string | Indicates the state of the milestones to return. Can be either `open`, `closed`, or `all`. Default: `open` || sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
 
 #### Response 
 
