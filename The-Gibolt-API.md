@@ -217,11 +217,8 @@ _List all users from Kozea :_
     "roles": [
       {
         "name": "1er lien"
-      },
-      {
-        "name": "",
-        "repos": "",
-        "milestones" : ""
+        "repos": "NULL",
+        "milestones" : "NULL"
       },
     ],
   },
