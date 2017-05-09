@@ -202,6 +202,7 @@ _List all users from Kozea :_
         "id": 2,
         "name": "DevOp's"
       },
+    ],
     "role": [
       {
        "id": "1",
