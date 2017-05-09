@@ -159,7 +159,7 @@ _List all comments from a repository :_
             "login": "JordanKozea",
             "id": 25582218,
             "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-            "html_url": "https://github.com/JordanKozea",
+            "html_url": "https://github.com/JordanKozea"
         },
         "created_at": "2017-02-27T14:42:46Z",
         "updated_at": "2017-02-27T14:42:46Z",
