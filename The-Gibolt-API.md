@@ -7,19 +7,98 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ## Summary
+* ### Repositories
+* ### Milestones
 * ### Tickets
 * ### Comments
-* ### Milestones
 * ### Labels
-* ### Repositories
 * ### Users
-* ### Circles
 
 ![get](https://i.imgur.com/19sGqFi.png)
 ![put](https://i.imgur.com/LrJWD3J.png)
 ![post](https://i.imgur.com/NtGNajW.png)
 ![delete](https://i.imgur.com/K6P14hF.png)
 
+***
+***
+### Repositories
+#### Repositories - List Repositories 
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all repositories from Kozea :_
+
+`/repos`
+
+#### Response 
+
+```json
+[
+  {
+    "id": 1851271,
+    "name": "Multicorn",
+    "html_url": "https://github.com/Kozea/Multicorn",
+    "description": "Data Access Library",
+    "created_at": "2011-06-05T18:37:51Z",
+    "updated_at": "2017-05-09T10:39:40Z",
+    "pushed_at": "2017-01-20T14:13:16Z",
+    "has_issues": true,
+    "has_projects": true,
+    "open_issues_count": 70,
+    "open_issues": 70,
+    "default_branch": "master",
+    "permissions": {
+      "admin": false,
+      "push": false,
+      "pull": true
+    }
+  },
+```
+***
+***
+### Milestones
+#### Milestones - List Milestones
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all milestones from a repository :_
+
+`/:repo/milestones`
+
+#### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| state | string | Indicates the state of the milestones to return. Can be either `open`, `closed`, or `all`. Default: `open` || sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
+
+#### Response 
+
+```json
+[
+
+    {
+        "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+        "labels_url": "https://giboltapi.kozea.fr/gibolt/milestones/5/labels",
+        "id": 2238860,
+        "number": 5,
+        "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+        "description": "",
+        "creator": {
+            "login": "liZe",
+            "id": 952243,
+            "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+            "html_url": "https://github.com/liZe",
+             "site_admin": false
+        },
+        "open_issues": 8,
+        "closed_issues": 2,
+        "state": "open",
+        "created_at": "2017-01-09T21:47:57Z",
+        "updated_at": "2017-03-27T15:46:56Z",
+        "due_on": "2017-04-30T07:00:00Z",
+        "closed_at": null
+    }
+
+]
+```
 
 ***
 ***
@@ -174,52 +253,6 @@ _List all comments from a repository :_
 
 ***
 ***
-### Milestones
-#### Milestones - List Milestones
-![get](https://i.imgur.com/19sGqFi.png)
-
-_List all milestones from a repository :_
-
-`/:repo/milestones`
-
-#### Parameters 
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| state | string | Indicates the state of the milestones to return. Can be either `open`, `closed`, or `all`. Default: `open` || sort | string  | What to sort results by. Can be either `created`, `updated`, `comments`. Default: `created`  |
-
-#### Response 
-
-```json
-[
-
-    {
-        "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-        "labels_url": "https://giboltapi.kozea.fr/gibolt/milestones/5/labels",
-        "id": 2238860,
-        "number": 5,
-        "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-        "description": "",
-        "creator": {
-            "login": "liZe",
-            "id": 952243,
-            "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-            "html_url": "https://github.com/liZe",
-             "site_admin": false
-        },
-        "open_issues": 8,
-        "closed_issues": 2,
-        "state": "open",
-        "created_at": "2017-01-09T21:47:57Z",
-        "updated_at": "2017-03-27T15:46:56Z",
-        "due_on": "2017-04-30T07:00:00Z",
-        "closed_at": null
-    }
-
-]
-```
-***
-***
 ### Labels
 #### Labels - List Labels
 ![get](https://i.imgur.com/19sGqFi.png)
@@ -278,40 +311,6 @@ _List all labels from a milestone :_
 
 ]
 ```
-***
-***
-### Repositories
-#### Repositories - List Repositories 
-![get](https://i.imgur.com/19sGqFi.png)
-
-_List all repositories from Kozea :_
-
-`/repos`
-
-#### Response 
-
-```json
-[
-  {
-    "id": 1851271,
-    "name": "Multicorn",
-    "html_url": "https://github.com/Kozea/Multicorn",
-    "description": "Data Access Library",
-    "created_at": "2011-06-05T18:37:51Z",
-    "updated_at": "2017-05-09T10:39:40Z",
-    "pushed_at": "2017-01-20T14:13:16Z",
-    "has_issues": true,
-    "has_projects": true,
-    "open_issues_count": 70,
-    "open_issues": 70,
-    "default_branch": "master",
-    "permissions": {
-      "admin": false,
-      "push": false,
-      "pull": true
-    }
-  },
-```
 
 ***
 ***
@@ -350,42 +349,6 @@ _List all users from Kozea :_
         "name": "1er lien",
         "repos": null,
         "milestones" : null
-      },
-    ],
-  },
-]
-```
-
-***
-***
-### Circles
-#### Circles - List circles
-![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
-
-_List all circles from Kozea :_
-
-`/circles'
-
-#### Parameters 
-
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
-
-#### Response 
-
-```json
-[
-  {
-    "id": 1,
-    "name": "1er cercle",
-    "roles": [
-      {
-        "name": "1er lien",
-        "login": "liZe",
-        "id": 952243
       },
     ],
   },
