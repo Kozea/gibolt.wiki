@@ -50,7 +50,7 @@ _List all tickets from Kozea :_
 [
   {
     "html_url": "https://github.com/Kozea/gibolt/tickets/44",
-    "comments_url": "https://gibolapi.kozea.fr/gibolt/tickets/comments
+    "comments_url": "https://gibolapi.kozea.fr/gibolt/tickets/comments",
     "id": 211734332,
     "number": 44,
     "title": "L'API est codée",
