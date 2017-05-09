@@ -53,7 +53,6 @@ _List all tickets from Kozea :_
   {
     "url": "https://api.github.com/repos/Kozea/gibolt/issues/44",
     "repository_url": "https://api.github.com/repos/Kozea/gibolt",
-    "labels_url": "https://api.github.com/repos/Kozea/gibolt/issues/44/labels{/name}",
     "comments_url": "https://api.github.com/repos/Kozea/gibolt/issues/44/comments",
     "html_url": "https://github.com/Kozea/gibolt/issues/44",
     "id": 211734332,
@@ -64,7 +63,6 @@ _List all tickets from Kozea :_
       "login": "liZe",
       "id": 952243,
       "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-      "url": "https://api.github.com/users/liZe",
       "html_url": "https://github.com/liZe",
     },
     "labels": [
@@ -89,7 +87,6 @@ _List all tickets from Kozea :_
       "login": "Romlie",
       "id": 25310926,
       "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "url": "https://api.github.com/users/Romlie",
       "html_url": "https://github.com/Romlie",
 
     },
@@ -98,7 +95,6 @@ _List all tickets from Kozea :_
         "login": "Romlie",
         "id": 25310926,
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "url": "https://api.github.com/users/Romlie",
         "html_url": "https://github.com/Romlie",
         "type": "User"
       },
@@ -106,7 +102,6 @@ _List all tickets from Kozea :_
         "login": "Maellepnt",
         "id": 27198899,
         "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
-        "url": "https://api.github.com/users/Maellepnt",
         "html_url": "https://github.com/Maellepnt",
       }
     ],
