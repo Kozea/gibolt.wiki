@@ -192,7 +192,6 @@ _List all milestones from a repository :_
 [
 
     {
-        "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
         "html_url": "https://github.com/Kozea/gibolt/milestone/5",
         "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
         "id": 2238860,
@@ -203,20 +202,8 @@ _List all milestones from a repository :_
             "login": "liZe",
             "id": 952243,
             "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/liZe",
             "html_url": "https://github.com/liZe",
-            "followers_url": "https://api.github.com/users/liZe/followers",
-            "following_url": "https://api.github.com/users/liZe/following{/other_user}",
-            "gists_url": "https://api.github.com/users/liZe/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/liZe/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/liZe/subscriptions",
-            "organizations_url": "https://api.github.com/users/liZe/orgs",
-            "repos_url": "https://api.github.com/users/liZe/repos",
-            "events_url": "https://api.github.com/users/liZe/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/liZe/received_events",
-            "type": "User",
-            "site_admin": false
+             "site_admin": false
         },
         "open_issues": 8,
         "closed_issues": 2,
