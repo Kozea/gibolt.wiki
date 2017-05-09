@@ -32,19 +32,8 @@ _List all repositories from Kozea :_
   {
     "id": 1851271,
     "name": "Multicorn",
-    "html_url": "https://github.com/Kozea/Multicorn",
     "description": "Data Access Library",
-    "created_at": "2011-06-05T18:37:51Z",
-    "updated_at": "2017-05-09T10:39:40Z",
     "pushed_at": "2017-01-20T14:13:16Z",
-    "has_issues": true,
-    "has_projects": true,
-    "default_branch": "master",
-    "permissions": {
-      "admin": false,
-      "push": false,
-      "pull": true
-    },
   },
 ]
 ```
