@@ -28,6 +28,8 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ### Tickets
 #### Tickets - List Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
+![post](https://i.imgur.com/NtGNajW.png)
 
 _List all tickets from Kozea :_
 
@@ -179,7 +181,7 @@ _List all tickets from Kozea :_
 
 _List all repositories from Kozea :_
 
-`/repositories`
+`/repos`
 
 #### Parameters 
 
