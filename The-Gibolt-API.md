@@ -184,7 +184,7 @@ _List all repositories from Kozea :_
 ### Users
 #### Users - List Users
 ![get](https://i.imgur.com/19sGqFi.png)
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _List all the users from Kozea :_
 
