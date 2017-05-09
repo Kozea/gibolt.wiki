@@ -208,6 +208,7 @@ _List all users from Kozea :_
 [
   {
     "username": "liZe",
+    "id": 952243,
     "circles": [
       {
         "id": 2,
