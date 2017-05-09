@@ -13,7 +13,6 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Comments
 * ### Labels
 * ### Users
-
 ***
 ***
 ### Repositories
