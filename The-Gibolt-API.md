@@ -177,7 +177,7 @@ _List all repositories from Kozea :_
 
 _List all users from Kozea :_
 
-`/userss`
+`/users`
 
 #### Parameters 
 
@@ -189,85 +189,24 @@ _List all users from Kozea :_
 #### Response 
 
 ```json
+
+```json
 [
   {
     "login": "liZe",
     "id": 952243,
     "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
     "html_url": "https://github.com/liZe",
-    "": [
+    "circles": [
       {
-        "id": 514462113,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
-        "name": "Bientôt",
-        "color": "f1c40f",
-        "default": false
+        "id": 2,
+        "name": "DevOp's"
       },
+    "role": [
       {
-        "id": 514462139,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/D%C3%A9vops",
-        "name": "Dévops",
-        "color": "6e6186",
-        "default": false
-      }
+       "id": "1",
+       "name": "1er lien"
     ],
-    "state": "open",
-    "locked": false,
-    "assignee": {
-      "login": "Romlie",
-      "id": 25310926,
-      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "html_url": "https://github.com/Romlie",
-
-    },
-    "assignees": [
-      {
-        "login": "Romlie",
-        "id": 25310926,
-        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie",
-        "type": "User"
-      },
-      {
-        "login": "Maellepnt",
-        "id": 27198899,
-        "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
-        "html_url": "https://github.com/Maellepnt",
-      }
-    ],
-    "milestone": {
-      "url": "https://api.github.com/repos/Kozea/gibolt/milestones/5",
-      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-      "labels_url": "https://api.github.com/repos/Kozea/gibolt/milestones/5/labels",
-      "id": 2238860,
-      "number": 5,
-      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-      "description": "",
-      "state": "open",
-      "created_at": "2017-01-09T21:47:57Z",
-      "updated_at": "2017-03-27T15:46:56Z",
-      "due_on": "2017-04-30T07:00:00Z",
-      "closed_at": null
-    },
-    "comments": 0,
-    "created_at": "2017-03-03T16:22:23Z",
-    "updated_at": "2017-05-02T11:50:17Z",
-    "closed_at": null,
-    "repository": {
-      "id": 33362563,
-      "name": "gibolt",
-      "full_name": "Kozea/gibolt",
-      "private": false,
-      "html_url": "https://github.com/Kozea/gibolt",
-      "description": "Git for Usain Bolt",
-      "url": "https://api.github.com/repos/Kozea/gibolt",
-      "created_at": "2015-04-03T12:38:03Z",
-      "updated_at": "2016-11-22T09:56:25Z",
-      "pushed_at": "2017-03-24T17:28:41Z",
-      "language": "JavaScript",
-      "open_issues": 9,
-    },
   },
 ]
-
 ```
