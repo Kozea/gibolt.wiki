@@ -36,6 +36,23 @@ _List all repositories from Kozea :_
   },
 ]
 ```
+#### Repositories - Get a Single Repository 
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single ticket from Kozea :_
+
+`/repos/:name`
+
+#### Response 
+
+```json
+ {
+    "id": 1851271,
+    "name": "Multicorn",
+    "description": "Data Access Library"
+  },
+```
+
 ***
 ***
 ### Milestones
@@ -85,7 +102,7 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/milestones/:number`
+`/:repo/milestones/:number`
 
 #### Response 
 
