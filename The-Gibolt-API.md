@@ -32,6 +32,7 @@ _List all repositories from Kozea :_
   {
     "id": 1851271,
     "name": "Multicorn",
+    "html_url": "https://github.com/Kozea/Multicorn",
     "description": "Data Access Library"
   }
 ]
@@ -49,6 +50,7 @@ _Get a single ticket from Kozea :_
 {
    "id": 1851271,
    "name": "Multicorn",
+   "html_url": "https://github.com/Kozea/Multicorn",
    "description": "Data Access Library"
 }
 ```
@@ -162,8 +164,7 @@ _List all tickets from Kozea :_
       {
         "id": 514462113,
         "name": "Bientôt",
-        "color": "f1c40f",
-        "default": false
+        "color": "f1c40f"
       }
     ],
     "state": "open",
@@ -191,7 +192,6 @@ _List all tickets from Kozea :_
       "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
       "description": "",
       "state": "open",
-      "created_at": "2017-01-09T21:47:57Z",
       "updated_at": "2017-03-27T15:46:56Z",
       "due_on": "2017-04-30T07:00:00Z",
       "closed_at": null
@@ -203,8 +203,7 @@ _List all tickets from Kozea :_
       "id": 33362563,
       "name": "gibolt",
       "html_url": "https://github.com/Kozea/gibolt",
-      "description": "Git for Usain Bolt",
-      "updated_at": "2016-11-22T09:56:25Z"
+      "description": "Git for Usain Bolt"
     }
   }
 
