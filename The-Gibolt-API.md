@@ -687,6 +687,46 @@ _Get a single role from Kozea :_
     ]
   }
 ```
+#### Roles - Update a role
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Update a role from Kozea :_
+
+`/roles/:id`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| name | string   | Name of the role. |
+| circles.name | string  | Name of the circle's role. |
+| circles.parent | string  | The name parent's circle. |
+
+#### Example
+```json
+{
+    "roles": [
+      {
+        "id": 4,
+        "name": "2nd lien"
+      }
+   ]
+}
+```
+#### Response 
+```json
+  {
+    "login": "liZe",
+    "id": 952243,
+    "roles": [
+      {
+        "id": 4,
+        "name": "2nd lien"
+      }
+    ]
+  }
+```
+
 #### Roles - Create a single role
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -699,7 +739,8 @@ _Create a single role for Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | name | string  | **Required**. Name of the role. |
-| circles | array of string  | **Required**. Name + parent of the circle  |
+| circles.name | string  | Name of the circle's role. |
+| circles.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
