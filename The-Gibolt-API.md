@@ -390,7 +390,7 @@ _Get a single label from a milestone :_
 
 _List all users from Kozea :_
 
-`/users'
+`/users`
 
 #### Parameters 
 
@@ -422,4 +422,92 @@ _List all users from Kozea :_
     ],
   },
 ]
+```
+***
+#### Users - Get a single user
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single user from Kozea :_
+
+`/users/:login`
+
+#### Response 
+
+```json
+  {
+    "login": "liZe",
+    "id": 952243,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's"
+      },
+    ],
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+```
+***
+***
+### Circles
+#### Circles - List circles
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all circles from Kozea :_
+
+`/circles`
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+
+#### Response 
+
+```json
+[
+  {
+    "id": 2,
+    "name": "DevOp's,
+    "parent": "1er cercle",
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+]
+```
+***
+#### Circles - Get a single circle
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single circle from Kozea :_
+
+`/circle/:id`
+
+#### Response 
+
+```json
+  {
+    "id": 2,
+    "name": "DevOp's,
+    "parent": "1er cercle",
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
 ```
