@@ -80,6 +80,19 @@ _List all milestones from a repository :_
 ]
 ```
 
+#### Milestones - Get a Single Milestone 
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single milestone from Kozea :_
+
+`/milestones/:number`
+
+#### Response 
+
+```json
+
+```
+
 ***
 ***
 ### Tickets
@@ -176,7 +189,7 @@ _List all tickets from Kozea :_
 
 ```
 ***
-#### Tickets - Get a Single Tickets 
+#### Tickets - Get a Single Ticket
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single ticket from Kozea :_
