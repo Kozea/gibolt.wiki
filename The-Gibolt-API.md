@@ -12,8 +12,8 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Comments ✓
 * ### Labels ✓
 * ### Users ✓
-* ### Circles
-* ### Roles
+* ### Circles ✓
+* ### Roles 
 * ### Reports
 ***
 ***
@@ -441,11 +441,41 @@ _Get a single label from a milestone :_
 #### Labels - Update a single label
 ![post](https://i.imgur.com/NtGNajW.png)
 
-_Update a single label from Kozea :_
+_Update a label from Kozea :_
 
 `/:repo/labels/:name`
 
 #### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| name | string  | The name of the label. |
+| state | string  | A 6 character hex code, without the leading #, identifying the color.|
+
+#### Example
+```json
+{
+  "name": "Bientôt",
+  "color": "f1c40f"
+}
+```
+#### Response 
+```json
+{
+ "id": 514462113,
+ "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+ "name": "Bientôt",
+ "color": "f1c40f"
+}
+```
+#### Labels - Create a single label
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a label from Kozea :_
+
+`/:repo/labels`
+
+#### Parameters 
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -613,10 +643,9 @@ _List all roles from Kozea :_
 
 #### Parameters 
 
-
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circles | string  | A list of comma separated circles names. Example: 1er cercle, DevOp's |
+| circles | array of strings  | Name and parent associate to circle. |
 
 #### Response 
 
@@ -667,4 +696,5 @@ _Create a single role for Kozea :_
 
 #### Response
 ```json
+
 ```
