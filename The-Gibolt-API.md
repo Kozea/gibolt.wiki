@@ -362,9 +362,11 @@ _List all labels from a milestone :_
 
 ]
 ```
+***
+#### Labels - Get a single Label
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single label :_
+_Get a single label from a milestone :_
 
 `/:repo/labels/:name`
 
