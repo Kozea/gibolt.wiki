@@ -290,29 +290,25 @@ _List all labels from a milestone :_
         "id": 514462149,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/Vu",
         "name": "Vu",
-        "color": "b7b7b7",
-        "default": false
+        "color": "b7b7b7"
     },
     {
         "id": 514462128,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/Plus%20tard",
         "name": "Plus tard",
-        "color": "27ae60",
-        "default": false
+        "color": "27ae60"
     },
     {
         "id": 514462112,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/Urgent",
         "name": "Urgent",
-        "color": "e73c7d",
-        "default": false
+        "color": "e73c7d"    
     },
     {
         "id": 514462136,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/En%20cours",
         "name": "En cours",
-        "color": "2980b9",
-        "default": false
+        "color": "2980b9"
     }
 
 ]
