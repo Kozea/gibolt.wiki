@@ -32,7 +32,6 @@ _List all repositories from Kozea :_
   {
     "id": 1851271,
     "name": "Multicorn",
-    "html_url": "https://github.com/Kozea/Multicorn",
     "description": "Data Access Library"
   }
 ]
@@ -50,7 +49,6 @@ _Get a single ticket from Kozea :_
 {
    "id": 1851271,
    "name": "Multicorn",
-   "html_url": "https://github.com/Kozea/Multicorn",
    "description": "Data Access Library"
 }
 ```
