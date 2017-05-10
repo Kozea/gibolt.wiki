@@ -357,44 +357,27 @@ _List all labels from a milestone :_
         "id": 514462113,
         "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
         "name": "Bientôt",
-        "color": "f1c40f",
-        "default": false
-    },
-    {
-        "id": 514462139,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/D%C3%A9vops",
-        "name": "Dévops",
-        "color": "6e6186",
-        "default": false
-    },
-    {
-        "id": 514462149,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Vu",
-        "name": "Vu",
-        "color": "b7b7b7"
-    },
-    {
-        "id": 514462128,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Plus%20tard",
-        "name": "Plus tard",
-        "color": "27ae60"
-    },
-    {
-        "id": 514462112,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Urgent",
-        "name": "Urgent",
-        "color": "e73c7d"    
-    },
-    {
-        "id": 514462136,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/En%20cours",
-        "name": "En cours",
-        "color": "2980b9"
+        "color": "f1c40f"
     }
 
 ]
 ```
+![get](https://i.imgur.com/19sGqFi.png)
 
+_Get a single label :_
+
+`/:repo/labels/:name`
+
+#### Response 
+
+```json
+{
+      "id": 514462113,
+      "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+      "name": "Bientôt",
+      "color": "f1c40f"
+}
+```
 ***
 ***
 ### Users
