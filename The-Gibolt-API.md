@@ -18,7 +18,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ### Repositories
-#### Repositories - List Repositories 
+#### Repositories - List repositories 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all repositories from Kozea :_
@@ -37,7 +37,7 @@ _List all repositories from Kozea :_
 ]
 ```
 ***
-#### Repositories - Get a Single Repository 
+#### Repositories - Get a single repository 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single ticket from Kozea :_
@@ -57,7 +57,7 @@ _Get a single ticket from Kozea :_
 ***
 ***
 ### Milestones
-#### Milestones - List Milestones
+#### Milestones - List milestones
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all milestones from a repository :_
@@ -92,7 +92,7 @@ _List all milestones from a repository :_
 ]
 ```
 ***
-#### Milestones - Get a single Milestone 
+#### Milestones - Get a single milestone 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single milestone from Kozea :_
@@ -116,7 +116,7 @@ _Get a single milestone from Kozea :_
     "closed_at": null
 }
 ```
-#### Milestones - Update a single Milestone
+#### Milestones - Update a single milestone
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Update a single milestone from Kozea :_
@@ -160,7 +160,7 @@ _Update a single milestone from Kozea :_
 ***
 ***
 ### Tickets
-#### Tickets - List Tickets 
+#### Tickets - List tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all tickets from Kozea :_
@@ -248,7 +248,7 @@ _List all tickets from Kozea :_
 
 ```
 ***
-#### Tickets - Get a single Ticket
+#### Tickets - Get a single ticket
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single ticket from Kozea :_
@@ -317,7 +317,7 @@ _Get a single ticket from Kozea :_
     }
   }
 ```
-#### Tickets - Create a single Ticket
+#### Tickets - Create a single ticket
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Create a single ticket for Kozea :_
@@ -328,7 +328,7 @@ _Create a single ticket for Kozea :_
 ```json
 ```
 
-#### Tickets - Edit a single Ticket
+#### Tickets - Edit a single ticket
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Edit a single ticket from Kozea :_
@@ -373,7 +373,7 @@ _List all comments from a ticket :_
 
 ```
 ***
-#### Comments - Get a single Ticket's Comments
+#### Comments - Get a single ticket's comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single comments from a repository :_
@@ -400,7 +400,7 @@ _Get a single comments from a repository :_
 ***
 ***
 ### Labels
-#### Labels - List Labels
+#### Labels - List labels
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all labels from a milestone :_
@@ -422,7 +422,7 @@ _List all labels from a milestone :_
 ]
 ```
 ***
-#### Labels - Get a single Label
+#### Labels - Get a single label
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single label from a milestone :_
@@ -439,7 +439,7 @@ _Get a single label from a milestone :_
       "color": "f1c40f"
 }
 ```
-#### Labels - Update a single Label
+#### Labels - Update a single label
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Update a single label from Kozea :_
@@ -530,7 +530,7 @@ _Get a single user from Kozea :_
   }
 ```
 ***
-#### Users - Update a single User
+#### Users - Update a single user
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Update a single user from Kozea :_
@@ -556,6 +556,7 @@ _Update a single user from Kozea :_
         "repos": null,
         "milestones" : null
       }
+   ]
 }
 ```
 #### Response 
@@ -672,7 +673,7 @@ _Get a single role from Kozea :_
     ]
   }
 ```
-#### Roles - Create a single Role
+#### Roles - Create a single role
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Create a single role for Kozea :_
