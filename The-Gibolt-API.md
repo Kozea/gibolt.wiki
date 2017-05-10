@@ -187,6 +187,17 @@ _List all tickets from Kozea :_
 ]
 
 ```
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single ticket from Kozea :_
+
+`/tickets/:number`
+
+#### Response 
+
+```json
+
+```
 
 ***
 ***
