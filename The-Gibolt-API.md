@@ -285,6 +285,10 @@ _Create a single ticket for Kozea :_
 
 `/tickets`
 
+#### Response
+```json
+```
+
 #### Tickets - Edit a single Ticket
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -293,6 +297,8 @@ _Edit a single ticket from Kozea :_
 `/tickets/:number`
 
 #### Response 
+```json
+```
 
 ***
 ***
