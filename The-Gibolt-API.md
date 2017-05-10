@@ -36,6 +36,7 @@ _List all repositories from Kozea :_
   }
 ]
 ```
+***
 #### Repositories - Get a Single Repository 
 ![get](https://i.imgur.com/19sGqFi.png)
 
@@ -90,7 +91,7 @@ _List all milestones from a repository :_
 
 ]
 ```
-
+***
 #### Milestones - Get a single Milestone 
 ![get](https://i.imgur.com/19sGqFi.png)
 
