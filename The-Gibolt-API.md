@@ -14,7 +14,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### Users
 * ### Circles
 * ### Roles
-* ### Compte-rendus
+* ### Reports
 ***
 ***
 ### Repositories
