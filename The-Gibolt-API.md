@@ -497,9 +497,7 @@ _List all users from Kozea :_
     "roles": [
       {
         "id": 1,
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
+        "name": "1er lien"
       },
     ],
   },
@@ -522,9 +520,7 @@ _Get a single user from Kozea :_
     "roles": [
       {
         "id": 1,
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
+        "name": "1er lien"
       }
     ]
   }
@@ -543,8 +539,6 @@ _Update a single user from Kozea :_
 | ------------- | ------------- | ------------- |
 | roles.id | int  | The id roles of the user. |
 | roles.name | string  | The name roles of the user. |
-| roles.repos | string  |  The repos name for the roles of the user. |
-| roles.milestones | string  | The milestones names for the roles of the user. |
 
 #### Example
 ```json
@@ -552,9 +546,7 @@ _Update a single user from Kozea :_
     "roles": [
       {
         "id": 4,
-        "name": "2nd lien",
-        "repos": null,
-        "milestones" : null
+        "name": "2nd lien"
       }
    ]
 }
@@ -567,9 +559,7 @@ _Update a single user from Kozea :_
     "roles": [
       {
         "id": 4,
-        "name": "2nd lien",
-        "repos": null,
-        "milestones" : null
+        "name": "2nd lien"
       }
     ]
   }
@@ -636,8 +626,6 @@ _List all roles from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "repos": null,
-    "milestones": null,
     "circles": [
       {
         "id": 2,
@@ -662,8 +650,6 @@ _Get a single role from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "repos": null,
-    "milestones": null,
     "circles": [
       {
         "id": 2,
