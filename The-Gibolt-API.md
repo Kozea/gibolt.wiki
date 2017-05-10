@@ -46,11 +46,11 @@ _Get a single ticket from Kozea :_
 #### Response 
 
 ```json
- {
-    "id": 1851271,
-    "name": "Multicorn",
-    "description": "Data Access Library"
-  },
+{
+   "id": 1851271,
+   "name": "Multicorn",
+   "description": "Data Access Library"
+},
 ```
 
 ***
