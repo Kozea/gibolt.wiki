@@ -705,23 +705,25 @@ _Update a role from Kozea :_
 #### Example
 ```json
 {
-    "roles": [
+  "name": "1er lien",
+  "circles": [
       {
-        "id": 4,
-        "name": "2nd lien"
+        "name": "DevOp's",
+        "parent" : "1er cercle"
       }
-   ]
+    ]
 }
 ```
 #### Response 
 ```json
-  {
-    "login": "liZe",
-    "id": 952243,
-    "roles": [
+ {
+    "id": 1,
+    "name": "1er lien",
+    "circles": [
       {
-        "id": 4,
-        "name": "2nd lien"
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
       }
     ]
   }
