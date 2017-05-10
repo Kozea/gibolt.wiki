@@ -50,7 +50,7 @@ _Get a single ticket from Kozea :_
    "id": 1851271,
    "name": "Multicorn",
    "description": "Data Access Library"
-},
+}
 ```
 
 ***
@@ -80,12 +80,6 @@ _List all milestones from a repository :_
         "number": 5,
         "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
         "description": "",
-        "creator": {
-            "login": "liZe",
-            "id": 952243,
-            "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-            "html_url": "https://github.com/liZe"
-        },
         "open_issues": 8,
         "closed_issues": 2,
         "state": "open",
@@ -107,7 +101,19 @@ _Get a single milestone from Kozea :_
 #### Response 
 
 ```json
-
+{
+    "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+    "id": 2238860,
+    "number": 5,
+    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
+    "description": "",
+    "open_issues": 8,
+    "closed_issues": 2,
+    "state": "open",
+    "updated_at": "2017-03-27T15:46:56Z",
+    "due_on": "2017-04-30T07:00:00Z",
+    "closed_at": null
+}
 ```
 
 ***
