@@ -455,7 +455,6 @@ _List all users from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
 | roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
 
 #### Response 
@@ -465,14 +464,9 @@ _List all users from Kozea :_
   {
     "login": "liZe",
     "id": 952243,
-    "circles": [
-      {
-        "id": 2,
-        "name": "DevOp's"
-      },
-    ],
     "roles": [
       {
+        "id": 1,
         "name": "1er lien",
         "repos": null,
         "milestones" : null
@@ -495,20 +489,57 @@ _Get a single user from Kozea :_
   {
     "login": "liZe",
     "id": 952243,
-    "circles": [
-      {
-        "id": 2,
-        "name": "DevOp's"
-      },
-    ],
     "roles": [
       {
+        "id": 1,
         "name": "1er lien",
         "repos": null,
         "milestones" : null
       }
     ]
   }
+```
+***
+#### Users - Update a single User
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Update a single user from Kozea :_
+
+`/users/:login`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| title | string  | The title of the milestone. |
+| state | string  | The state of the milestone. Either open or closed. Default: open |
+| description | string  |  	A description of the milestone. |
+| due_on | string  | The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. |
+
+#### Example
+```json
+{
+    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
+    "description": "",
+    "state": "open",
+    "due_on": "2017-04-30T07:00:00Z"
+}
+```
+#### Response 
+```json
+{
+    "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+    "id": 2238860,
+    "number": 5,
+    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
+    "description": "",
+    "open_issues": 8,
+    "closed_issues": 2,
+    "state": "open",
+    "updated_at": "2017-03-27T15:46:56Z",
+    "due_on": "2017-04-30T07:00:00Z",
+    "closed_at": null
+}
 ```
 ***
 ***
@@ -520,13 +551,6 @@ _List all circles from Kozea :_
 
 `/circles`
 
-#### Parameters 
-
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
-
 #### Response 
 
 ```json
@@ -534,14 +558,7 @@ _List all circles from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
-      }
-    ]
+    "parent": "1er cercle"
   }
 ]
 ```
@@ -559,14 +576,7 @@ _Get a single circle from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
-      }
-    ]
+    "parent": "1er cercle"
   }
 ```
 ***
@@ -591,6 +601,7 @@ _List all roles from Kozea :_
 ```json
 [
   {
+    "id": 1,
     "name": "1er lien",
     "repos": null,
     "milestones": null,
