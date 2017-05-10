@@ -342,7 +342,6 @@ _Edit a single ticket from Kozea :_
 ***
 ***
 ### Comments
-
 #### Comments - List Ticket's Comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
@@ -486,7 +485,6 @@ _List all users from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
 | roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
 
 #### Response 
@@ -496,14 +494,9 @@ _List all users from Kozea :_
   {
     "login": "liZe",
     "id": 952243,
-    "circles": [
-      {
-        "id": 2,
-        "name": "DevOp's"
-      },
-    ],
     "roles": [
       {
+        "id": 1,
         "name": "1er lien",
         "repos": null,
         "milestones" : null
@@ -526,14 +519,9 @@ _Get a single user from Kozea :_
   {
     "login": "liZe",
     "id": 952243,
-    "circles": [
-      {
-        "id": 2,
-        "name": "DevOp's"
-      },
-    ],
     "roles": [
       {
+        "id": 1,
         "name": "1er lien",
         "repos": null,
         "milestones" : null
@@ -551,13 +539,6 @@ _List all circles from Kozea :_
 
 `/circles`
 
-#### Parameters 
-
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
-
 #### Response 
 
 ```json
@@ -565,14 +546,7 @@ _List all circles from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
-      }
-    ]
+    "parent": "1er cercle"
   }
 ]
 ```
@@ -590,14 +564,7 @@ _Get a single circle from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "name": "1er lien",
-        "repos": null,
-        "milestones" : null
-      }
-    ]
+    "parent": "1er cercle"
   }
 ```
 ***
@@ -622,6 +589,7 @@ _List all roles from Kozea :_
 ```json
 [
   {
+    "id": 1,
     "name": "1er lien",
     "repos": null,
     "milestones": null,
@@ -641,12 +609,13 @@ _List all roles from Kozea :_
 
 _Get a single role from Kozea :_
 
-`/roles/:name`
+`/roles/:id`
 
 #### Response 
 
 ```json
   {
+    "id": 1,
     "name": "1er lien",
     "repos": null,
     "milestones": null,
