@@ -116,6 +116,16 @@ _Get a single milestone from Kozea :_
     "closed_at": null
 }
 ```
+#### Milestones - Update a single Milestone
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Update a single milestone from Kozea :_
+
+`/:repo/milestones/:number`
+
+#### Response 
+```json
+```
 
 ***
 ***
@@ -406,7 +416,6 @@ _Get a single label from a milestone :_
 ### Users
 #### Users - List users
 ![get](https://i.imgur.com/19sGqFi.png)
-![post](https://i.imgur.com/NtGNajW.png)
 
 _List all users from Kozea :_
 
