@@ -278,7 +278,6 @@ _Get a single ticket from Kozea :_
       }
     ],
     "state": "open",
-    "locked": false,
     "assignee": {
       "login": "Romlie",
       "id": 25310926,
