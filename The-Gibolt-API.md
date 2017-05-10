@@ -126,7 +126,6 @@ _Update a single milestone from Kozea :_
 #### Response 
 ```json
 ```
-
 ***
 ***
 ### Tickets
@@ -609,12 +608,3 @@ _Create a single role for Kozea :_
 #### Response
 ```json
 ```
-***
-***
-### Reports
-#### Reports - List all reports
-![get](https://i.imgur.com/19sGqFi.png)
-
-_List all reports from Kozea :_
-
-`/reports`
