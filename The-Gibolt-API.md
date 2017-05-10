@@ -694,7 +694,36 @@ _Create a single role for Kozea :_
 
 `/roles`
 
-#### Response
-```json
+#### Parameters 
 
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| name | string  | **Required**. Name of the role. |
+| circles | array of string  | **Required**. Name + parent of the circle  |
+
+#### Example
+```json
+{
+  "name": "1er lien",
+  "circles": [
+      {
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+      }
+    ]
+}
+```
+#### Response 
+```json
+ {
+    "id": 1,
+    "name": "1er lien",
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+      }
+    ]
+  }
 ```
