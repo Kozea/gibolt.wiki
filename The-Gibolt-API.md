@@ -390,7 +390,7 @@ _Get a single label from a milestone :_
 
 _List all users from Kozea :_
 
-`/users'
+`/users`
 
 #### Parameters 
 
@@ -430,7 +430,7 @@ _List all users from Kozea :_
 
 _Get a single user from Kozea :_
 
-`/users/:login'
+`/users/:login`
 
 #### Response 
 
