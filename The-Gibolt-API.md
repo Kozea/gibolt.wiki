@@ -122,7 +122,7 @@ _Get a single milestone from Kozea :_
 ### Tickets
 #### Tickets - List Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
+![post](https://i.imgur.com/NtGNajW.png)
 
 _List all tickets from Kozea :_
 
@@ -386,7 +386,7 @@ _Get a single label from a milestone :_
 ### Users
 #### Users - List users
 ![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
+![post](https://i.imgur.com/NtGNajW.png)
 
 _List all users from Kozea :_
 
