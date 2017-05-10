@@ -175,6 +175,8 @@ _List all tickets from Kozea :_
 ]
 
 ```
+
+#### Tickets - Get a Single Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single ticket from Kozea :_
