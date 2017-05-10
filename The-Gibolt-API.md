@@ -397,8 +397,8 @@ _List all users from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circles | string  | A list of comma separated circle names. Example: 1er cercle, DevOp's |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+| circles | string  | A list of comma separated circles names. Example: 1er cercle, DevOp's |
+| roles | string  | A list of comma separated roles names. Example: 1er lien, Facilitateur |
 
 #### Response 
 
@@ -468,7 +468,7 @@ _List all circles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+| roles | string  | A list of comma separated roles names. Example: 1er lien, Facilitateur |
 
 #### Response 
 
@@ -477,7 +477,7 @@ _List all circles from Kozea :_
   {
     "id": 1,
     "name": "DevOp's",
-    "parents": "1er cercle",
+    "parent": "1er cercle",
     "roles": [
       {
         "name": "1er lien",
@@ -502,7 +502,7 @@ _Get a single circle from Kozea :_
   {
     "id": 1,
     "name": "DevOp's",
-    "parents": "1er cercle",
+    "parent": "1er cercle",
     "roles": [
       {
         "name": "1er lien",
@@ -512,5 +512,63 @@ _Get a single circle from Kozea :_
     ]
   }
 ```
+***
+***
+### Roles
+#### Roles - List roles
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all roles from Kozea :_
+
+`/roles`
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circles | string  | A list of comma separated circles names. Example: 1er lien, Facilitateur |
+
+#### Response 
+
+```json
+[
+  {
+    "name": "1er lien",
+    "repos": null,
+    "milestone": null,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's",
+        "parent": "1er cercle"
+      }
+    ]
+  }
+]
+```
+***
+#### Roles - Get a single role
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single role from Kozea :_
+
+`/role/:name`
+
+#### Response 
+
+```json
+  {
+    "name": "1er lien",
+    "repos": null,
+    "milestone": null,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's",
+        "parent": "1er cercle"
+      }
+    ]
+  }
 ***
 ***
