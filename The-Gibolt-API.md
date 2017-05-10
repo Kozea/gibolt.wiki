@@ -122,7 +122,6 @@ _Get a single milestone from Kozea :_
 ### Tickets
 #### Tickets - List Tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
-![put](https://i.imgur.com/LrJWD3J.png)
 
 _List all tickets from Kozea :_
 
@@ -212,6 +211,7 @@ _List all tickets from Kozea :_
 ***
 #### Tickets - Get a single Ticket
 ![get](https://i.imgur.com/19sGqFi.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Get a single ticket from Kozea :_
 
