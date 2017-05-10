@@ -453,3 +453,64 @@ _Get a single user from Kozea :_
     ]
   }
 ```
+***
+***
+### Circles
+#### Circles - List circles
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all circles from Kozea :_
+
+`/circles`
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
+
+#### Response 
+
+```json
+[
+  {
+    "id": 1,
+    "name": "DevOp's",
+    "parents": "1er cercle",
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+]
+```
+***
+#### Circles - Get a single circles
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single circle from Kozea :_
+
+`/circles/:id`
+
+#### Response 
+
+```json
+  {
+    "id": 1,
+    "name": "DevOp's",
+    "parents": "1er cercle",
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+```
+***
+***
