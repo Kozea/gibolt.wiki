@@ -219,7 +219,64 @@ _Get a single ticket from Kozea :_
 #### Response 
 
 ```json
+  {
+    "html_url": "https://github.com/Kozea/gibolt/tickets/44",
+    "id": 211734332,
+    "number": 44,
+    "title": "L'API est codée",
+    "body": "",
+    "user": {
+      "login": "liZe",
+      "id": 952243,
+      "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+      "html_url": "https://github.com/liZe"
+    },
+    "labels": [
+      {
+        "id": 514462113,
+        "name": "Bientôt",
+        "color": "f1c40f"
+      }
+    ],
+    "state": "open",
+    "locked": false,
+    "assignee": {
+      "login": "Romlie",
+      "id": 25310926,
+      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+      "html_url": "https://github.com/Romlie"
 
+    },
+    "assignees": [
+      {
+        "login": "Romlie",
+        "id": 25310926,
+        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+        "html_url": "https://github.com/Romlie"
+      }
+    ],
+    "milestone": {
+      "url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+      "id": 2238860,
+      "number": 5,
+      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "description": "",
+      "state": "open",
+      "updated_at": "2017-03-27T15:46:56Z",
+      "due_on": "2017-04-30T07:00:00Z",
+      "closed_at": null
+    },
+    "comments": 0,
+    "updated_at": "2017-05-02T11:50:17Z",
+    "closed_at": null,
+    "repository": {
+      "id": 33362563,
+      "name": "gibolt",
+      "html_url": "https://github.com/Kozea/gibolt",
+      "description": "Git for Usain Bolt"
+    }
+  }
 ```
 
 ***
