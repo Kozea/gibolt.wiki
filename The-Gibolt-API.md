@@ -123,8 +123,39 @@ _Update a single milestone from Kozea :_
 
 `/:repo/milestones/:number`
 
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| title | string  | The title of the milestone. |
+| state | string  | The state of the milestone. Either open or closed. Default: open |
+| description | string  |  	A description of the milestone. |
+| due_on | string  | The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. |
+
+#### Example
+```json
+{
+    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
+    "description": "",
+    "state": "open",
+    "due_on": "2017-04-30T07:00:00Z"
+}
+```
 #### Response 
 ```json
+{
+    "html_url": "https://github.com/Kozea/gibolt/milestone/5",
+    "id": 2238860,
+    "number": 5,
+    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
+    "description": "",
+    "open_issues": 8,
+    "closed_issues": 2,
+    "state": "open",
+    "updated_at": "2017-03-27T15:46:56Z",
+    "due_on": "2017-04-30T07:00:00Z",
+    "closed_at": null
+}
 ```
 ***
 ***
@@ -137,7 +168,6 @@ _List all tickets from Kozea :_
 `/tickets`
 
 #### Parameters 
-
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
