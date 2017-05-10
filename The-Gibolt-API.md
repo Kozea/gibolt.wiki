@@ -530,6 +530,50 @@ _Get a single user from Kozea :_
   }
 ```
 ***
+#### Users - Update a single User
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Update a single user from Kozea :_
+
+`/users/:login`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles.id | int  | The id roles of the user. |
+| roles.name | string  | The name roles of the user. |
+| roles.repos | string  |  The repos name for the roles of the user. |
+| roles.milestones | string  | The milestones names for the roles of the user. |
+
+#### Example
+```json
+{
+    "roles": [
+      {
+        "id": 4,
+        "name": "2nd lien",
+        "repos": null,
+        "milestones" : null
+      }
+}
+```
+#### Response 
+```json
+  {
+    "login": "liZe",
+    "id": 952243,
+    "roles": [
+      {
+        "id": 4,
+        "name": "2nd lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+```
+***
 ***
 ### Circles
 #### Circles - List circles
