@@ -423,3 +423,33 @@ _List all users from Kozea :_
   },
 ]
 ```
+***
+#### Users - Get a single user
+![get](https://i.imgur.com/19sGqFi.png)
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Get a single user from Kozea :_
+
+`/users/:login'
+
+#### Response 
+
+```json
+  {
+    "login": "liZe",
+    "id": 952243,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's"
+      }
+    ],
+    "roles": [
+      {
+        "name": "1er lien",
+        "repos": null,
+        "milestones" : null
+      }
+    ]
+  }
+```
