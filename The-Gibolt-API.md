@@ -590,3 +590,13 @@ _Get a single role from Kozea :_
     ]
   }
 ```
+#### Roles - Create a single Role
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a single role for Kozea :_
+
+`/roles`
+
+#### Response
+```json
+```
