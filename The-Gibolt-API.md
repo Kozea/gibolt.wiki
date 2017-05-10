@@ -91,7 +91,7 @@ _List all milestones from a repository :_
 ]
 ```
 
-#### Milestones - Get a Single Milestone 
+#### Milestones - Get a single Milestone 
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single milestone from Kozea :_
@@ -209,7 +209,7 @@ _List all tickets from Kozea :_
 
 ```
 ***
-#### Tickets - Get a Single Ticket
+#### Tickets - Get a single Ticket
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _Get a single ticket from Kozea :_
@@ -286,7 +286,7 @@ _Get a single ticket from Kozea :_
 #### Comments - List Ticket's Comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all comments from a repository :_
+_List all comments from a ticket :_
 
 `/:repo/tickets/comments`
 
@@ -313,7 +313,31 @@ _List all comments from a repository :_
 ]
 
 ```
+***
+#### Comments - Get a single Ticket's Comments
+![get](https://i.imgur.com/19sGqFi.png)
 
+_Get a single comments from a repository :_
+
+`/:repo/tickets/comments/:id`
+
+#### Response 
+```json
+    {
+        "html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
+        "id": 282734049,
+        "issue_id": 211734332,
+        "user": {
+            "login": "JordanKozea",
+            "id": 25582218,
+            "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
+            "html_url": "https://github.com/JordanKozea"
+        },
+        "created_at": "2017-02-27T14:42:46Z",
+        "updated_at": "2017-02-27T14:42:46Z",
+        "body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
+    }
+```
 ***
 ***
 ### Labels
