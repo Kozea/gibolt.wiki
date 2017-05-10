@@ -128,12 +128,6 @@ _List all tickets from Kozea :_
         "name": "Bientôt",
         "color": "f1c40f",
         "default": false
-      },
-      {
-        "id": 514462139,
-        "name": "Dévops",
-        "color": "6e6186",
-        "default": false
       }
     ],
     "state": "open",
@@ -151,12 +145,6 @@ _List all tickets from Kozea :_
         "id": 25310926,
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
         "html_url": "https://github.com/Romlie"
-      },
-      {
-        "login": "Maellepnt",
-        "id": 27198899,
-        "avatar_url": "https://avatars1.githubusercontent.com/u/27198899?v=3",
-        "html_url": "https://github.com/Maellepnt"
       }
     ],
     "milestone": {
