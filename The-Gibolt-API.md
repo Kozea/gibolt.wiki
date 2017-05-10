@@ -33,7 +33,7 @@ _List all repositories from Kozea :_
     "id": 1851271,
     "name": "Multicorn",
     "description": "Data Access Library"
-  },
+  }
 ]
 ```
 #### Repositories - Get a Single Repository 
