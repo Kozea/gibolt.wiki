@@ -495,7 +495,7 @@ _List all circles from Kozea :_
 [
   {
     "id": 2,
-    "name": "DevOp's,
+    "name": "DevOp's",
     "parent": "1er cercle",
     "roles": [
       {
@@ -520,13 +520,72 @@ _Get a single circle from Kozea :_
 ```json
   {
     "id": 2,
-    "name": "DevOp's,
+    "name": "DevOp's",
     "parent": "1er cercle",
     "roles": [
       {
         "name": "1er lien",
         "repos": null,
         "milestones" : null
+      }
+    ]
+  }
+```
+***
+***
+### Roles
+#### Roles - List roles
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all roles from Kozea :_
+
+`/roles`
+
+#### Parameters 
+
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circles | string  | A list of comma separated circles names. Example: 1er cercle, DevOp's |
+
+#### Response 
+
+```json
+[
+  {
+    "name": "1er lien",
+    "repos": null,
+    "milestones": null,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+      }
+    ]
+  }
+]
+```
+***
+#### Roles - Get a single role
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single role from Kozea :_
+
+`/roles/:name`
+
+#### Response 
+
+```json
+  {
+    "name": "1er lien",
+    "repos": null,
+    "milestones": null,
+    "circles": [
+      {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
       }
     ]
   }
