@@ -603,6 +603,12 @@ _List all circles from Kozea :_
 
 `/circles`
 
+#### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles | array of strings  | Ids and names associate to roles. |
+
 #### Response 
 
 ```json
@@ -611,6 +617,12 @@ _List all circles from Kozea :_
     "id": 2,
     "name": "DevOp's",
     "parent": "1er cercle"
+    "roles": [
+      {
+        "id": 4,
+        "name": "1er lien"
+      }
+    ]
   }
 ]
 ```
@@ -628,7 +640,13 @@ _Get a single circle from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle"
+    "parent": "1er cercle",
+    "roles": [
+      {
+        "id": 4,
+        "name": "1er lien"
+      }
+    ]
   }
 ```
 ***
@@ -645,7 +663,7 @@ _List all roles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circles | array of strings  | Name and parent associate to circle. |
+| circle | array of strings  | Name and parent associate to circle. |
 
 #### Response 
 
@@ -654,13 +672,11 @@ _List all roles from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circle": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
+    }
   }
 ]
 ```
@@ -678,13 +694,11 @@ _Get a single role from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circles": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
+    }
   }
 ```
 #### Roles - Update a role
@@ -699,19 +713,17 @@ _Update a role from Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | name | string   | Name of the role. |
-| circles.name | string  | Name of the circle's role. |
-| circles.parent | string  | The name parent's circle. |
+| circle.name | string  | Name of the circle's role. |
+| circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
   "name": "1er lien",
-  "circles": [
-      {
+  "circles": {
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
+   }
 }
 ```
 #### Response 
@@ -719,14 +731,12 @@ _Update a role from Kozea :_
  {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circles": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
-  }
+   }
+}
 ```
 
 #### Roles - Create a single role
@@ -741,19 +751,17 @@ _Create a single role for Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | name | string  | **Required**. Name of the role. |
-| circles.name | string  | Name of the circle's role. |
-| circles.parent | string  | The name parent's circle. |
+| circle.name | string  | Name of the circle's role. |
+| circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
   "name": "1er lien",
-  "circles": [
-      {
+  "circles": {
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
+   }
 }
 ```
 #### Response 
@@ -761,12 +769,10 @@ _Create a single role for Kozea :_
  {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circles": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-      }
-    ]
-  }
+     }
+}
 ```
