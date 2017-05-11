@@ -324,8 +324,18 @@ _Update a single ticket from Kozea :_
 
 `/tickets/:number`
 
+#### Parameters
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| title | string  | The name of the label. |
+| body | string  | A 6 character hex code, without the leading #, identifying the color.|
+| body | string  | A 6 character hex code, without the leading #, identifying the color.|
+| body | string  | A 6 character hex code, without the leading #, identifying the color.|
+
 #### Response 
 ```json
+
 ```
 ***
 #### Tickets - Create a single ticket
@@ -531,9 +541,9 @@ _List all users from Kozea :_
       {
         "id": 5,
         "name": "1er lien"
-      },
-    ],
-  },
+      }
+    ]
+  }
 ]
 ```
 ***
