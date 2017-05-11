@@ -28,13 +28,11 @@ _List all repositories from Kozea :_
 #### Response 
 
 ```json
-[
-  {
-    "id": 1851271,
-    "name": "Multicorn",
-    "description": "Data Access Library"
-  }
-]
+[{
+	"id": 1851271,
+	"name": "Multicorn",
+	"description": "Data Access Library"
+}]
 ```
 ***
 #### Repositories - Get a single repository 
@@ -48,9 +46,9 @@ _Get a single ticket from Kozea :_
 
 ```json
 {
-   "id": 1851271,
-   "name": "Multicorn",
-   "description": "Data Access Library"
+	"id": 1851271,
+	"name": "Multicorn",
+	"description": "Data Access Library"
 }
 ```
 
@@ -75,19 +73,19 @@ _List all milestones from a repository :_
 ```json
 [
 
-    {
-        "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-        "id": 2238860,
-        "number": 5,
-        "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-        "description": "",
-        "open_issues": 8,
-        "closed_issues": 2,
-        "state": "open",
-        "updated_at": "2017-03-27T15:46:56Z",
-        "due_on": "2017-04-30T07:00:00Z",
-        "closed_at": null
-    }
+	{
+		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+		"id": 2238860,
+		"number": 5,
+		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"description": "",
+		"open_issues": 8,
+		"closed_issues": 2,
+		"state": "open",
+		"updated_at": "2017-03-27T15:46:56Z",
+		"due_on": "2017-04-30T07:00:00Z",
+		"closed_at": null
+	}
 
 ]
 ```
@@ -103,17 +101,17 @@ _Get a single milestone from Kozea :_
 
 ```json
 {
-    "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-    "id": 2238860,
-    "number": 5,
-    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
-    "description": "",
-    "open_issues": 8,
-    "closed_issues": 2,
-    "state": "open",
-    "updated_at": "2017-03-27T15:46:56Z",
-    "due_on": "2017-04-30T07:00:00Z",
-    "closed_at": null
+	"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+	"id": 2238860,
+	"number": 5,
+	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"description": "",
+	"open_issues": 8,
+	"closed_issues": 2,
+	"state": "open",
+	"updated_at": "2017-03-27T15:46:56Z",
+	"due_on": "2017-04-30T07:00:00Z",
+	"closed_at": null
 }
 ```
 ***
@@ -136,10 +134,10 @@ _Update a single milestone from Kozea :_
 #### Example
 ```json
 {
-    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
-    "description": "",
-    "state": "open",
-    "due_on": "2017-04-30T07:00:00Z"
+	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"description": "",
+	"state": "open",
+	"due_on": "2017-04-30T07:00:00Z"
 }
 ```
 #### Response 
