@@ -116,6 +116,7 @@ _Get a single milestone from Kozea :_
     "closed_at": null
 }
 ```
+***
 #### Milestones - Update a single milestone
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -316,6 +317,18 @@ _Get a single ticket from Kozea :_
     }
   }
 ```
+***
+#### Tickets - Update a single ticket
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Update a single ticket from Kozea :_
+
+`/tickets/:number`
+
+#### Response 
+```json
+```
+***
 #### Tickets - Create a single ticket
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -324,17 +337,7 @@ _Create a single ticket for Kozea :_
 `/tickets`
 
 #### Response
-```json
-```
 
-#### Tickets - Edit a single ticket
-![post](https://i.imgur.com/NtGNajW.png)
-
-_Edit a single ticket from Kozea :_
-
-`/tickets/:number`
-
-#### Response 
 ```json
 ```
 
@@ -438,6 +441,7 @@ _Get a single label from a milestone :_
       "color": "f1c40f"
 }
 ```
+***
 #### Labels - Update a single label
 ![put](https://i.imgur.com/LrJWD3J.png)
 
@@ -468,6 +472,7 @@ _Update a label from Kozea :_
  "color": "f1c40f"
 }
 ```
+***
 #### Labels - Create a single label
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -694,6 +699,7 @@ _Get a single role from Kozea :_
     }
   }
 ```
+***
 #### Roles - Update a role
 ![put](https://i.imgur.com/LrJWD3J.png)
 
@@ -731,7 +737,7 @@ _Update a role from Kozea :_
    }
 }
 ```
-
+***
 #### Roles - Create a single role
 ![post](https://i.imgur.com/NtGNajW.png)
 
@@ -832,7 +838,7 @@ _Get a single report from Kozea :_
 
 _Update a report from Kozea :_
 
-`/report/:id`
+`/reports/:id`
 
 #### Inputs 
 
