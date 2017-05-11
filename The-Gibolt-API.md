@@ -826,3 +826,80 @@ _Get a single report from Kozea :_
     "content" : ""
   }
 ```
+***
+#### Reports - Update a report
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_Update a report from Kozea :_
+
+`/report/:id`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| content |  string  |  The content of the report. |
+
+#### Example
+```json
+{
+  "content": "Architecture Backoffice"
+}
+```
+#### Response 
+```json
+  {
+    "id": 10,
+    "circle": {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+     },
+    "type": "Gouvernance",
+    "created_at" : "2017-02-27T14:42:46Z",
+    "content" : "Architecture Backoffice"
+  }
+```
+***
+#### Reports - Create a single report
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a single report for Kozea :_
+
+`/reports`
+
+#### Parameters 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circle | array of strings  | Name, id and parent associate to circle. |
+| type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
+| content |  string  |  The content of the report. |
+
+#### Example
+```json
+  {
+    "circle": {
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+     },
+    "type": "Gouvernance",
+    "created_at" : "2017-02-27T14:42:46Z",
+    "content" : "Architecture Backoffice"
+  }
+```
+#### Response 
+```json
+  {
+    "id": 10,
+    "circle": {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+     },
+    "type": "Gouvernance",
+    "created_at" : "2017-02-27T14:42:46Z",
+    "content" : "Architecture Backoffice"
+  }
+```
