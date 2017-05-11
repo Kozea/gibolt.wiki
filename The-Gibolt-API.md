@@ -6,14 +6,14 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ## Summary
-* ### [Repositories](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#repositories)
+* ### [Repositories](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories-1)
 * ### [Milestones](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones-1)
-* ### [Comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#comments)
-* ### [Labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#labels)
-* ### [Users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#users)
-* ### [Circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#circles)
-* ### [Roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#roles)
-* ### [Reports](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#_edit#reports)
+* ### [Comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments-1)
+* ### [Labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels-1)
+* ### [Users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users-1)
+* ### [Circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles-1)
+* ### [Roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles-1)
+* ### [Reports](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports-1)
 ***
 ***
 ### Repositories
