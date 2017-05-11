@@ -8,7 +8,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ## Summary
 * ### Repositories ✓
 * ### Milestones ✓
-* ### Tickets
+* ### Tickets ✓
 * ### Comments ✓
 * ### Labels ✓
 * ### Users ✓
