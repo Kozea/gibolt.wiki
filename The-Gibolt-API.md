@@ -688,7 +688,7 @@ _Get a single role from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles": {
+    "circle": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
@@ -714,7 +714,7 @@ _Update a role from Kozea :_
 ```json
 {
   "name": "1er lien",
-  "circles": {
+  "circle": {
         "name": "DevOp's",
         "parent" : "1er cercle"
    }
@@ -725,7 +725,7 @@ _Update a role from Kozea :_
  {
     "id": 1,
     "name": "1er lien",
-    "circles": {
+    "circle": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
@@ -752,7 +752,7 @@ _Create a single role for Kozea :_
 ```json
 {
   "name": "1er lien",
-  "circles": {
+  "circle": {
         "name": "DevOp's",
         "parent" : "1er cercle"
    }
@@ -763,7 +763,7 @@ _Create a single role for Kozea :_
  {
     "id": 1,
     "name": "1er lien",
-    "circles": {
+    "circle": {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
