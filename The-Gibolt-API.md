@@ -6,7 +6,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 ***
 ***
 ## Summary
-* ### [Repositories](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#Repositories)
+* ### [Repositories](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories)
 * ### Milestones ✓
 * ### Tickets ✓
 * ### Comments ✓
