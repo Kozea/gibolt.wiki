@@ -118,7 +118,7 @@ _Get a single milestone from Kozea :_
 ```
 ***
 #### Milestones - Update a single milestone
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a single milestone from Kozea :_
 
