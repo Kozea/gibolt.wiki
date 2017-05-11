@@ -574,7 +574,6 @@ _Update a single user from Kozea :_
 {
     "roles": [
       {
-        "id": 6,
         "name": "2nd lien"
       }
    ]
