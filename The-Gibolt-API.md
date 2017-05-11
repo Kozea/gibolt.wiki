@@ -656,7 +656,7 @@ _List all roles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name and parent associate to circle. |
+| circle | array of strings  | Name, id and parent associate to circle. |
 
 #### Response 
 
@@ -768,4 +768,61 @@ _Create a single role for Kozea :_
         "parent" : "1er cercle"
      }
 }
+```
+***
+***
+### Reports
+#### Reports - List reports
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all reports from Kozea :_
+
+`/reports`
+
+#### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circle | array of strings  | Name, id and parent associate to circle. |
+| type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
+#### Response 
+
+```json
+[
+  {
+    "id": 10,
+    "circle": {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+     }
+    "type": "Gouvernance",
+    "created_at" : "2017-02-27T14:42:46Z",
+    "content" : ""
+  }
+]
+```
+***
+#### Reports - Get a single report
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single report from Kozea :_
+
+`/report/:id`
+
+#### Response 
+
+```json
+  {
+    "id": 10,
+    "circle": {
+        "id": 2,
+        "name": "DevOp's",
+        "parent" : "1er cercle"
+     }
+    "type": "Gouvernance",
+    "created_at" : "2017-02-27T14:42:46Z",
+    "content" : ""
+  }
 ```
