@@ -307,7 +307,7 @@ _Get a single ticket from Kozea :_
 ```
 ***
 #### Tickets - Update a single ticket
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a single ticket from Kozea :_
 
