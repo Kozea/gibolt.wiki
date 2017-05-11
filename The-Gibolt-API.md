@@ -603,12 +603,6 @@ _List all circles from Kozea :_
 
 `/circles`
 
-#### Parameters 
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | array of strings  | Ids and names associate to roles. |
-
 #### Response 
 
 ```json
