@@ -616,7 +616,7 @@ _List all circles from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle"
+    "parent": "1er cercle",
     "roles": [
       {
         "id": 4,
@@ -640,7 +640,7 @@ _Get a single circle from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle"
+    "parent": "1er cercle",
     "roles": [
       {
         "id": 4,
