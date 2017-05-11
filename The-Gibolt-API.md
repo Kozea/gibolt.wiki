@@ -143,17 +143,17 @@ _Update a single milestone from Kozea :_
 #### Response 
 ```json
 {
-    "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-    "id": 2238860,
-    "number": 5,
-    "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",           
-    "description": "",
-    "open_issues": 8,
-    "closed_issues": 2,
-    "state": "open",
-    "updated_at": "2017-03-27T15:46:56Z",
-    "due_on": "2017-04-30T07:00:00Z",
-    "closed_at": null
+	"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+	"id": 2238860,
+	"number": 5,
+	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"description": "",
+	"open_issues": 8,
+	"closed_issues": 2,
+	"state": "open",
+	"updated_at": "2017-03-27T15:46:56Z",
+	"due_on": "2017-04-30T07:00:00Z",
+	"closed_at": null
 }
 ```
 ***
@@ -184,66 +184,61 @@ _List all tickets from Kozea :_
 ```json
 [
 
-  {
-    "html_url": "https://github.com/Kozea/gibolt/tickets/44",
-    "id": 211734332,
-    "number": 44,
-    "title": "L'API est codée",
-    "body": "",
-    "user": {
-      "login": "liZe",
-      "id": 952243,
-      "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-      "html_url": "https://github.com/liZe"
-    },
-    "labels": [
-      {
-        "id": 514462113,
-        "name": "Bientôt",
-        "color": "f1c40f"
-      }
-    ],
-    "state": "open",
-    "locked": false,
-    "assignee": {
-      "login": "Romlie",
-      "id": 25310926,
-      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "html_url": "https://github.com/Romlie"
+	{
+		"html_url": "https://github.com/Kozea/gibolt/tickets/44",
+		"id": 211734332,
+		"number": 44,
+		"title": "L'API est codée",
+		"body": "",
+		"user": {
+			"login": "liZe",
+			"id": 952243,
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"html_url": "https://github.com/liZe"
+		},
+		"labels": [{
+			"id": 514462113,
+			"name": "Bientôt",
+			"color": "f1c40f"
+		}],
+		"state": "open",
+		"locked": false,
+		"assignee": {
+			"login": "Romlie",
+			"id": 25310926,
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"html_url": "https://github.com/Romlie"
 
-    },
-    "assignees": [
-      {
-        "login": "Romlie",
-        "id": 25310926,
-        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie"
-      }
-    ],
-    "milestone": {
-      "url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-      "id": 2238860,
-      "number": 5,
-      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-      "description": "",
-      "state": "open",
-      "updated_at": "2017-03-27T15:46:56Z",
-      "due_on": "2017-04-30T07:00:00Z",
-      "closed_at": null
-    },
-    "updated_at": "2017-05-02T11:50:17Z",
-    "closed_at": null,
-    "repository": {
-      "id": 33362563,
-      "name": "gibolt",
-      "html_url": "https://github.com/Kozea/gibolt",
-      "description": "Git for Usain Bolt"
-    }
-  }
+		},
+		"assignees": [{
+			"login": "Romlie",
+			"id": 25310926,
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"html_url": "https://github.com/Romlie"
+		}],
+		"milestone": {
+			"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
+			"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+			"id": 2238860,
+			"number": 5,
+			"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+			"description": "",
+			"state": "open",
+			"updated_at": "2017-03-27T15:46:56Z",
+			"due_on": "2017-04-30T07:00:00Z",
+			"closed_at": null
+		},
+		"updated_at": "2017-05-02T11:50:17Z",
+		"closed_at": null,
+		"repository": {
+			"id": 33362563,
+			"name": "gibolt",
+			"html_url": "https://github.com/Kozea/gibolt",
+			"description": "Git for Usain Bolt"
+		}
+	}
 
 ]
-
 ```
 ***
 #### Tickets - Get a single ticket
@@ -256,63 +251,59 @@ _Get a single ticket from Kozea :_
 #### Response 
 
 ```json
-  {
-    "html_url": "https://github.com/Kozea/gibolt/tickets/44",
-    "id": 211734332,
-    "number": 44,
-    "title": "L'API est codée",
-    "body": "",
-    "user": {
-      "login": "liZe",
-      "id": 952243,
-      "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-      "html_url": "https://github.com/liZe"
-    },
-    "labels": [
-      {
-        "id": 514462113,
-        "name": "Bientôt",
-        "color": "f1c40f"
-      }
-    ],
-    "state": "open",
-    "assignee": {
-      "login": "Romlie",
-      "id": 25310926,
-      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "html_url": "https://github.com/Romlie"
+{
+	"html_url": "https://github.com/Kozea/gibolt/tickets/44",
+	"id": 211734332,
+	"number": 44,
+	"title": "L'API est codée",
+	"body": "",
+	"user": {
+		"login": "liZe",
+		"id": 952243,
+		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+		"html_url": "https://github.com/liZe"
+	},
+	"labels": [{
+		"id": 514462113,
+		"name": "Bientôt",
+		"color": "f1c40f"
+	}],
+	"state": "open",
+	"assignee": {
+		"login": "Romlie",
+		"id": 25310926,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"html_url": "https://github.com/Romlie"
 
-    },
-    "assignees": [
-      {
-        "login": "Romlie",
-        "id": 25310926,
-        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie"
-      }
-    ],
-    "milestone": {
-      "url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-      "id": 2238860,
-      "number": 5,
-      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-      "description": "",
-      "state": "open",
-      "updated_at": "2017-03-27T15:46:56Z",
-      "due_on": "2017-04-30T07:00:00Z",
-      "closed_at": null
-    },
-    "comments": 0,
-    "updated_at": "2017-05-02T11:50:17Z",
-    "closed_at": null,
-    "repository": {
-      "id": 33362563,
-      "name": "gibolt",
-      "html_url": "https://github.com/Kozea/gibolt",
-      "description": "Git for Usain Bolt"
-    }
-  }
+	},
+	"assignees": [{
+		"login": "Romlie",
+		"id": 25310926,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"html_url": "https://github.com/Romlie"
+	}],
+	"milestone": {
+		"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
+		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+		"id": 2238860,
+		"number": 5,
+		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"description": "",
+		"state": "open",
+		"updated_at": "2017-03-27T15:46:56Z",
+		"due_on": "2017-04-30T07:00:00Z",
+		"closed_at": null
+	},
+	"comments": 0,
+	"updated_at": "2017-05-02T11:50:17Z",
+	"closed_at": null,
+	"repository": {
+		"id": 33362563,
+		"name": "gibolt",
+		"html_url": "https://github.com/Kozea/gibolt",
+		"description": "Git for Usain Bolt"
+	}
+}
 ```
 ***
 #### Tickets - Update a single ticket
@@ -337,86 +328,79 @@ _Update a single ticket from Kozea :_
 #### Example
 ```json
 {
-    "title": "L'API est codée",
-    "body": "",
-    "assignee": "Romlie",
-    "assignees": [
-      {
-        "login": "Romlie",
-        "id": 25310926,
-        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie"
-      }
-    ],
+	"title": "L'API est codée",
+	"body": "",
+	"assignee": "Romlie",
+	"assignees": [{
+		"login": "Romlie",
+		"id": 25310926,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"html_url": "https://github.com/Romlie"
+	}],
 
-    "milestone": 5,
-    "labels": [
-      "Bientôt"
-    ],
-    "state": "open"
-  }
+	"milestone": 5,
+	"labels": [
+		"Bientôt"
+	],
+	"state": "open"
+}
 ```
-
 #### Response
 ```json
-  {
-    "html_url": "https://github.com/Kozea/gibolt/tickets/44",
-    "id": 211734332,
-    "number": 44,
-    "title": "L'API est codée",
-    "body": "",
-    "user": {
-      "login": "liZe",
-      "id": 952243,
-      "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-      "html_url": "https://github.com/liZe"
-    },
-    "labels": [
-      {
-        "id": 514462113,
-        "name": "Bientôt",
-        "color": "f1c40f"
-      }
-    ],
-    "state": "open",
-    "assignee": {
-      "login": "Romlie",
-      "id": 25310926,
-      "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-      "html_url": "https://github.com/Romlie"
+{
+	"html_url": "https://github.com/Kozea/gibolt/tickets/44",
+	"id": 211734332,
+	"number": 44,
+	"title": "L'API est codée",
+	"body": "",
+	"user": {
+		"login": "liZe",
+		"id": 952243,
+		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+		"html_url": "https://github.com/liZe"
+	},
+	"labels": [{
+		"id": 514462113,
+		"name": "Bientôt",
+		"color": "f1c40f"
+	}],
+	"state": "open",
+	"assignee": {
+		"login": "Romlie",
+		"id": 25310926,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"html_url": "https://github.com/Romlie"
 
-    },
-    "assignees": [
-      {
-        "login": "Romlie",
-        "id": 25310926,
-        "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "html_url": "https://github.com/Romlie"
-      }
-    ],
-    "milestone": {
-      "url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-      "html_url": "https://github.com/Kozea/gibolt/milestone/5",
-      "id": 2238860,
-      "number": 5,
-      "title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-      "description": "",
-      "state": "open",
-      "updated_at": "2017-03-27T15:46:56Z",
-      "due_on": "2017-04-30T07:00:00Z",
-      "closed_at": null
-    },
-    "comments": 0,
-    "updated_at": "2017-05-02T11:50:17Z",
-    "closed_at": null,
-    "repository": {
-      "id": 33362563,
-      "name": "gibolt",
-      "html_url": "https://github.com/Kozea/gibolt",
-      "description": "Git for Usain Bolt"
-    }
+	},
+	"assignees": [{
+		"login": "Romlie",
+		"id": 25310926,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"html_url": "https://github.com/Romlie"
+	}],
+	"milestone": {
+		"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
+		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
+		"id": 2238860,
+		"number": 5,
+		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"description": "",
+		"state": "open",
+		"updated_at": "2017-03-27T15:46:56Z",
+		"due_on": "2017-04-30T07:00:00Z",
+		"closed_at": null
+	},
+	"comments": 0,
+	"updated_at": "2017-05-02T11:50:17Z",
+	"closed_at": null,
+	"repository": {
+		"id": 33362563,
+		"name": "gibolt",
+		"html_url": "https://github.com/Kozea/gibolt",
+		"description": "Git for Usain Bolt"
+	}
+}
 ```
-
 ***
 #### Tickets - Create a single ticket
 ![post](https://i.imgur.com/NtGNajW.png)
@@ -445,23 +429,22 @@ _List all comments from a ticket :_
 ```json
 [
 
-    {
-        "html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
-        "id": 282734049,
-        "issue_id": 211734332,
-        "user": {
-            "login": "JordanKozea",
-            "id": 25582218,
-            "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-            "html_url": "https://github.com/JordanKozea"
-        },
-        "created_at": "2017-02-27T14:42:46Z",
-        "updated_at": "2017-02-27T14:42:46Z",
-        "body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
-    }
+	{
+		"html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
+		"id": 282734049,
+		"issue_id": 211734332,
+		"user": {
+			"login": "JordanKozea",
+			"id": 25582218,
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
+			"html_url": "https://github.com/JordanKozea"
+		},
+		"created_at": "2017-02-27T14:42:46Z",
+		"updated_at": "2017-02-27T14:42:46Z",
+		"body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
+	}
 
 ]
-
 ```
 ***
 #### Comments - Get a single ticket's comments
@@ -473,20 +456,20 @@ _Get a single comments from a repository :_
 
 #### Response 
 ```json
-    {
-        "html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
-        "id": 282734049,
-        "issue_id": 211734332,
-        "user": {
-            "login": "JordanKozea",
-            "id": 25582218,
-            "avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-            "html_url": "https://github.com/JordanKozea"
-        },
-        "created_at": "2017-02-27T14:42:46Z",
-        "updated_at": "2017-02-27T14:42:46Z",
-        "body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
-    }
+{
+	"html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
+	"id": 282734049,
+	"issue_id": 211734332,
+	"user": {
+		"login": "JordanKozea",
+		"id": 25582218,
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
+		"html_url": "https://github.com/JordanKozea"
+	},
+	"created_at": "2017-02-27T14:42:46Z",
+	"updated_at": "2017-02-27T14:42:46Z",
+	"body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
+}
 ```
 ***
 ***
@@ -503,12 +486,12 @@ _List all labels from a milestone :_
 ```json
 [
 
-    {
-        "id": 514462113,
-        "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
-        "name": "Bientôt",
-        "color": "f1c40f"
-    }
+	{
+		"id": 514462113,
+		"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+		"name": "Bientôt",
+		"color": "f1c40f"
+	}
 
 ]
 ```
@@ -524,10 +507,10 @@ _Get a single label from a milestone :_
 
 ```json
 {
-      "id": 514462113,
-      "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
-      "name": "Bientôt",
-      "color": "f1c40f"
+	"id": 514462113,
+	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+	"name": "Bientôt",
+	"color": "f1c40f"
 }
 ```
 ***
@@ -548,17 +531,17 @@ _Update a label from Kozea :_
 #### Example
 ```json
 {
-  "name": "Bientôt",
-  "color": "f1c40f"
+	"name": "Bientôt",
+	"color": "f1c40f"
 }
 ```
 #### Response 
 ```json
 {
- "id": 514462113,
- "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
- "name": "Bientôt",
- "color": "f1c40f"
+	"id": 514462113,
+	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+	"name": "Bientôt",
+	"color": "f1c40f"
 }
 ```
 ***
@@ -579,20 +562,19 @@ _Create a label from Kozea :_
 #### Example
 ```json
 {
-  "name": "Bientôt",
-  "color": "f1c40f"
+	"name": "Bientôt",
+	"color": "f1c40f"
 }
 ```
 #### Response 
 ```json
 {
- "id": 514462113,
- "url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
- "name": "Bientôt",
- "color": "f1c40f"
+	"id": 514462113,
+	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
+	"name": "Bientôt",
+	"color": "f1c40f"
 }
 ```
-
 ***
 ***
 ### Users
@@ -613,18 +595,14 @@ _List all users from Kozea :_
 #### Response 
 
 ```json
-[
-  {
-    "login": "liZe",
-    "id": 952243,
-    "roles": [
-      {
-        "id": 5,
-        "name": "1er lien"
-      }
-    ]
-  }
-]
+[{
+	"login": "liZe",
+	"id": 952243,
+	"roles": [{
+		"id": 5,
+		"name": "1er lien"
+	}]
+}]
 ```
 ***
 #### Users - Get a single user
@@ -637,16 +615,14 @@ _Get a single user from Kozea :_
 #### Response 
 
 ```json
-  {
-    "login": "liZe",
-    "id": 952243,
-    "roles": [
-      {
-        "id": 5,
-        "name": "1er lien"
-      }
-    ]
-  }
+{
+	"login": "liZe",
+	"id": 952243,
+	"roles": [{
+		"id": 5,
+		"name": "1er lien"
+	}]
+}
 ```
 ***
 #### Users - Update a single user
@@ -666,25 +642,21 @@ _Update a single user from Kozea :_
 #### Example
 ```json
 {
-    "roles": [
-      {
-        "name": "2nd lien"
-      }
-   ]
+	"roles": [{
+		"name": "2nd lien"
+	}]
 }
 ```
 #### Response 
 ```json
-  {
-    "login": "liZe",
-    "id": 952243,
-    "roles": [
-      {
-        "id": 6,
-        "name": "2nd lien"
-      }
-    ]
-  }
+{
+	"login": "liZe",
+	"id": 952243,
+	"roles": [{
+		"id": 6,
+		"name": "2nd lien"
+	}]
+}
 ```
 ***
 ***
@@ -699,19 +671,15 @@ _List all circles from Kozea :_
 #### Response 
 
 ```json
-[
-  {
-    "id": 2,
-    "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "id": 5,
-        "name": "1er lien"
-      }
-    ]
-  }
-]
+[{
+	"id": 2,
+	"name": "DevOp's",
+	"parent": "1er cercle",
+	"roles": [{
+		"id": 5,
+		"name": "1er lien"
+	}]
+}]
 ```
 ***
 #### Circles - Get a single circle
@@ -724,17 +692,15 @@ _Get a single circle from Kozea :_
 #### Response 
 
 ```json
-  {
-    "id": 2,
-    "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "id": 5,
-        "name": "1er lien"
-      }
-    ]
-  }
+{
+	"id": 2,
+	"name": "DevOp's",
+	"parent": "1er cercle",
+	"roles": [{
+		"id": 5,
+		"name": "1er lien"
+	}]
+}
 ```
 ***
 ***
@@ -755,17 +721,15 @@ _List all roles from Kozea :_
 #### Response 
 
 ```json
-[
-  {
-    "id": 5,
-    "name": "1er lien",
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-    }
-  }
-]
+[{
+	"id": 5,
+	"name": "1er lien",
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
+}]
 ```
 ***
 #### Roles - Get a single role
@@ -778,15 +742,15 @@ _Get a single role from Kozea :_
 #### Response 
 
 ```json
-  {
-    "id": 5,
-    "name": "1er lien",
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-    }
-  }
+{
+	"id": 5,
+	"name": "1er lien",
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
+}
 ```
 ***
 #### Roles - Update a role
@@ -807,23 +771,23 @@ _Update a role from Kozea :_
 #### Example
 ```json
 {
-  "name": "1er lien",
-  "circle": {
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-   }
+	"name": "1er lien",
+	"circle": {
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
 }
 ```
 #### Response 
 ```json
- {
-    "id": 5,
-    "name": "1er lien",
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-   }
+{
+	"id": 5,
+	"name": "1er lien",
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
 }
 ```
 ***
@@ -845,23 +809,23 @@ _Create a single role for Kozea :_
 #### Example
 ```json
 {
-  "name": "1er lien",
-  "circle": {
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-   }
+	"name": "1er lien",
+	"circle": {
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
 }
 ```
 #### Response 
 ```json
- {
-    "id": 5,
-    "name": "1er lien",
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     }
+{
+	"id": 5,
+	"name": "1er lien",
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	}
 }
 ```
 ***
@@ -884,19 +848,17 @@ _List all reports from Kozea :_
 #### Response 
 
 ```json
-[
-  {
-    "id": 10,
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     },
-    "type": "Gouvernance",
-    "created_at" : "2017-02-27T14:42:46Z",
-    "content" : ""
-  }
-]
+[{
+	"id": 10,
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	},
+	"type": "Gouvernance",
+	"created_at": "2017-02-27T14:42:46Z",
+	"content": ""
+}]
 ```
 ***
 #### Reports - Get a single report
@@ -909,17 +871,17 @@ _Get a single report from Kozea :_
 #### Response 
 
 ```json
-  {
-    "id": 10,
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     },
-    "type": "Gouvernance",
-    "created_at" : "2017-02-27T14:42:46Z",
-    "content" : ""
-  }
+{
+	"id": 10,
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	},
+	"type": "Gouvernance",
+	"created_at": "2017-02-27T14:42:46Z",
+	"content": ""
+}
 ```
 ***
 #### Reports - Update a report
@@ -938,22 +900,22 @@ _Update a report from Kozea :_
 #### Example
 ```json
 {
-  "content": "Architecture Backoffice"
+	"content": "Architecture Backoffice"
 }
 ```
 #### Response 
 ```json
-  {
-    "id": 10,
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     },
-    "type": "Gouvernance",
-    "created_at" : "2017-02-27T14:42:46Z",
-    "content" : "Architecture Backoffice"
-  }
+{
+	"id": 10,
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	},
+	"type": "Gouvernance",
+	"created_at": "2017-02-27T14:42:46Z",
+	"content": "Architecture Backoffice"
+}
 ```
 ***
 #### Reports - Create a single report
@@ -974,27 +936,27 @@ _Create a single report for Kozea :_
 
 #### Example
 ```json
-  {
-    "circle": {
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     },
-    "type": "Gouvernance",
-    "created_at" : "2017-02-27T14:42:46Z",
-    "content" : "Architecture Backoffice"
-  }
+{
+	"circle": {
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	},
+	"type": "Gouvernance",
+	"created_at": "2017-02-27T14:42:46Z",
+	"content": "Architecture Backoffice"
+}
 ```
 #### Response 
 ```json
-  {
-    "id": 10,
-    "circle": {
-        "id": 2,
-        "name": "DevOp's",
-        "parent" : "1er cercle"
-     },
-    "type": "Gouvernance",
-    "created_at" : "2017-02-27T14:42:46Z",
-    "content" : "Architecture Backoffice"
-  }
+{
+	"id": 10,
+	"circle": {
+		"id": 2,
+		"name": "DevOp's",
+		"parent": "1er cercle"
+	},
+	"type": "Gouvernance",
+	"created_at": "2017-02-27T14:42:46Z",
+	"content": "Architecture Backoffice"
+}
 ```
