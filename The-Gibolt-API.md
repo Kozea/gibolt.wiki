@@ -796,7 +796,7 @@ _List all reports from Kozea :_
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-     }
+     },
     "type": "Gouvernance",
     "created_at" : "2017-02-27T14:42:46Z",
     "content" : ""
@@ -820,7 +820,7 @@ _Get a single report from Kozea :_
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
-     }
+     },
     "type": "Gouvernance",
     "created_at" : "2017-02-27T14:42:46Z",
     "content" : ""
