@@ -603,6 +603,12 @@ _List all circles from Kozea :_
 
 `/circles`
 
+#### Parameters 
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| roles | array of strings  | Id and name associate to roles. |
+
 #### Response 
 
 ```json
@@ -611,6 +617,12 @@ _List all circles from Kozea :_
     "id": 2,
     "name": "DevOp's",
     "parent": "1er cercle"
+    "roles": [
+      {
+        "id": 4,
+        "name": "1er lien"
+      }
+    ]
   }
 ]
 ```
@@ -629,6 +641,12 @@ _Get a single circle from Kozea :_
     "id": 2,
     "name": "DevOp's",
     "parent": "1er cercle"
+    "roles": [
+      {
+        "id": 4,
+        "name": "1er lien"
+      }
+    ]
   }
 ```
 ***
@@ -654,13 +672,11 @@ _List all roles from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circles":{
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
       }
-    ]
   }
 ]
 ```
@@ -678,13 +694,11 @@ _Get a single role from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles": [
-      {
+    "circles":{
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
       }
-    ]
   }
 ```
 #### Roles - Update a role
