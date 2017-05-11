@@ -480,7 +480,7 @@ _Create a label from Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | name | string  | **Required**. The name of the label. |
-| state | string  | **Required**. A 6 character hex code, without the leading #, identifying the color.|
+| color | string  | **Required**. A 6 character hex code, without the leading #, identifying the color.|
 
 #### Example
 ```json
