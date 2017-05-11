@@ -234,7 +234,6 @@ _List all tickets from Kozea :_
       "due_on": "2017-04-30T07:00:00Z",
       "closed_at": null
     },
-    "comments": 0,
     "updated_at": "2017-05-02T11:50:17Z",
     "closed_at": null,
     "repository": {
