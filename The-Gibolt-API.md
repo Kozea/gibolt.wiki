@@ -809,7 +809,7 @@ _List all reports from Kozea :_
 
 _Get a single report from Kozea :_
 
-`/report/:id`
+`/reports/:id`
 
 #### Response 
 
