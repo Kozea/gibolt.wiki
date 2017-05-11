@@ -439,7 +439,7 @@ _Get a single label from a milestone :_
 }
 ```
 #### Labels - Update a single label
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a label from Kozea :_
 
@@ -556,7 +556,7 @@ _Get a single user from Kozea :_
 ```
 ***
 #### Users - Update a single user
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a single user from Kozea :_
 
@@ -603,12 +603,6 @@ _List all circles from Kozea :_
 
 `/circles`
 
-#### Parameters 
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | array of strings  | Id and name associate to roles. |
-
 #### Response 
 
 ```json
@@ -616,13 +610,7 @@ _List all circles from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "id": 4,
-        "name": "1er lien"
-      }
-    ]
+    "parent": "1er cercle"
   }
 ]
 ```
@@ -632,7 +620,7 @@ _List all circles from Kozea :_
 
 _Get a single circle from Kozea :_
 
-`/circle/:id`
+`/circles/:id`
 
 #### Response 
 
@@ -640,13 +628,7 @@ _Get a single circle from Kozea :_
   {
     "id": 2,
     "name": "DevOp's",
-    "parent": "1er cercle",
-    "roles": [
-      {
-        "id": 4,
-        "name": "1er lien"
-      }
-    ]
+    "parent": "1er cercle"
   }
 ```
 ***
@@ -672,11 +654,13 @@ _List all roles from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles":{
+    "circles": [
+      {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
       }
+    ]
   }
 ]
 ```
@@ -694,15 +678,17 @@ _Get a single role from Kozea :_
   {
     "id": 1,
     "name": "1er lien",
-    "circles":{
+    "circles": [
+      {
         "id": 2,
         "name": "DevOp's",
         "parent" : "1er cercle"
       }
+    ]
   }
 ```
 #### Roles - Update a role
-![post](https://i.imgur.com/NtGNajW.png)
+![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a role from Kozea :_
 
