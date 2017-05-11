@@ -525,7 +525,7 @@ _List all users from Kozea :_
     "id": 952243,
     "roles": [
       {
-        "id": 1,
+        "id": 5,
         "name": "1er lien"
       },
     ],
@@ -548,7 +548,7 @@ _Get a single user from Kozea :_
     "id": 952243,
     "roles": [
       {
-        "id": 1,
+        "id": 5,
         "name": "1er lien"
       }
     ]
@@ -574,7 +574,7 @@ _Update a single user from Kozea :_
 {
     "roles": [
       {
-        "id": 4,
+        "id": 6,
         "name": "2nd lien"
       }
    ]
@@ -587,7 +587,7 @@ _Update a single user from Kozea :_
     "id": 952243,
     "roles": [
       {
-        "id": 4,
+        "id": 6,
         "name": "2nd lien"
       }
     ]
@@ -613,7 +613,7 @@ _List all circles from Kozea :_
     "parent": "1er cercle",
     "roles": [
       {
-        "id": 4,
+        "id": 5,
         "name": "1er lien"
       }
     ]
@@ -637,7 +637,7 @@ _Get a single circle from Kozea :_
     "parent": "1er cercle",
     "roles": [
       {
-        "id": 4,
+        "id": 5,
         "name": "1er lien"
       }
     ]
@@ -664,7 +664,7 @@ _List all roles from Kozea :_
 ```json
 [
   {
-    "id": 1,
+    "id": 5,
     "name": "1er lien",
     "circle": {
         "id": 2,
@@ -686,7 +686,7 @@ _Get a single role from Kozea :_
 
 ```json
   {
-    "id": 1,
+    "id": 5,
     "name": "1er lien",
     "circle": {
         "id": 2,
@@ -723,7 +723,7 @@ _Update a role from Kozea :_
 #### Response 
 ```json
  {
-    "id": 1,
+    "id": 5,
     "name": "1er lien",
     "circle": {
         "id": 2,
@@ -761,7 +761,7 @@ _Create a single role for Kozea :_
 #### Response 
 ```json
  {
-    "id": 1,
+    "id": 5,
     "name": "1er lien",
     "circle": {
         "id": 2,
