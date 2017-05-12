@@ -1,4 +1,4 @@
-_____This describes the resources that make up the Gibolt API._____
+ :octocat: _____This describes the resources that make up the Gibolt API._____  :octocat:
 ***
 ***
 ## Schema
