@@ -37,7 +37,7 @@ _List all repositories from Kozea :_
 #### Repositories - Get a single repository 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single ticket from Kozea :_
+_Get a single repository from Kozea :_
 
 `/repos/:name`
 
