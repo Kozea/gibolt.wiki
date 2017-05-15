@@ -30,7 +30,7 @@ _List all repositories from Kozea :_
 ```json
 [{
 	"repo_id": 1851271,
-	"name": "Multicorn",
+	"repo_name": "Multicorn",
 	"description": "Data Access Library"
 }]
 ```
@@ -40,14 +40,14 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:id`
+`/repos/:repo_name`
 
 #### Response 
 
 ```json
 {
 	"repo_id": 1851271,
-	"name": "Multicorn",
+	"repo_name": "Multicorn",
 	"description": "Data Access Library"
 }
 ```
@@ -60,7 +60,7 @@ _Get a single repository from Kozea :_
 
 _List all milestones from a repository :_
 
-`/repos/:repo/milestones`
+`/repos/:repo_name/milestones`
 
 #### Parameters 
 
@@ -94,7 +94,7 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/repos/:repo/milestones/:id`
+`/repos/:repo_name/milestones/:milestone_id`
 
 #### Response 
 
@@ -118,7 +118,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/repos/:repo/milestones/:id`
+`/repos/:repo_name/milestones/:milestone_id`
 
 #### Inputs 
 
@@ -236,7 +236,7 @@ _List all tickets from Kozea :_
 
 _Get a single ticket from Kozea :_
 
-`/tickets/:id`
+`/tickets/:ticket_id`
 
 #### Response 
 
@@ -294,7 +294,7 @@ _Get a single ticket from Kozea :_
 
 _Update a single ticket from Kozea :_
 
-`/tickets/:id`
+`/tickets/:ticket_id`
 
 #### Parameters
 
@@ -459,7 +459,7 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo/tickets/comments`
+`/repos/:repo_name/tickets/comments`
 
 #### Response 
 
@@ -487,7 +487,7 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo/tickets/comments/:id`
+`/repos/:repo_name/tickets/comments/:id`
 
 #### Response 
 ```json
@@ -512,7 +512,7 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/repos/:repo/milestones/:id/labels`
+`/repos/:repo_name/milestones/:milestone_id/labels`
 
 #### Response 
 
@@ -533,7 +533,7 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/repos/:repo/labels/:id`
+`/repos/:repo_name/labels/:milestone_id`
 
 #### Response 
 
@@ -550,7 +550,7 @@ _Get a single label from a milestone :_
 
 _Update a label from Kozea :_
 
-`/repos/:repo/labels/:id`
+`/repos/:repo_name/labels/:label_id`
 
 #### Inputs 
 
@@ -580,7 +580,7 @@ _Update a label from Kozea :_
 
 _Create a label from Kozea :_
 
-`/repos/:repo/labels`
+`/repos/:repo_name/labels`
 
 #### Parameters 
 
@@ -716,7 +716,7 @@ _List all circles from Kozea :_
 
 _Get a single circle from Kozea :_
 
-`/circles/:id`
+`/circles/:circle_id`
 
 #### Response 
 
@@ -766,7 +766,7 @@ _List all roles from Kozea :_
 
 _Get a single role from Kozea :_
 
-`/roles/:id`
+`/roles/:role_id`
 
 #### Response 
 
@@ -787,7 +787,7 @@ _Get a single role from Kozea :_
 
 _Update a role from Kozea :_
 
-`/roles/:id`
+`/roles/:role_id`
 
 #### Inputs 
 
@@ -895,7 +895,7 @@ _List all reports from Kozea :_
 
 _Get a single report from Kozea :_
 
-`/reports/:id`
+`/reports/:report_id`
 
 #### Response 
 
@@ -918,7 +918,7 @@ _Get a single report from Kozea :_
 
 _Update a report from Kozea :_
 
-`/reports/:id`
+`/reports/:report_id`
 
 #### Inputs 
 
