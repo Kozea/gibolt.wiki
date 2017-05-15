@@ -377,7 +377,6 @@ _List all comments from a ticket :_
 		"comment_id": 282734049,
 		"ticket_id": 211734332,
 		"user": {
-			"login": "JordanKozea",
 			"id": 25582218,
 			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 		},
@@ -402,7 +401,6 @@ _Get a single comments from a repository :_
 	"comment_id": 282734049,
 	"ticket_id": 211734332,
 	"user": {
-		"login": "JordanKozea",
 		"id": 25582218,
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 	},
