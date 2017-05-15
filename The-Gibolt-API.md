@@ -75,7 +75,6 @@ _List all milestones from a repository :_
 
 	{
 		"milestone_id": 2238860,
-		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
 		"open_issues": 8,
@@ -101,7 +100,6 @@ _Get a single milestone from Kozea :_
 ```json
 {
 	"milestone_id": 2238860,
-	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"open_issues": 8,
@@ -142,7 +140,6 @@ _Update a single milestone from Kozea :_
 ```json
 {
 	"milestone_id": 2238860,
-	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"open_issues": 8,
@@ -183,7 +180,6 @@ _List all tickets from Kozea :_
 
 	{
 		"ticket_id": 211734332,
-		"number": 44,
 		"title": "L'API est codée",
 		"body": "",
 		"user": {
@@ -211,7 +207,6 @@ _List all tickets from Kozea :_
 		}],
 		"milestone": {
 			"milestone_id": 2238860,
-			"number": 5,
 			"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 			"description": "",
 			"state": "open",
@@ -243,7 +238,6 @@ _Get a single ticket from Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
 	"user": {
@@ -270,7 +264,6 @@ _Get a single ticket from Kozea :_
 	}],
 	"milestone": {
 		"milestone_id": 2238860,
-		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
 		"state": "open",
@@ -432,7 +425,6 @@ _Create a single ticket for Kozea :_
 	}],
 	"milestone": {
 		"milestone_id": 2238860,
-		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
 		"state": "open",
