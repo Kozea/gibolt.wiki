@@ -183,7 +183,6 @@ _List all tickets from Kozea :_
 		"title": "L'API est codée",
 		"body": "",
 		"user": {
-			"login": "liZe",
 			"id": 952243,
 			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
@@ -222,44 +221,24 @@ _Get a single ticket from Kozea :_
 	"title": "L'API est codée",
 	"body": "",
 	"user": {
-		"login": "liZe",
 		"id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
-	"labels": [{
-		"label_id": 514462113,
-		"label_name": "Bientôt",
-		"color": "f1c40f"
-	}],
 	"state": "open",
+	"labels": [{
+		"label_id": 514462113
+	}],
 	"assignee": {
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
-
+		"id": 25310926
 	},
 	"assignees": [{
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+		"id": 25310926
 	}],
-	"milestone": {
-		"milestone_id": 2238860,
-		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-		"description": "",
-		"state": "open",
-		"updated_at": "2017-03-27T15:46:56Z",
-		"due_on": "2017-04-30T07:00:00Z",
-		"closed_at": null
-	},
-	"comments": 0,
+	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repository": {
-		"repo_id": 33362563,
-		"repo_name": "gibolt",
-		"description": "Git for Usain Bolt"
-	}
+	"repo_id": 33362563
+
 }
 ```
 ***
@@ -287,15 +266,8 @@ _Update a single ticket from Kozea :_
 	"title": "L'API est codée",
 	"body": "",
 	"assignees": [{
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+		"id": 25310926
 	}],
-
-	"milestone": 5,
-	"labels": [
-		"Bientôt"
-	],
 	"state": "open"
 }
 ```
@@ -303,43 +275,27 @@ _Update a single ticket from Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
 	"user": {
-		"login": "liZe",
 		"id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
-	"labels": [{
-		"label_id": 514462113,
-		"label_name": "Bientôt",
-		"color": "f1c40f"
-	}],
 	"state": "open",
-	"assignees": [{
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+	"labels": [{
+		"label_id": 514462113
 	}],
-	"milestone": {
-		"milestone_id": 2238860,
-		"number": 5,
-		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-		"description": "",
-		"state": "open",
-		"updated_at": "2017-03-27T15:46:56Z",
-		"due_on": "2017-04-30T07:00:00Z",
-		"closed_at": null
+	"assignee": {
+		"id": 25310926
 	},
-	"comments": 0,
+	"assignees": [{
+		"id": 25310926
+	}],
+	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repository": {
-		"repo_id": 33362563,
-		"repo_name": "gibolt",
-		"description": "Git for Usain Bolt"
-	}
+	"repo_id": 33362563
+
 }
 ```
 ***
@@ -369,15 +325,8 @@ _Create a single ticket for Kozea :_
 	"title": "L'API est codée",
 	"body": "",
 	"assignees": [{
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+		"id": 25310926
 	}],
-
-	"milestone": 5,
-	"labels": [
-		"Bientôt"
-	],
 	"state": "open"
 }
 ```
@@ -385,42 +334,27 @@ _Create a single ticket for Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
 	"user": {
-		"login": "liZe",
 		"id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
-	"labels": [{
-		"label_id": 514462113,
-		"label_name": "Bientôt",
-		"color": "f1c40f"
-	}],
 	"state": "open",
-	"assignees": [{
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+	"labels": [{
+		"label_id": 514462113
 	}],
-	"milestone": {
-		"milestone_id": 2238860,
-		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-		"description": "",
-		"state": "open",
-		"updated_at": "2017-03-27T15:46:56Z",
-		"due_on": "2017-04-30T07:00:00Z",
-		"closed_at": null
+	"assignee": {
+		"id": 25310926
 	},
-	"comments": 0,
+	"assignees": [{
+		"id": 25310926
+	}],
+	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repository": {
-		"repo_id": 33362563,
-		"repo_name": "gibolt",
-		"description": "Git for Usain Bolt"
-	}
+	"repo_id": 33362563
+
 }
 ```
 
