@@ -312,7 +312,6 @@ _Update a single ticket from Kozea :_
 {
 	"title": "L'API est codée",
 	"body": "",
-	"assignee": "Romlie",
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
@@ -344,12 +343,6 @@ _Update a single ticket from Kozea :_
 		"color": "f1c40f"
 	}],
 	"state": "open",
-	"assignee": {
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
-
-	},
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
@@ -402,7 +395,6 @@ _Create a single ticket for Kozea :_
 {
 	"title": "L'API est codée",
 	"body": "",
-	"assignee": "Romlie",
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
@@ -434,12 +426,6 @@ _Create a single ticket for Kozea :_
 		"color": "f1c40f"
 	}],
 	"state": "open",
-	"assignee": {
-		"login": "Romlie",
-		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
-
-	},
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
