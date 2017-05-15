@@ -75,7 +75,7 @@ _List all milestones from a repository :_
 
 	{
 		"milestone_id": 2238860,
-		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
 		"open_issues": 8,
 		"closed_issues": 2,
@@ -100,7 +100,7 @@ _Get a single milestone from Kozea :_
 ```json
 {
 	"milestone_id": 2238860,
-	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"open_issues": 8,
 	"closed_issues": 2,
@@ -122,7 +122,7 @@ _Update a single milestone from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| title | string  | The title of the milestone. |
+| milestone_title | string  | The title of the milestone. |
 | state | string  | The state of the milestone. Either open or closed. Default: open |
 | description | string  |  	A description of the milestone. |
 | due_on | string  | The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. |
@@ -130,7 +130,7 @@ _Update a single milestone from Kozea :_
 #### Example
 ```json
 {
-	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"state": "open",
 	"due_on": "2017-04-30T07:00:00Z"
@@ -140,7 +140,7 @@ _Update a single milestone from Kozea :_
 ```json
 {
 	"milestone_id": 2238860,
-	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"open_issues": 8,
 	"closed_issues": 2,
@@ -180,7 +180,7 @@ _List all tickets from Kozea :_
 
 	{
 		"ticket_id": 211734332,
-		"title": "L'API est codée",
+		"ticket_title": "L'API est codée",
 		"body": "",
 		"user": {
 			"id": 952243,
@@ -218,7 +218,7 @@ _Get a single ticket from Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"title": "L'API est codée",
+	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
 		"id": 952243,
@@ -253,7 +253,7 @@ _Update a single ticket from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| title | string  |  	The title of the issue. |
+| ticket_title | string  |  	The title of the issue. |
 | body | string  | The contents of the issue..|
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
@@ -263,7 +263,7 @@ _Update a single ticket from Kozea :_
 #### Example
 ```json
 {
-	"title": "L'API est codée",
+	"ticket_title": "L'API est codée",
 	"body": "",
 	"assignees": [{
 		"id": 25310926
@@ -275,7 +275,7 @@ _Update a single ticket from Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"title": "L'API est codée",
+	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
 		"id": 952243,
@@ -312,7 +312,7 @@ _Create a single ticket for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| title | string  |  **Required**. The title of the issue. |
+| ticket_title | string  |  **Required**. The title of the issue. |
 | body | string  | The contents of the issue..|
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
@@ -322,7 +322,7 @@ _Create a single ticket for Kozea :_
 #### Example
 ```json
 {
-	"title": "L'API est codée",
+	"ticket_title": "L'API est codée",
 	"body": "",
 	"assignees": [{
 		"id": 25310926
@@ -334,7 +334,7 @@ _Create a single ticket for Kozea :_
 ```json
 {
 	"ticket_id": 211734332,
-	"title": "L'API est codée",
+	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
 		"id": 952243,
