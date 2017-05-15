@@ -29,7 +29,7 @@ _List all repositories from Kozea :_
 
 ```json
 [{
-	"id": 1851271,
+	"repo_id": 1851271,
 	"name": "Multicorn",
 	"description": "Data Access Library"
 }]
@@ -46,7 +46,7 @@ _Get a single repository from Kozea :_
 
 ```json
 {
-	"id": 1851271,
+	"repo_id": 1851271,
 	"name": "Multicorn",
 	"description": "Data Access Library"
 }
@@ -74,7 +74,7 @@ _List all milestones from a repository :_
 [
 
 	{
-		"id": 2238860,
+		"repo_id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
@@ -100,7 +100,7 @@ _Get a single milestone from Kozea :_
 
 ```json
 {
-	"id": 2238860,
+	"milestone_id": 2238860,
 	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
@@ -141,7 +141,7 @@ _Update a single milestone from Kozea :_
 #### Response 
 ```json
 {
-	"id": 2238860,
+	"milestone_id": 2238860,
 	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
@@ -182,7 +182,7 @@ _List all tickets from Kozea :_
 [
 
 	{
-		"id": 211734332,
+		"ticket_id": 211734332,
 		"number": 44,
 		"title": "L'API est codée",
 		"body": "",
