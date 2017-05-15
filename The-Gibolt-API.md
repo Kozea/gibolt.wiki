@@ -492,7 +492,7 @@ _Get a single comments from a repository :_
 #### Response 
 ```json
 {
-	"ticket_id": 282734049,
+	"comment_id": 282734049,
 	"issue_id": 211734332,
 	"user": {
 		"login": "JordanKozea",
