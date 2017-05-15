@@ -187,40 +187,18 @@ _List all tickets from Kozea :_
 			"id": 952243,
 			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
-		"labels": [{
-			"label_id": 514462113,
-			"label_name": "Bientôt",
-			"color": "f1c40f"
-		}],
 		"state": "open",
-		"locked": false,
 		"assignee": {
-			"login": "Romlie",
-			"id": 25310926,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
-
+			"id": 25310926
 		},
 		"assignees": [{
-			"login": "Romlie",
-			"id": 25310926,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
+			"id": 25310926
 		}],
-		"milestone": {
-			"milestone_id": 2238860,
-			"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-			"description": "",
-			"state": "open",
-			"updated_at": "2017-03-27T15:46:56Z",
-			"due_on": "2017-04-30T07:00:00Z",
-			"closed_at": null
-		},
+		"milestone_id": 2238860,
 		"updated_at": "2017-05-02T11:50:17Z",
 		"closed_at": null,
-		"repository": {
-			"repo_id": 33362563,
-			"repo_name": "gibolt",
-			"description": "Git for Usain Bolt"
-		}
+		"repo_id": 33362563
+
 	}
 
 ]
