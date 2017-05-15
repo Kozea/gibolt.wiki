@@ -188,6 +188,9 @@ _List all tickets from Kozea :_
 			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
 		"state": "open",
+                "labels":    [{
+		        "label_id": 514462113
+	        }],
 		"assignee": {
 			"id": 25310926
 		},
