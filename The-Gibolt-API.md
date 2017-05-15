@@ -40,7 +40,7 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:repo_name`
+`/repos/:repo_id`
 
 #### Response 
 
@@ -60,7 +60,7 @@ _Get a single repository from Kozea :_
 
 _List all milestones from a repository :_
 
-`/repos/:repo_name/milestones`
+`/repos/:repo_id/milestones`
 
 #### Parameters 
 
@@ -93,7 +93,7 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/repos/:repo_name/milestones/:milestone_id`
+`/repos/:repo_id/milestones/:milestone_id`
 
 #### Response 
 
@@ -116,7 +116,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/repos/:repo_name/milestones/:milestone_id`
+`/repos/:repo_id/milestones/:milestone_id`
 
 #### Inputs 
 
@@ -190,9 +190,6 @@ _List all tickets from Kozea :_
                 "labels":    [{
 		        "label_id": 514462113
 	        }],
-		"assignee": {
-			"id": 25310926
-		},
 		"assignees": [{
 			"id": 25310926
 		}],
@@ -228,9 +225,6 @@ _Get a single ticket from Kozea :_
 	"labels": [{
 		"label_id": 514462113
 	}],
-	"assignee": {
-		"id": 25310926
-	},
 	"assignees": [{
 		"id": 25310926
 	}],
@@ -285,9 +279,6 @@ _Update a single ticket from Kozea :_
 	"labels": [{
 		"label_id": 514462113
 	}],
-	"assignee": {
-		"id": 25310926
-	},
 	"assignees": [{
 		"id": 25310926
 	}],
@@ -344,9 +335,6 @@ _Create a single ticket for Kozea :_
 	"labels": [{
 		"label_id": 514462113
 	}],
-	"assignee": {
-		"id": 25310926
-	},
 	"assignees": [{
 		"id": 25310926
 	}],
@@ -366,7 +354,7 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo_name/tickets/:ticket_id/comments`
+`/repos/:repo_id/tickets/:ticket_id/comments`
 
 #### Response 
 
@@ -393,7 +381,7 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_name/tickets/comments/:id`
+`/repos/:repo_id/tickets/:ticket_id/comments/:id`
 
 #### Response 
 ```json
@@ -417,7 +405,7 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/repos/:repo_name/milestones/:milestone_id/labels`
+`/repos/:repo_id/milestones/:milestone_id/labels`
 
 #### Response 
 
@@ -438,7 +426,7 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/repos/:repo_name/labels/:milestone_id`
+`/repos/:repo_id/labels/:milestone_id`
 
 #### Response 
 
@@ -455,7 +443,7 @@ _Get a single label from a milestone :_
 
 _Update a label from Kozea :_
 
-`/repos/:repo_name/labels/:label_id`
+`/repos/:repo_id/labels/:label_id`
 
 #### Inputs 
 
@@ -485,7 +473,7 @@ _Update a label from Kozea :_
 
 _Create a label from Kozea :_
 
-`/repos/:repo_name/labels`
+`/repos/:repo_id/labels`
 
 #### Parameters 
 
@@ -608,7 +596,6 @@ _List all circles from Kozea :_
 [{
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-	"parent": "1er cercle",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -629,7 +616,6 @@ _Get a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-	"parent": "1er cercle",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -650,7 +636,7 @@ _List all roles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id and parent associate to circle. |
+| circle | array of strings  | Name, id associate to circle. |
 
 #### Response 
 
@@ -660,8 +646,7 @@ _List all roles from Kozea :_
 	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }]
 ```
@@ -681,8 +666,7 @@ _Get a single role from Kozea :_
 	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }
 ```
@@ -700,15 +684,13 @@ _Update a role from Kozea :_
 | ------------- | ------------- | ------------- |
 | role_name | string   | Name of the role. |
 | circle.name | string  | Name of the circle's role. |
-| circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
 	"role_name": "1er lien",
 	"circle": {
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }
 ```
@@ -719,8 +701,7 @@ _Update a role from Kozea :_
 	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }
 ```
@@ -738,15 +719,13 @@ _Create a single role for Kozea :_
 | ------------- | ------------- | ------------- |
 | role_name | string  | **Required**. Name of the role. |
 | circle.name | string  | Name of the circle's role. |
-| circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
 	"role_name": "1er lien",
 	"circle": {
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }
 ```
@@ -757,8 +736,7 @@ _Create a single role for Kozea :_
 	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	}
 }
 ```
@@ -770,13 +748,13 @@ _Create a single role for Kozea :_
 
 _List all reports from Kozea :_
 
-`/reports`
+`/circles/:circle_id/reports`
 
 #### Parameters 
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id and parent associate to circle. |
+| circle | array of strings  | Name, id associate to circle. |
 | type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 #### Response 
@@ -786,8 +764,7 @@ _List all reports from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	},
 	"type": "Gouvernance",
 	"created_at": "2017-02-27T14:42:46Z",
@@ -800,7 +777,7 @@ _List all reports from Kozea :_
 
 _Get a single report from Kozea :_
 
-`/reports/:report_id`
+`/circles/:circle_id/reports/:report_id`
 
 #### Response 
 
@@ -809,8 +786,7 @@ _Get a single report from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	},
 	"type": "Gouvernance",
 	"created_at": "2017-02-27T14:42:46Z",
@@ -823,7 +799,7 @@ _Get a single report from Kozea :_
 
 _Update a report from Kozea :_
 
-`/reports/:report_id`
+`/circles/:circle_id/reports/:report_id`
 
 #### Inputs 
 
@@ -843,8 +819,7 @@ _Update a report from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
+		"circle_name": "DevOp's"
 	},
 	"type": "Gouvernance",
 	"created_at": "2017-02-27T14:42:46Z",
@@ -857,13 +832,13 @@ _Update a report from Kozea :_
 
 _Create a single report for Kozea :_
 
-`/reports`
+`/circles/:circle_id/reports`
 
 #### Parameters 
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id and parent associate to circle. |
+| circle | array of strings  | Name, id associate to circle. |
 | type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 | content |  string  |  The content of the report. |
@@ -883,7 +858,6 @@ _Create a single report for Kozea :_
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's",
-		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
 	"created_at": "2017-02-27T14:42:46Z",
