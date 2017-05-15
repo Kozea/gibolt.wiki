@@ -966,10 +966,6 @@ _Create a single report for Kozea :_
 #### Example
 ```json
 {
-	"circle": {
-		"circle_name": "DevOp's",
-		"parent": "1er cercle"
-	},
 	"type": "Gouvernance",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
