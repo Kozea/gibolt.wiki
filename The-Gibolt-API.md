@@ -339,7 +339,7 @@ _Update a single ticket from Kozea :_
 	},
 	"labels": [{
 		"label_id": 514462113,
-		"name": "Bientôt",
+		"label_name": "Bientôt",
 		"color": "f1c40f"
 	}],
 	"state": "open",
@@ -672,7 +672,7 @@ _Update a single user from Kozea :_
 ```json
 {
 	"roles": [{
-		"name": "2nd lien"
+		"role_name": "2nd lien"
 	}]
 }
 ```
@@ -752,7 +752,7 @@ _List all roles from Kozea :_
 ```json
 [{
 	"role_id": 5,
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's",
@@ -840,7 +840,7 @@ _Create a single role for Kozea :_
 {
 	"role_name": "1er lien",
 	"circle": {
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }
