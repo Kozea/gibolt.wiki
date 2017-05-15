@@ -498,6 +498,14 @@ _Create a label from Kozea :_
 }
 ```
 ***
+#### Labels - Delete a single label 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single label from Kozea :_
+
+`/repos/:repo_id/labels/:label_id`
+
+***
 ***
 ### Users
 #### Users - List users
@@ -581,6 +589,14 @@ _Update a single user from Kozea :_
 }
 ```
 ***
+#### Users - Delete a single user 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single user from Kozea :_
+
+`/users/:id`
+
+***
 ***
 ### Circles
 #### Circles - List circles
@@ -622,6 +638,14 @@ _Get a single circle from Kozea :_
 	}]
 }
 ```
+***
+#### Circles - Delete a single circle 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single circle from Kozea :_
+
+`/circles/:circle_id`
+
 ***
 ***
 ### Roles
@@ -740,6 +764,14 @@ _Create a single role for Kozea :_
 	}
 }
 ```
+***
+#### Roles - Delete a single role 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single role from Kozea :_
+
+`/roles/:role_id`
+
 ***
 ***
 ### Reports
@@ -864,3 +896,12 @@ _Create a single report for Kozea :_
 	"content": "Architecture Backoffice"
 }
 ```
+***
+#### Reports - Delete a single report 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single report from Kozea :_
+
+`/circles/:circle_id/reports/:report_id`
+***
+***
