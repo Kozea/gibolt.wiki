@@ -521,7 +521,7 @@ _List all labels from a milestone :_
 
 	{
 		"label_id": 514462113,
-		"name": "Bientôt",
+		"label_name": "Bientôt",
 		"color": "f1c40f"
 	}
 
@@ -540,7 +540,7 @@ _Get a single label from a milestone :_
 ```json
 {
 	"label_id": 514462113,
-	"name": "Bientôt",
+	"label_name": "Bientôt",
 	"color": "f1c40f"
 }
 ```
@@ -556,13 +556,13 @@ _Update a label from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| name | string  | The name of the label. |
+| label_name | string  | The name of the label. |
 | state | string  | A 6 character hex code, without the leading #, identifying the color.|
 
 #### Example
 ```json
 {
-	"name": "Bientôt",
+	"label_name": "Bientôt",
 	"color": "f1c40f"
 }
 ```
@@ -570,7 +570,7 @@ _Update a label from Kozea :_
 ```json
 {
 	"label_id": 514462113,
-	"name": "Bientôt",
+	"label_name": "Bientôt",
 	"color": "f1c40f"
 }
 ```
@@ -586,13 +586,13 @@ _Create a label from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| name | string  | **Required**. The name of the label. |
+| label_name | string  | **Required**. The name of the label. |
 | color | string  | **Required**. A 6 character hex code, without the leading #, identifying the color.|
 
 #### Example
 ```json
 {
-	"name": "Bientôt",
+	"label_name": "Bientôt",
 	"color": "f1c40f"
 }
 ```
@@ -600,7 +600,7 @@ _Create a label from Kozea :_
 ```json
 {
 	"label_id": 514462113,
-	"name": "Bientôt",
+	"label_name": "Bientôt",
 	"color": "f1c40f"
 }
 ```
@@ -629,7 +629,7 @@ _List all users from Kozea :_
 	"id": 952243,
 	"roles": [{
 		"role_id": 5,
-		"name": "1er lien"
+		"role_name": "1er lien"
 	}]
 }]
 ```
@@ -649,7 +649,7 @@ _Get a single user from Kozea :_
 	"id": 952243,
 	"roles": [{
 		"role_id": 5,
-		"name": "1er lien"
+		"role_name": "1er lien"
 	}]
 }
 ```
@@ -665,8 +665,8 @@ _Update a single user from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| roles.id | int  | The id roles of the user. |
-| roles.name | string  | The name roles of the user. |
+| roles.role_id | int  | The id roles of the user. |
+| roles.role_name | string  | The name roles of the user. |
 
 #### Example
 ```json
@@ -702,11 +702,11 @@ _List all circles from Kozea :_
 ```json
 [{
 	"circle_id": 2,
-	"name": "DevOp's",
+	"circle_name": "DevOp's",
 	"parent": "1er cercle",
 	"roles": [{
 		"role_id": 5,
-		"name": "1er lien"
+		"role_name": "1er lien"
 	}]
 }]
 ```
@@ -723,11 +723,11 @@ _Get a single circle from Kozea :_
 ```json
 {
 	"circle_id": 2,
-	"name": "DevOp's",
+	"circle_name": "DevOp's",
 	"parent": "1er cercle",
 	"roles": [{
 		"role_id": 5,
-		"name": "1er lien"
+		"role_name": "1er lien"
 	}]
 }
 ```
@@ -755,7 +755,7 @@ _List all roles from Kozea :_
 	"name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }]
@@ -773,10 +773,10 @@ _Get a single role from Kozea :_
 ```json
 {
 	"role_id": 5,
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }
@@ -793,16 +793,16 @@ _Update a role from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| name | string   | Name of the role. |
+| role_name | string   | Name of the role. |
 | circle.name | string  | Name of the circle's role. |
 | circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }
@@ -811,10 +811,10 @@ _Update a role from Kozea :_
 ```json
 {
 	"role_id": 5,
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }
@@ -831,14 +831,14 @@ _Create a single role for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| name | string  | **Required**. Name of the role. |
+| role_name | string  | **Required**. Name of the role. |
 | circle.name | string  | Name of the circle's role. |
 | circle.parent | string  | The name parent's circle. |
 
 #### Example
 ```json
 {
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
 		"name": "DevOp's",
 		"parent": "1er cercle"
@@ -849,10 +849,10 @@ _Create a single role for Kozea :_
 ```json
 {
 	"role_id": 5,
-	"name": "1er lien",
+	"role_name": "1er lien",
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	}
 }
@@ -881,7 +881,7 @@ _List all reports from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
@@ -904,7 +904,7 @@ _Get a single report from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
@@ -938,7 +938,7 @@ _Update a report from Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
@@ -967,7 +967,7 @@ _Create a single report for Kozea :_
 ```json
 {
 	"circle": {
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
@@ -981,7 +981,7 @@ _Create a single report for Kozea :_
 	"report_id": 10,
 	"circle": {
 		"circle_id": 2,
-		"name": "DevOp's",
+		"circle_name": "DevOp's",
 		"parent": "1er cercle"
 	},
 	"type": "Gouvernance",
