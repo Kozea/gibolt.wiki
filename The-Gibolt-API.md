@@ -459,7 +459,7 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo_name/tickets/comments`
+`/repos/:repo_name/tickets/:ticket_id/comments`
 
 #### Response 
 
