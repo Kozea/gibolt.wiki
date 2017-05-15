@@ -301,7 +301,6 @@ _Update a single ticket from Kozea :_
 | ------------- | ------------- | ------------- |
 | title | string  |  	The title of the issue. |
 | body | string  | The contents of the issue..|
-| assignee | string  | The number of the milestone to associate this issue with or null to remove current. |
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
@@ -384,7 +383,6 @@ _Create a single ticket for Kozea :_
 | ------------- | ------------- | ------------- |
 | title | string  |  **Required**. The title of the issue. |
 | body | string  | The contents of the issue..|
-| assignee | string  | The number of the milestone to associate this issue with or null to remove current. |
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
