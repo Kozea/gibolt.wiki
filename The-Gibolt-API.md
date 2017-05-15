@@ -73,7 +73,6 @@ _List all milestones from a repository :_
 [
 
 	{
-		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 		"id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -100,7 +99,6 @@ _Get a single milestone from Kozea :_
 
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 	"id": 2238860,
 	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -142,7 +140,6 @@ _Update a single milestone from Kozea :_
 #### Response 
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 	"id": 2238860,
 	"number": 5,
 	"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -184,7 +181,6 @@ _List all tickets from Kozea :_
 [
 
 	{
-		"html_url": "https://github.com/Kozea/gibolt/tickets/44",
 		"id": 211734332,
 		"number": 44,
 		"title": "L'API est codée",
@@ -192,8 +188,7 @@ _List all tickets from Kozea :_
 		"user": {
 			"login": "liZe",
 			"id": 952243,
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-			"html_url": "https://github.com/liZe"
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
 		"labels": [{
 			"id": 514462113,
@@ -205,19 +200,15 @@ _List all tickets from Kozea :_
 		"assignee": {
 			"login": "Romlie",
 			"id": 25310926,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-			"html_url": "https://github.com/Romlie"
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 
 		},
 		"assignees": [{
 			"login": "Romlie",
 			"id": 25310926,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-			"html_url": "https://github.com/Romlie"
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 		}],
 		"milestone": {
-			"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-			"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 			"id": 2238860,
 			"number": 5,
 			"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -232,7 +223,6 @@ _List all tickets from Kozea :_
 		"repository": {
 			"id": 33362563,
 			"name": "gibolt",
-			"html_url": "https://github.com/Kozea/gibolt",
 			"description": "Git for Usain Bolt"
 		}
 	}
@@ -251,7 +241,6 @@ _Get a single ticket from Kozea :_
 
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/tickets/44",
 	"id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
@@ -259,8 +248,7 @@ _Get a single ticket from Kozea :_
 	"user": {
 		"login": "liZe",
 		"id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-		"html_url": "https://github.com/liZe"
+		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
 		"id": 514462113,
@@ -271,19 +259,15 @@ _Get a single ticket from Kozea :_
 	"assignee": {
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 
 	},
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 		"id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -299,7 +283,6 @@ _Get a single ticket from Kozea :_
 	"repository": {
 		"id": 33362563,
 		"name": "gibolt",
-		"html_url": "https://github.com/Kozea/gibolt",
 		"description": "Git for Usain Bolt"
 	}
 }
@@ -333,8 +316,7 @@ _Update a single ticket from Kozea :_
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 
 	"milestone": 5,
@@ -347,7 +329,6 @@ _Update a single ticket from Kozea :_
 #### Response
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/tickets/44",
 	"id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
@@ -355,8 +336,7 @@ _Update a single ticket from Kozea :_
 	"user": {
 		"login": "liZe",
 		"id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-		"html_url": "https://github.com/liZe"
+		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
 		"id": 514462113,
@@ -367,19 +347,15 @@ _Update a single ticket from Kozea :_
 	"assignee": {
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 
 	},
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 		"id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -395,7 +371,6 @@ _Update a single ticket from Kozea :_
 	"repository": {
 		"id": 33362563,
 		"name": "gibolt",
-		"html_url": "https://github.com/Kozea/gibolt",
 		"description": "Git for Usain Bolt"
 	}
 }
@@ -431,8 +406,7 @@ _Create a single ticket for Kozea :_
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 
 	"milestone": 5,
@@ -445,7 +419,6 @@ _Create a single ticket for Kozea :_
 #### Response
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/tickets/44",
 	"id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
@@ -453,8 +426,7 @@ _Create a single ticket for Kozea :_
 	"user": {
 		"login": "liZe",
 		"id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-		"html_url": "https://github.com/liZe"
+		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
 		"id": 514462113,
@@ -465,19 +437,15 @@ _Create a single ticket for Kozea :_
 	"assignee": {
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 
 	},
 	"assignees": [{
 		"login": "Romlie",
 		"id": 25310926,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-		"html_url": "https://github.com/Romlie"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"url": "https://giboltapi.kozea.fr/gibolt/milestones/5",
-		"html_url": "https://github.com/Kozea/gibolt/milestone/5",
 		"id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -493,7 +461,6 @@ _Create a single ticket for Kozea :_
 	"repository": {
 		"id": 33362563,
 		"name": "gibolt",
-		"html_url": "https://github.com/Kozea/gibolt",
 		"description": "Git for Usain Bolt"
 	}
 }
@@ -515,14 +482,12 @@ _List all comments from a ticket :_
 [
 
 	{
-		"html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
 		"id": 282734049,
 		"issue_id": 211734332,
 		"user": {
 			"login": "JordanKozea",
 			"id": 25582218,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-			"html_url": "https://github.com/JordanKozea"
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 		},
 		"created_at": "2017-02-27T14:42:46Z",
 		"updated_at": "2017-02-27T14:42:46Z",
@@ -542,14 +507,12 @@ _Get a single comments from a repository :_
 #### Response 
 ```json
 {
-	"html_url": "https://github.com/Kozea/gibolt/issues/44#issuecomment-282739049",
 	"id": 282734049,
 	"issue_id": 211734332,
 	"user": {
 		"login": "JordanKozea",
 		"id": 25582218,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3",
-		"html_url": "https://github.com/JordanKozea"
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 	},
 	"created_at": "2017-02-27T14:42:46Z",
 	"updated_at": "2017-02-27T14:42:46Z",
@@ -573,7 +536,6 @@ _List all labels from a milestone :_
 
 	{
 		"id": 514462113,
-		"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
 		"name": "Bientôt",
 		"color": "f1c40f"
 	}
@@ -593,7 +555,6 @@ _Get a single label from a milestone :_
 ```json
 {
 	"id": 514462113,
-	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
@@ -624,7 +585,6 @@ _Update a label from Kozea :_
 ```json
 {
 	"id": 514462113,
-	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
@@ -655,7 +615,6 @@ _Create a label from Kozea :_
 ```json
 {
 	"id": 514462113,
-	"url": "https://api.github.com/repos/Kozea/gibolt/labels/Bient%C3%B4t",
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
