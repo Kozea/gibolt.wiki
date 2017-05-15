@@ -39,7 +39,7 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:name`
+`/repos/:id`
 
 #### Response 
 
@@ -94,7 +94,7 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/:repo/milestones/:number`
+`/:repo/milestones/:id`
 
 #### Response 
 
@@ -119,7 +119,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/:repo/milestones/:number`
+`/:repo/milestones/:id`
 
 #### Inputs 
 
@@ -245,7 +245,7 @@ _List all tickets from Kozea :_
 
 _Get a single ticket from Kozea :_
 
-`/tickets/:number`
+`/tickets/:id`
 
 #### Response 
 
@@ -310,7 +310,7 @@ _Get a single ticket from Kozea :_
 
 _Update a single ticket from Kozea :_
 
-`/tickets/:number`
+`/tickets/:id`
 
 #### Parameters
 
@@ -564,7 +564,7 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/:repo/milestones/:number/labels`
+`/:repo/milestones/:id/labels`
 
 #### Response 
 
@@ -586,7 +586,7 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/:repo/labels/:name`
+`/:repo/labels/:id`
 
 #### Response 
 
@@ -604,7 +604,7 @@ _Get a single label from a milestone :_
 
 _Update a label from Kozea :_
 
-`/:repo/labels/:name`
+`/:repo/labels/:id`
 
 #### Inputs 
 
@@ -695,7 +695,7 @@ _List all users from Kozea :_
 
 _Get a single user from Kozea :_
 
-`/users/:login`
+`/users/:id`
 
 #### Response 
 
@@ -715,7 +715,7 @@ _Get a single user from Kozea :_
 
 _Update a single user from Kozea :_
 
-`/users/:login`
+`/users/:id`
 
 #### Inputs 
 
