@@ -468,7 +468,7 @@ _List all comments from a ticket :_
 
 	{
 		"comment_id": 282734049,
-		"issue_id": 211734332,
+		"ticket_id": 211734332,
 		"user": {
 			"login": "JordanKozea",
 			"id": 25582218,
@@ -493,7 +493,7 @@ _Get a single comments from a repository :_
 ```json
 {
 	"comment_id": 282734049,
-	"issue_id": 211734332,
+	"ticket_id": 211734332,
 	"user": {
 		"login": "JordanKozea",
 		"id": 25582218,
