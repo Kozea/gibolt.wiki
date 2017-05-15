@@ -193,7 +193,7 @@ _List all tickets from Kozea :_
 		},
 		"labels": [{
 			"label_id": 514462113,
-			"name": "Bientôt",
+			"label_name": "Bientôt",
 			"color": "f1c40f"
 		}],
 		"state": "open",
@@ -223,7 +223,7 @@ _List all tickets from Kozea :_
 		"closed_at": null,
 		"repository": {
 			"repo_id": 33362563,
-			"name": "gibolt",
+			"repo_name": "gibolt",
 			"description": "Git for Usain Bolt"
 		}
 	}
@@ -253,7 +253,7 @@ _Get a single ticket from Kozea :_
 	},
 	"labels": [{
 		"label_id": 514462113,
-		"name": "Bientôt",
+		"label_name": "Bientôt",
 		"color": "f1c40f"
 	}],
 	"state": "open",
@@ -283,7 +283,7 @@ _Get a single ticket from Kozea :_
 	"closed_at": null,
 	"repository": {
 		"repo_id": 33362563,
-		"name": "gibolt",
+		"repo_name": "gibolt",
 		"description": "Git for Usain Bolt"
 	}
 }
