@@ -74,7 +74,7 @@ _List all milestones from a repository :_
 [
 
 	{
-		"repo_id": 2238860,
+		"milestone_id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
