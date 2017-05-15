@@ -192,7 +192,7 @@ _List all tickets from Kozea :_
 			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
 		"labels": [{
-			"id": 514462113,
+			"label_id": 514462113,
 			"name": "Bientôt",
 			"color": "f1c40f"
 		}],
@@ -210,7 +210,7 @@ _List all tickets from Kozea :_
 			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 		}],
 		"milestone": {
-			"id": 2238860,
+			"milestone_id": 2238860,
 			"number": 5,
 			"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 			"description": "",
@@ -222,7 +222,7 @@ _List all tickets from Kozea :_
 		"updated_at": "2017-05-02T11:50:17Z",
 		"closed_at": null,
 		"repository": {
-			"id": 33362563,
+			"repo_id": 33362563,
 			"name": "gibolt",
 			"description": "Git for Usain Bolt"
 		}
@@ -242,7 +242,7 @@ _Get a single ticket from Kozea :_
 
 ```json
 {
-	"id": 211734332,
+	"ticket_id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
@@ -252,7 +252,7 @@ _Get a single ticket from Kozea :_
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
-		"id": 514462113,
+		"label_id": 514462113,
 		"name": "Bientôt",
 		"color": "f1c40f"
 	}],
@@ -269,7 +269,7 @@ _Get a single ticket from Kozea :_
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"id": 2238860,
+		"milestone_id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
@@ -282,7 +282,7 @@ _Get a single ticket from Kozea :_
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
 	"repository": {
-		"id": 33362563,
+		"repo_id": 33362563,
 		"name": "gibolt",
 		"description": "Git for Usain Bolt"
 	}
@@ -328,7 +328,7 @@ _Update a single ticket from Kozea :_
 #### Response
 ```json
 {
-	"id": 211734332,
+	"ticket_id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
@@ -338,7 +338,7 @@ _Update a single ticket from Kozea :_
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
-		"id": 514462113,
+		"label_id": 514462113,
 		"name": "Bientôt",
 		"color": "f1c40f"
 	}],
@@ -349,7 +349,7 @@ _Update a single ticket from Kozea :_
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"id": 2238860,
+		"milestone_id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
@@ -362,7 +362,7 @@ _Update a single ticket from Kozea :_
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
 	"repository": {
-		"id": 33362563,
+		"repo_id": 33362563,
 		"name": "gibolt",
 		"description": "Git for Usain Bolt"
 	}
@@ -410,7 +410,7 @@ _Create a single ticket for Kozea :_
 #### Response
 ```json
 {
-	"id": 211734332,
+	"ticket_id": 211734332,
 	"number": 44,
 	"title": "L'API est codée",
 	"body": "",
@@ -420,7 +420,7 @@ _Create a single ticket for Kozea :_
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"labels": [{
-		"id": 514462113,
+		"label_id": 514462113,
 		"name": "Bientôt",
 		"color": "f1c40f"
 	}],
@@ -431,7 +431,7 @@ _Create a single ticket for Kozea :_
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3"
 	}],
 	"milestone": {
-		"id": 2238860,
+		"milestone_id": 2238860,
 		"number": 5,
 		"title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
@@ -444,7 +444,7 @@ _Create a single ticket for Kozea :_
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
 	"repository": {
-		"id": 33362563,
+		"repo_id": 33362563,
 		"name": "gibolt",
 		"description": "Git for Usain Bolt"
 	}
@@ -467,7 +467,7 @@ _List all comments from a ticket :_
 [
 
 	{
-		"id": 282734049,
+		"comment_id": 282734049,
 		"issue_id": 211734332,
 		"user": {
 			"login": "JordanKozea",
@@ -492,7 +492,7 @@ _Get a single comments from a repository :_
 #### Response 
 ```json
 {
-	"id": 282734049,
+	"ticket_id": 282734049,
 	"issue_id": 211734332,
 	"user": {
 		"login": "JordanKozea",
@@ -520,7 +520,7 @@ _List all labels from a milestone :_
 [
 
 	{
-		"id": 514462113,
+		"label_id": 514462113,
 		"name": "Bientôt",
 		"color": "f1c40f"
 	}
@@ -539,7 +539,7 @@ _Get a single label from a milestone :_
 
 ```json
 {
-	"id": 514462113,
+	"label_id": 514462113,
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
@@ -569,7 +569,7 @@ _Update a label from Kozea :_
 #### Response 
 ```json
 {
-	"id": 514462113,
+	"label_id": 514462113,
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
@@ -599,7 +599,7 @@ _Create a label from Kozea :_
 #### Response 
 ```json
 {
-	"id": 514462113,
+	"label_id": 514462113,
 	"name": "Bientôt",
 	"color": "f1c40f"
 }
@@ -628,7 +628,7 @@ _List all users from Kozea :_
 	"login": "liZe",
 	"id": 952243,
 	"roles": [{
-		"id": 5,
+		"role_id": 5,
 		"name": "1er lien"
 	}]
 }]
@@ -648,7 +648,7 @@ _Get a single user from Kozea :_
 	"login": "liZe",
 	"id": 952243,
 	"roles": [{
-		"id": 5,
+		"role_id": 5,
 		"name": "1er lien"
 	}]
 }
@@ -682,7 +682,7 @@ _Update a single user from Kozea :_
 	"login": "liZe",
 	"id": 952243,
 	"roles": [{
-		"id": 6,
+		"role_id": 6,
 		"name": "2nd lien"
 	}]
 }
@@ -701,11 +701,11 @@ _List all circles from Kozea :_
 
 ```json
 [{
-	"id": 2,
+	"circle_id": 2,
 	"name": "DevOp's",
 	"parent": "1er cercle",
 	"roles": [{
-		"id": 5,
+		"role_id": 5,
 		"name": "1er lien"
 	}]
 }]
@@ -722,11 +722,11 @@ _Get a single circle from Kozea :_
 
 ```json
 {
-	"id": 2,
+	"circle_id": 2,
 	"name": "DevOp's",
 	"parent": "1er cercle",
 	"roles": [{
-		"id": 5,
+		"role_id": 5,
 		"name": "1er lien"
 	}]
 }
@@ -751,10 +751,10 @@ _List all roles from Kozea :_
 
 ```json
 [{
-	"id": 5,
+	"role_id": 5,
 	"name": "1er lien",
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	}
@@ -772,10 +772,10 @@ _Get a single role from Kozea :_
 
 ```json
 {
-	"id": 5,
+	"role_id": 5,
 	"name": "1er lien",
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	}
@@ -810,10 +810,10 @@ _Update a role from Kozea :_
 #### Response 
 ```json
 {
-	"id": 5,
+	"role_id": 5,
 	"name": "1er lien",
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	}
@@ -848,10 +848,10 @@ _Create a single role for Kozea :_
 #### Response 
 ```json
 {
-	"id": 5,
+	"role_id": 5,
 	"name": "1er lien",
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	}
@@ -878,9 +878,9 @@ _List all reports from Kozea :_
 
 ```json
 [{
-	"id": 10,
+	"report_id": 10,
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	},
@@ -901,9 +901,9 @@ _Get a single report from Kozea :_
 
 ```json
 {
-	"id": 10,
+	"report_id": 10,
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	},
@@ -935,9 +935,9 @@ _Update a report from Kozea :_
 #### Response 
 ```json
 {
-	"id": 10,
+	"report_id": 10,
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	},
@@ -978,9 +978,9 @@ _Create a single report for Kozea :_
 #### Response 
 ```json
 {
-	"id": 10,
+	"report_id": 10,
 	"circle": {
-		"id": 2,
+		"circle_id": 2,
 		"name": "DevOp's",
 		"parent": "1er cercle"
 	},
