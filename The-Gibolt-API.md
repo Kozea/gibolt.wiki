@@ -314,7 +314,7 @@ _Update a single ticket from Kozea :_
 
 `/tickets/:ticket_id`
 
-#### Parameters
+#### Inputs
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -745,8 +745,8 @@ _Update a single role from Kozea :_
 ```json
 {
         "user_id": 952243,
-	"role_id": 5,
-        "circle_name": "DevOp's"
+	"role_name": "1er lien",
+        "circle_id": 2
 }
 ```
 #### Response 
@@ -781,8 +781,8 @@ _Create a single role for Kozea :_
 ```json
 {
         "user_id": 952243,
-	"role_id": 5,
-        "circle_name": "DevOp's"
+	"role_name": "1er lien",
+        "circle_id": 2
 }
 ```
 #### Response 
@@ -871,11 +871,15 @@ _Update a single report from Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | content |  string  |  The content of the report. |
+| type |  string  |  The type of the meeting. |
+| circle_id | int |  The id of the circle. |
 
 #### Example
 ```json
 {
-	"content": "Architecture Backoffice"
+	"content": "Architecture Backoffice",
+        "type": "GOUVERNANCE",
+        "circle_id": 2
 }
 ```
 #### Response 
