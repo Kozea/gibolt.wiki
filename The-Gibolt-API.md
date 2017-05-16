@@ -10,15 +10,44 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
    * #### [List repositories](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories---list-repositories)
    * #### [Get a single repository](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories---get-a-single-repository)   
 * ### [Milestones](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones-1)
-   * #### [List milestones](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories---list-milestones)
-   * #### [Get a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#repositories---get-a-single-milestone)
+   * #### [List milestones](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---list-milestones)
+   * #### [Get a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---get-a-single-milestone)
+   * #### [Update a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---update-a-single-milestone)
 * ### [Tickets](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets-1)
+   * #### [List tickets](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---list-tickets)
+   * #### [Get a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---get-a-single-ticket)
+   * #### [Update a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---update-a-single-ticket)
+   * #### [Create a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---create-a-single-ticket)
 * ### [Comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments-1)
+   * #### [List tickets's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-ticket's-comments)
+   * #### [Get a single ticket's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-ticket's-comments)
 * ### [Labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels-1)
+   * #### [List labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---list-labels)
+   * #### [Get a single label](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---get-a-single-label)
+   * #### [Update a single label](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---update-a-single-label)
+   * #### [Create a single label](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---create-a-single-label)
+   * #### [Delete a single label](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---delete-a-single-label)
 * ### [Users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users-1)
+   * #### [List users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---list-users)
+   * #### [Get a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---get-a-single-user)
+   * #### [Update a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---update-a-single-user)
+   * #### [Delete a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---delete-a-single-user)
 * ### [Circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles-1)
+   * #### [List circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---list-circles)
+   * #### [Get a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---get-a-single-circle)
+   * #### [Delete a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---delete-a-single-circle)
 * ### [Roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles-1)
+   * #### [List roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---list-roles)
+   * #### [Get a single role](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---get-a-single-role)
+   * #### [Update a single role](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---update-a-single-role)
+   * #### [Create a single role](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---create-a-single-role)
+   * #### [Delete a single role](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---delete-a-single-role)
 * ### [Reports](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports-1)
+   * #### [List reports](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports---list-reports)
+   * #### [Get a single report](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports---get-a-single-report)
+   * #### [Update a single report](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports---update-a-single-report)
+   * #### [Create a single report](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports---create-a-single-report)
+   * #### [Delete a single report](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#reports---delete-a-single-report)
 ***
 ***
 ### Repositories
@@ -353,7 +382,7 @@ _Create a single ticket for Kozea :_
 ***
 ***
 ### Comments
-#### Comments - List Ticket's Comments
+#### Comments - List ticket's comments
 ![get](https://i.imgur.com/19sGqFi.png)
 
 _List all comments from a ticket :_
