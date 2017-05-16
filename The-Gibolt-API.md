@@ -859,7 +859,7 @@ _Get a single report from Kozea :_
 }
 ```
 ***
-#### Reports - Update single a report
+#### Reports - Update a single report
 ![put](https://i.imgur.com/LrJWD3J.png)
 
 _Update a single report from Kozea :_
