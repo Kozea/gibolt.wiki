@@ -181,6 +181,45 @@ _Update a single milestone from Kozea :_
 	"closed_at": null
 }
 ```
+#### Milestones - Create a single milestone
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a single milestone for Kozea :_
+
+`/repos/:repo_id/milestones`
+
+#### Parameters
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| milestone_title | string  | The title of the milestone. |
+| state | string  | The state of the milestone. Either open or closed. Default: open |
+| description | string  |  A description of the milestone. |
+| due_on | string  | The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. |
+
+#### Example
+```json
+{
+	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"description": "",
+	"state": "open",
+	"due_on": "2017-04-30T07:00:00Z"
+}
+```
+#### Response 
+```json
+{
+	"milestone_id": 2238860,
+	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+	"description": "",
+	"open_issues": 8,
+	"closed_issues": 2,
+	"state": "open",
+	"updated_at": "2017-03-27T15:46:56Z",
+	"due_on": "2017-04-30T07:00:00Z",
+	"closed_at": null
+}
+```
 ***
 ***
 ### Tickets
@@ -327,8 +366,6 @@ _Update a single ticket from Kozea :_
 _Create a single ticket for Kozea :_
 
 `/tickets`
-
-#### Response
 
 #### Parameters
 
