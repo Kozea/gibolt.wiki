@@ -13,6 +13,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
    * #### [List milestones](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---list-milestones)
    * #### [Get a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---get-a-single-milestone)
    * #### [Update a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---update-a-single-milestone)
+   * #### [Create a single milestone](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#milestones---create-a-single-milestone)
 * ### [Tickets](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets-1)
    * #### [List tickets](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---list-tickets)
    * #### [Get a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---get-a-single-ticket)
