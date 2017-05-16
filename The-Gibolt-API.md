@@ -793,7 +793,7 @@ _List all reports from Kozea :_
 		"circle_id": 2,
 		"circle_name": "DevOp's"
 	},
-	"type": "Gouvernance",
+	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": ""
 }]
@@ -815,7 +815,7 @@ _Get a single report from Kozea :_
 		"circle_id": 2,
 		"circle_name": "DevOp's"
 	},
-	"type": "Gouvernance",
+	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": ""
 }
@@ -848,7 +848,7 @@ _Update a single report from Kozea :_
 		"circle_id": 2,
 		"circle_name": "DevOp's"
 	},
-	"type": "Gouvernance",
+	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
 }
@@ -886,7 +886,7 @@ _Create a single report for Kozea :_
 		"circle_id": 2,
 		"circle_name": "DevOp's",
 	},
-	"type": "Gouvernance",
+	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
 }
