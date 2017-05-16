@@ -474,7 +474,7 @@ _Get a single label from a milestone :_
 #### Labels - Update a single label
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a label from Kozea :_
+_Update a single label from Kozea :_
 
 `/repos/:repo_id/labels/:label_id`
 
@@ -728,10 +728,10 @@ _Get a single role from Kozea :_
 }
 ```
 ***
-#### Roles - Update a role
+#### Roles - Update a single role
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a role from Kozea :_
+_Update a single role from Kozea :_
 
 `/roles/:role_id`
 
@@ -859,10 +859,10 @@ _Get a single report from Kozea :_
 }
 ```
 ***
-#### Reports - Update a report
+#### Reports - Update single a report
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a report from Kozea :_
+_Update a single report from Kozea :_
 
 `/circles/:circle_id/reports/:report_id`
 
