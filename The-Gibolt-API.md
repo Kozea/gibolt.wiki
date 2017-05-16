@@ -746,9 +746,7 @@ _Update a single role from Kozea :_
 ```json
 {
 	"role_name": "1er lien",
-	"circle": {
-		"circle_name": "DevOp's"
-	}
+        "circle_name": "DevOp's"
 }
 ```
 #### Response 
@@ -781,9 +779,7 @@ _Create a single role for Kozea :_
 ```json
 {
 	"role_name": "1er lien",
-	"circle": {
-		"circle_name": "DevOp's"
-	}
+        "circle_name": "DevOp's"
 }
 ```
 #### Response 
