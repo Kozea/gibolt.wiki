@@ -782,7 +782,7 @@ _List all reports from Kozea :_
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circle | array of strings  | Name, id associate to circle. |
-| type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| type | string |  Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 #### Response 
 
@@ -866,14 +866,14 @@ _Create a single report for Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circle | array of strings  | Name, id associate to circle. |
-| type | string |  Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| type | string |  Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 | content |  string  |  The content of the report. |
 
 #### Example
 ```json
 {
-	"type": "Gouvernance",
+	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
 }
