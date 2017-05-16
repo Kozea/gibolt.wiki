@@ -651,11 +651,13 @@ _List all roles from Kozea :_
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circle | array of strings  | Name, id associate to circle. |
+| user_id | int  | Id associate to the user. |
 
 #### Response 
 
 ```json
 [{
+        "user_id": 952243,
 	"role_id": 5,
 	"role_name": "1er lien",
 	"circle": {
@@ -676,6 +678,7 @@ _Get a single role from Kozea :_
 
 ```json
 {
+        "user_id": 952243,
 	"role_id": 5,
 	"role_name": "1er lien",
 	"circle": {
@@ -696,19 +699,22 @@ _Update a single role from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| role_name | string   | Name of the role. |
+| user_id | int | **Required**. Id of the user. |
+| role_id | int | **Required**. Id of the role. |
 | circle.name | string  | Name of the circle's role. |
 
 #### Example
 ```json
 {
-	"role_name": "1er lien",
+        "user_id": 952243,
+	"role_id": 5,
         "circle_name": "DevOp's"
 }
 ```
 #### Response 
 ```json
 {
+        "user_id": 952243,
 	"role_id": 5,
 	"role_name": "1er lien",
 	"circle": {
@@ -729,19 +735,22 @@ _Create a single role for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| role_name | string  | **Required**. Name of the role. |
+| user_id | int  | **Required**. Id of the user. |
+| role_id | int  | **Required**. Id of the role. |
 | circle.name | string  | Name of the circle's role. |
 
 #### Example
 ```json
 {
-	"role_name": "1er lien",
+        "user_id": 952243,
+	"role_id": 5,
         "circle_name": "DevOp's"
 }
 ```
 #### Response 
 ```json
 {
+        "user_id": 952243,
 	"role_id": 5,
 	"role_name": "1er lien",
 	"circle": {
