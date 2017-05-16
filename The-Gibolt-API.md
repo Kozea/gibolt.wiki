@@ -739,7 +739,7 @@ _Update a single role from Kozea :_
 | ------------- | ------------- | ------------- |
 | user_id | int | **Required**. Id of the user. |
 | role_id | int | **Required**. Id of the role. |
-| circle.id | string  | Name of the circle's role. |
+| circle_id | string  | Name of the circle's role. |
 
 #### Example
 ```json
@@ -775,7 +775,7 @@ _Create a single role for Kozea :_
 | ------------- | ------------- | ------------- |
 | user_id | int  | **Required**. Id of the user. |
 | role_id | int  | **Required**. Id of the role. |
-| circle.id | string  | Name of the circle's role. |
+| circle_id | string  | Name of the circle's role. |
 
 #### Example
 ```json
