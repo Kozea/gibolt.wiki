@@ -19,7 +19,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
    * #### [Update a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---update-a-single-ticket)
    * #### [Create a single ticket](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#tickets---create-a-single-ticket)
 * ### [Comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments-1)
-   * #### [List tickets's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-tickets-comments)
+   * #### [List ticket's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-tickets-comments)
    * #### [Get a single ticket's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-tickets-comments)
 * ### [Labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels-1)
    * #### [List labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---list-labels)
