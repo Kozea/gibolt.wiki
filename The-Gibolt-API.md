@@ -30,8 +30,6 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### [Users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users-1)
    * #### [List users](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---list-users)
    * #### [Get a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---get-a-single-user)
-   * #### [Update a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---update-a-single-user)
-   * #### [Delete a single user](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#users---delete-a-single-user)
 * ### [Circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles-1)
    * #### [List circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---list-circles)
    * #### [Get a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---get-a-single-circle)
@@ -587,47 +585,6 @@ _Get a single user from Kozea :_
 	}]
 }
 ```
-***
-#### Users - Update a single user
-![put](https://i.imgur.com/LrJWD3J.png)
-
-_Update a single user from Kozea :_
-
-`/users/:user_id`
-
-#### Inputs 
-
- Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles.role_id | int  | The id roles of the user. |
-| roles.role_name | string  | The name roles of the user. |
-
-#### Example
-```json
-{
-	"roles": [{
-		"role_name": "2nd lien"
-	}]
-}
-```
-#### Response 
-```json
-{
-	"login": "liZe",
-	"user_id": 952243,
-	"roles": [{
-		"role_id": 6,
-		"name": "2nd lien"
-	}]
-}
-```
-***
-#### Users - Delete a single user 
-![delete](https://i.imgur.com/K6P14hF.png)
-
-_Delete a single user from Kozea :_
-
-`/users/:user_id`
 
 ***
 ***
