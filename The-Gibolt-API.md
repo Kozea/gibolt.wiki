@@ -216,7 +216,7 @@ _List all tickets from Kozea :_
 		"ticket_title": "L'API est codée",
 		"body": "",
 		"user": {
-			"id": 952243,
+			"user_id": 952243,
 			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 		},
 		"state": "open",
@@ -224,7 +224,7 @@ _List all tickets from Kozea :_
 		        "label_id": 514462113
 	        }],
 		"assignees": [{
-			"id": 25310926
+			"user_id": 25310926
 		}],
 		"milestone_id": 2238860,
 		"updated_at": "2017-05-02T11:50:17Z",
@@ -251,7 +251,7 @@ _Get a single ticket from Kozea :_
 	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
-		"id": 952243,
+		"user_id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"state": "open",
@@ -259,7 +259,7 @@ _Get a single ticket from Kozea :_
 		"label_id": 514462113
 	}],
 	"assignees": [{
-		"id": 25310926
+		"user_id": 25310926
 	}],
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
@@ -293,7 +293,7 @@ _Update a single ticket from Kozea :_
 	"ticket_title": "L'API est codée",
 	"body": "",
 	"assignees": [{
-		"id": 25310926
+		"user_id": 25310926
 	}],
 	"state": "open"
 }
@@ -305,7 +305,7 @@ _Update a single ticket from Kozea :_
 	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
-		"id": 952243,
+		"user_id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"state": "open",
@@ -313,7 +313,7 @@ _Update a single ticket from Kozea :_
 		"label_id": 514462113
 	}],
 	"assignees": [{
-		"id": 25310926
+		"user_id": 25310926
 	}],
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
@@ -349,7 +349,7 @@ _Create a single ticket for Kozea :_
 	"ticket_title": "L'API est codée",
 	"body": "",
 	"assignees": [{
-		"id": 25310926
+		"user_id": 25310926
 	}],
 	"state": "open"
 }
@@ -361,7 +361,7 @@ _Create a single ticket for Kozea :_
 	"ticket_title": "L'API est codée",
 	"body": "",
 	"user": {
-		"id": 952243,
+		"user_id": 952243,
 		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 	},
 	"state": "open",
@@ -369,7 +369,7 @@ _Create a single ticket for Kozea :_
 		"label_id": 514462113
 	}],
 	"assignees": [{
-		"id": 25310926
+		"user_id": 25310926
 	}],
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
@@ -398,7 +398,7 @@ _List all comments from a ticket :_
 		"comment_id": 282734049,
 		"ticket_id": 211734332,
 		"user": {
-			"id": 25582218,
+			"user_id": 25582218,
 			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 		},
 		"created_at": "2017-02-27T14:42:46Z",
@@ -414,7 +414,7 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_id/tickets/:ticket_id/comments/:id`
+`/repos/:repo_id/tickets/:ticket_id/comments/:user_id`
 
 #### Response 
 ```json
@@ -422,7 +422,7 @@ _Get a single comments from a repository :_
 	"comment_id": 282734049,
 	"ticket_id": 211734332,
 	"user": {
-		"id": 25582218,
+		"user_id": 25582218,
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
 	},
 	"created_at": "2017-02-27T14:42:46Z",
@@ -560,7 +560,7 @@ _List all users from Kozea :_
 ```json
 [{
 	"login": "liZe",
-	"id": 952243,
+	"user_id": 952243,
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -573,14 +573,14 @@ _List all users from Kozea :_
 
 _Get a single user from Kozea :_
 
-`/users/:id`
+`/users/:user_id`
 
 #### Response 
 
 ```json
 {
 	"login": "liZe",
-	"id": 952243,
+	"user_id": 952243,
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -593,7 +593,7 @@ _Get a single user from Kozea :_
 
 _Update a single user from Kozea :_
 
-`/users/:id`
+`/users/:user_id`
 
 #### Inputs 
 
@@ -614,7 +614,7 @@ _Update a single user from Kozea :_
 ```json
 {
 	"login": "liZe",
-	"id": 952243,
+	"user_id": 952243,
 	"roles": [{
 		"role_id": 6,
 		"name": "2nd lien"
@@ -627,7 +627,7 @@ _Update a single user from Kozea :_
 
 _Delete a single user from Kozea :_
 
-`/users/:id`
+`/users/:user_id`
 
 ***
 ***
