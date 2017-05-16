@@ -412,7 +412,7 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_id/tickets/:ticket_id/comments/:user_id`
+`/repos/:repo_id/tickets/:ticket_id/comments/:comment_id`
 
 #### Response 
 ```json
