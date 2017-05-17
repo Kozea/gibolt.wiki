@@ -324,7 +324,7 @@ _Update a single ticket from Kozea :_
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
-| assignees | array of strings  | Logins for Users to assign to this issue. Pass one or more user logins to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
+| assignees | array of strings  | Names for Users to assign to this issue. Pass one or more user names to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
 
 #### Example
 ```json
@@ -378,7 +378,7 @@ _Create a single ticket for Kozea :_
 | state | string  | State of the issue. Either open or closed.|
 | milestone | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
-| assignees | array of strings  | Logins for Users to assign to this issue. Pass one or more user logins to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
+| assignees | array of strings  | Names for Users to assign to this issue. Pass one or more user names to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
 
 #### Example
 ```json
@@ -589,7 +589,7 @@ _List all users from Kozea :_
 
 ```json
 [{
-	"login": "liZe",
+	"name": "liZe",
 	"user_id": 952243
 }]
 ```
@@ -605,7 +605,7 @@ _Get a single user from Kozea :_
 
 ```json
 {
-	"login": "liZe",
+	"name": "liZe",
 	"user_id": 952243
 }
 ```
