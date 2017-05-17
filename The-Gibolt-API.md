@@ -585,23 +585,12 @@ _List all users from Kozea :_
 
 `/users`
 
-#### Parameters 
-
-
-| Name  | Type | Description |
-| ------------- | ------------- | ------------- |
-| roles | string  | A list of comma separated role names. Example: 1er lien, Facilitateur |
-
 #### Response 
 
 ```json
 [{
 	"login": "liZe",
-	"user_id": 952243,
-	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
-	}]
+	"user_id": 952243
 }]
 ```
 ***
@@ -617,11 +606,7 @@ _Get a single user from Kozea :_
 ```json
 {
 	"login": "liZe",
-	"user_id": 952243,
-	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
-	}]
+	"user_id": 952243
 }
 ```
 
@@ -752,8 +737,8 @@ _Update a single role from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| user_id | int | **Required**. Id of the user. |
 | role_id | int | **Required**. Id of the role. |
+| user_id | int | Id of the user. |
 | purpose | string  | Purpose of the role. |
 | domain | string  | Domain of the role. |
 | accountabilities | string  | Accountability of the role. |
@@ -763,8 +748,8 @@ _Update a single role from Kozea :_
 #### Example
 ```json
 { 
-        "user_id": 952243,
 	"role_name": "1er lien",
+        "user_id": 952243,
         "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
@@ -776,8 +761,8 @@ Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les 
 #### Response 
 ```json
 {
-        "user_id": 952243,
 	"role_id": 5,
+        "user_id": 952243,
 	"role_name": "1er lien",
         "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
@@ -802,8 +787,8 @@ _Create a single role for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| user_id | int  | **Required**. Id of the user. |
 | role_id | int  | **Required**. Id of the role. |
+| user_id | int  | Id of the user. |
 | purpose | string  | Purpose of the role. |
 | domain | string  | Domain of the role. |
 | accountabilities | string  | Accountability of the role. |
@@ -813,8 +798,8 @@ _Create a single role for Kozea :_
 #### Example
 ```json
 {
-        "user_id": 952243,
 	"role_name": "1er lien",
+        "user_id": 952243,
         "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
@@ -826,8 +811,8 @@ Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les 
 #### Response 
 ```json
 {
-        "user_id": 952243,
 	"role_id": 5,
+        "user_id": 952243,
 	"role_name": "1er lien",
         "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
