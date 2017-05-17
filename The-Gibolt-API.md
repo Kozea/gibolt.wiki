@@ -589,8 +589,8 @@ _List all users from Kozea :_
 
 ```json
 [{
-	"name": "liZe",
-	"user_id": 952243
+	"user_id": 952243,
+	"user_name": "liZe"
 }]
 ```
 ***
@@ -605,8 +605,9 @@ _Get a single user from Kozea :_
 
 ```json
 {
-	"name": "liZe",
-	"user_id": 952243
+	"user_id": 952243,
+	"user_name": "liZe"
+
 }
 ```
 
