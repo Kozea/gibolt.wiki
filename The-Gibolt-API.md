@@ -590,7 +590,8 @@ _List all users from Kozea :_
 ```json
 [{
 	"user_id": 952243,
-	"user_name": "liZe"
+	"user_name": "liZe",
+        "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 }]
 ```
 ***
@@ -607,7 +608,7 @@ _Get a single user from Kozea :_
 {
 	"user_id": 952243,
 	"user_name": "liZe"
-
+        "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 }
 ```
 
