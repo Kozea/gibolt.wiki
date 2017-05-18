@@ -609,7 +609,7 @@ _Get a single user from Kozea :_
 ```json
 {
 	"user_id": 952243,
-	"user_name": "liZe"
+	"user_name": "liZe",
         "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
 }
 ```
@@ -640,10 +640,10 @@ _List all circles from Kozea :_
 [{
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",,
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -664,10 +664,10 @@ _Get a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -941,7 +941,7 @@ Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les 
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
-        "skills" null,
+        "skills": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
