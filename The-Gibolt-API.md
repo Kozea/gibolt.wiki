@@ -34,6 +34,8 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### [Circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles-1)
    * #### [List circles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---list-circles)
    * #### [Get a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---get-a-single-circle)
+   * #### [Update a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---update-a-single-circle)
+   * #### [Create a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---create-a-single-circle)
    * #### [Delete a single circle](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#circles---delete-a-single-circle)
 * ### [Roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles-1)
    * #### [List roles](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#roles---list-roles)
@@ -622,12 +624,26 @@ _List all circles from Kozea :_
 
 `/circles`
 
+#### Parameters
+
+| Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| purpose | string  | Purpose of the circle. |
+| domain | string  | Domain of the circle. |
+| accountabilities | string  | Accountability of the circle. |
+| skills | string  | Skills for the circle. |
+| role | array of strings  | Name, id associate to role. |
+
 #### Response 
 
 ```json
 [{
 	"circle_id": 2,
 	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -648,6 +664,102 @@ _Get a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
+	"roles": [{
+		"role_id": 5,
+		"role_name": "1er lien"
+	}]
+}
+```
+***
+#### Circles - Update a single circle
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_Update a single circle from Kozea :_
+
+`/circles/:circle_id`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circle_name | string  | Name of the circle. |
+| purpose | string  | Purpose of the circle. |
+| domain | string  | Domain of the circle. |
+| accountabilities | string  | Accountability of the circle. |
+| skills | string  | Skills for the circle. |
+| role_id | int | Id associate to role. |
+
+#### Example
+```json
+{ 
+	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
+        "role_id": 5
+}
+```
+#### Response 
+```json
+{
+	"circle_id": 2,
+	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
+	"roles": [{
+		"role_id": 5,
+		"role_name": "1er lien"
+	}]
+}
+```
+***
+#### Circles - Create a single circle
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a single circle for Kozea :_
+
+`/circles`
+
+#### Parameters 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| circle_name | string  | Name of the circle. |
+| purpose | string  | Purpose of the circle. |
+| domain | string  | Domain of the circle. |
+| accountabilities | string  | Accountability of the circle. |
+| skills | string  | Skills for the circle. |
+| role_id | int | Id associate to role. |
+
+#### Example
+```json
+#### Example
+```json
+{ 
+	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
+        "role_id": 5
+}
+```
+#### Response 
+```json
+{
+	"circle_id": 2,
+	"circle_name": "DevOp's",
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
+        "domain": "Support informatique interne"
+        "accountabilities": "Fournir : Assistance à l’outil informatique."
+        "skills": "HTML, CSS, JS, Python"
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -676,12 +788,13 @@ _List all roles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id associate to circle. |
 | user_id | int  | Id associate to the user. |
 | purpose | string  | Purpose of the role. |
 | domain | string  | Domain of the role. |
 | accountabilities | string  | Accountability of the role. |
 | checklist | string  | Checklist of the role. |
+| skills | string  | Skills for the role. |
+| circle | array of strings  | Name, id associate to circle. |
 
 #### Response 
 
@@ -695,6 +808,7 @@ _List all roles from Kozea :_
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -721,6 +835,7 @@ _Get a single role from Kozea :_
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -739,12 +854,13 @@ _Update a single role from Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| role_id | int | **Required**. Id of the role. |
+| role_name | string | Name of the role. |
 | user_id | int | Id of the user. |
 | purpose | string  | Purpose of the role. |
 | domain | string  | Domain of the role. |
 | accountabilities | string  | Accountability of the role. |
 | checklist | string  | Checklist of the role. |
+| skills | string  | Skills for the role. |
 | circle_id | string  | Name of the circle's role. |
 
 #### Example
@@ -757,6 +873,7 @@ _Update a single role from Kozea :_
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills": null,
         "circle_id": 2
 }
 ```
@@ -771,6 +888,7 @@ Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les 
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -789,12 +907,13 @@ _Create a single role for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| role_id | int  | **Required**. Id of the role. |
+| role_name | string  | Name of the role. |
 | user_id | int  | Id of the user. |
 | purpose | string  | Purpose of the role. |
 | domain | string  | Domain of the role. |
 | accountabilities | string  | Accountability of the role. |
 | checklist | string  | Checklist of the role. |
+| skills | string  | Skills for the role. |
 | circle_id | string  | Name of the circle's role. |
 
 #### Example
@@ -807,6 +926,7 @@ _Create a single role for Kozea :_
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills": null,
         "circle_id": 2
 }
 ```
@@ -821,6 +941,7 @@ Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les 
         "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne.
 Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "checklist": null,
+        "skills" null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
