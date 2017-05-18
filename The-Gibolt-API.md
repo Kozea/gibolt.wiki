@@ -697,10 +697,10 @@ _Update a single circle from Kozea :_
 ```json
 { 
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
         "role_id": 5
 }
 ```
@@ -709,10 +709,10 @@ _Update a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -744,10 +744,10 @@ _Create a single circle for Kozea :_
 ```json
 { 
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
         "role_id": 5
 }
 ```
@@ -756,10 +756,10 @@ _Create a single circle for Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer."
-        "domain": "Support informatique interne"
-        "accountabilities": "Fournir : Assistance à l’outil informatique."
-        "skills": "HTML, CSS, JS, Python"
+        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "domain": "Support informatique interne",
+        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "skills": "HTML, CSS, JS, Python",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
