@@ -628,9 +628,9 @@ _List all circles from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| purpose | string  | Purpose of the circle. |
-| domain | string  | Domain of the circle. |
-| accountabilities | string  | Accountability of the circle. |
+| circle_purpose | string  | Purpose of the circle. |
+| circle_domain | string  | Domain of the circle. |
+| circle_accountabilities | string  | Accountability of the circle. |
 | role | array of strings  | Name, id associate to role. |
 
 #### Response 
@@ -639,9 +639,9 @@ _List all circles from Kozea :_
 [{
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -662,9 +662,9 @@ _Get a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -684,18 +684,18 @@ _Update a single circle from Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circle_name | string  | Name of the circle. |
-| purpose | string  | Purpose of the circle. |
-| domain | string  | Domain of the circle. |
-| accountabilities | string  | Accountability of the circle. |
+| circle_purpose | string  | Purpose of the circle. |
+| circle_domain | string  | Domain of the circle. |
+| circle_accountabilities | string  | Accountability of the circle. |
 | role_id | int | Id associate to role. |
 
 #### Example
 ```json
 { 
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
         "role_id": 5
 }
 ```
@@ -704,9 +704,9 @@ _Update a single circle from Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -726,18 +726,18 @@ _Create a single circle for Kozea :_
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | circle_name | string  | Name of the circle. |
-| purpose | string  | Purpose of the circle. |
-| domain | string  | Domain of the circle. |
-| accountabilities | string  | Accountability of the circle. |
+| circle_purpose | string  | Purpose of the circle. |
+| circle_domain | string  | Domain of the circle. |
+| circle_accountabilities | string  | Accountability of the circle. |
 | role_id | int | Id associate to role. |
 
 #### Example
 ```json
 { 
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
         "role_id": 5
 }
 ```
@@ -746,9 +746,9 @@ _Create a single circle for Kozea :_
 {
 	"circle_id": 2,
 	"circle_name": "DevOp's",
-        "purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "domain": "Support informatique interne",
-        "accountabilities": "Fournir : Assistance à l’outil informatique.",
+        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+        "circle_domain": "Support informatique interne",
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
 		"role_id": 5,
 		"role_name": "1er lien"
@@ -778,10 +778,10 @@ _List all roles from Kozea :_
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
 | user_id | int  | Id associate to the user. |
-| purpose | string  | Purpose of the role. |
-| domain | string  | Domain of the role. |
-| accountabilities | string  | Accountability of the role. |
-| checklist | string  | Checklist of the role. |
+| role_purpose | string  | Purpose of the role. |
+| role_domain | string  | Domain of the role. |
+| role_accountabilities | string  | Accountability of the role. |
+| role_checklist | string  | Checklist of the role. |
 | circle | array of strings  | Name, id associate to circle. |
 
 #### Response 
@@ -791,10 +791,10 @@ _List all roles from Kozea :_
         "user_id": 952243,
         "role_id": 5,
 	"role_name": "1er lien",
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -816,10 +816,10 @@ _Get a single role from Kozea :_
         "user_id": 952243,
 	"role_id": 5,
 	"role_name": "1er lien",
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role-purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -840,10 +840,10 @@ _Update a single role from Kozea :_
 | ------------- | ------------- | ------------- |
 | role_name | string | Name of the role. |
 | user_id | int | Id of the user. |
-| purpose | string  | Purpose of the role. |
-| domain | string  | Domain of the role. |
-| accountabilities | string  | Accountability of the role. |
-| checklist | string  | Checklist of the role. |
+| role_purpose | string  | Purpose of the role. |
+| role_domain | string  | Domain of the role. |
+| role_accountabilities | string  | Accountability of the role. |
+| role_checklist | string  | Checklist of the role. |
 | circle_id | string  | Name of the circle's role. |
 
 #### Example
@@ -851,10 +851,10 @@ _Update a single role from Kozea :_
 { 
 	"role_name": "1er lien",
         "user_id": 952243,
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
         "circle_id": 2
 }
 ```
@@ -864,10 +864,10 @@ _Update a single role from Kozea :_
 	"role_id": 5,
         "user_id": 952243,
 	"role_name": "1er lien",
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
@@ -888,10 +888,10 @@ _Create a single role for Kozea :_
 | ------------- | ------------- | ------------- |
 | role_name | string  | Name of the role. |
 | user_id | int  | Id of the user. |
-| purpose | string  | Purpose of the role. |
-| domain | string  | Domain of the role. |
-| accountabilities | string  | Accountability of the role. |
-| checklist | string  | Checklist of the role. |
+| role_purpose | string  | Purpose of the role. |
+| role_domain | string  | Domain of the role. |
+| role_accountabilities | string  | Accountability of the role. |
+| role_checklist | string  | Checklist of the role. |
 | circle_id | string  | Name of the circle's role. |
 
 #### Example
@@ -899,10 +899,10 @@ _Create a single role for Kozea :_
 {
 	"role_name": "1er lien",
         "user_id": 952243,
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
         "circle_id": 2
 }
 ```
@@ -912,10 +912,10 @@ _Create a single role for Kozea :_
 	"role_id": 5,
         "user_id": 952243,
 	"role_name": "1er lien",
-        "purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "checklist": null,
+        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
+        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
+        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
+        "role_checklist": null,
 	"circle": {
 		"circle_id": 2,
 		"circle_name": "DevOp's"
