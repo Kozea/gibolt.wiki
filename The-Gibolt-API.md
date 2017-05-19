@@ -685,7 +685,6 @@ _Update a single circle from Kozea :_
 | circle_purpose | string  | Purpose of the circle. |
 | circle_domain | string  | Domain of the circle. |
 | circle_accountabilities | string  | Accountability of the circle. |
-| role_id | int | Id associate to role. |
 
 #### Example
 ```json
@@ -693,8 +692,7 @@ _Update a single circle from Kozea :_
 	"circle_name": "DevOp's",
         "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
         "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-        "role_id": 5
+        "circle_accountabilities": "Fournir : Assistance à l’outil informatique."
 }
 ```
 #### Response 
@@ -735,7 +733,9 @@ _Create a single circle for Kozea :_
         "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
         "circle_domain": "Support informatique interne",
         "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-        "role_id": 5
+	"roles": [{
+		"role_id": 5
+	}]
 }
 ```
 #### Response 
