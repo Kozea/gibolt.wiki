@@ -631,7 +631,7 @@ _List all circles from Kozea :_
 | circle_purpose | string  | Purpose of the circle. |
 | circle_domain | string  | Domain of the circle. |
 | circle_accountabilities | string  | Accountability of the circle. |
-| role | array of strings  | Name, id associate to role. |
+| roles | array of strings | Id associate to roles. |
 
 #### Response 
 
@@ -643,8 +643,7 @@ _List all circles from Kozea :_
         "circle_domain": "Support informatique interne",
         "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
+		"role_id": 5
 	}]
 }]
 ```
@@ -666,8 +665,7 @@ _Get a single circle from Kozea :_
         "circle_domain": "Support informatique interne",
         "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
+		"role_id": 5
 	}]
 }
 ```
@@ -708,8 +706,7 @@ _Update a single circle from Kozea :_
         "circle_domain": "Support informatique interne",
         "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
+		"role_id": 5
 	}]
 }
 ```
@@ -750,8 +747,7 @@ _Create a single circle for Kozea :_
         "circle_domain": "Support informatique interne",
         "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
-		"role_id": 5,
-		"role_name": "1er lien"
+		"role_id": 5
 	}]
 }
 ```
@@ -782,7 +778,7 @@ _List all roles from Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle | array of strings  | Name, id associate to circle. |
+| circle_id | int  | Id associate to circle. |
 
 #### Response 
 
@@ -795,10 +791,7 @@ _List all roles from Kozea :_
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "role_checklist": null,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	}
+        "circle_id": 2
 }]
 ```
 ***
@@ -820,10 +813,7 @@ _Get a single role from Kozea :_
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "role_checklist": null,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	}
+	"circle_id": 2
 }
 ```
 ***
@@ -844,7 +834,7 @@ _Update a single role from Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle_id | string  | Name of the circle's role. |
+| circle_id | string  | Id of the circle's role. |
 
 #### Example
 ```json
@@ -868,10 +858,7 @@ _Update a single role from Kozea :_
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "role_checklist": null,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	}
+	"circle_id": 2
 }
 ```
 ***
@@ -892,7 +879,7 @@ _Create a single role for Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle_id | string  | Name of the circle's role. |
+| circle_id | string  | Id of the circle's role. |
 
 #### Example
 ```json
@@ -916,10 +903,7 @@ _Create a single role for Kozea :_
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
         "role_checklist": null,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	}
+	"circle_id": 2
 }
 ```
 ***
@@ -944,7 +928,7 @@ _List all reports from Kozea :_
 
 | Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id associate to circle. |
+| circle_id | int | Id associate to circle. |
 | type | string |  Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 #### Response 
@@ -952,10 +936,7 @@ _List all reports from Kozea :_
 ```json
 [{
 	"report_id": 10,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	},
+	"circle_id": 2,
 	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": ""
@@ -974,10 +955,7 @@ _Get a single report from Kozea :_
 ```json
 {
 	"report_id": 10,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	},
+	"circle_id": 2,
 	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": ""
@@ -1011,10 +989,7 @@ _Update a single report from Kozea :_
 ```json
 {
 	"report_id": 10,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's"
-	},
+	"circle_id": 2,
 	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
@@ -1032,7 +1007,7 @@ _Create a single report for Kozea :_
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| circle | array of strings  | Name, id associate to circle. |
+| circle_id | int | Id associate to the circle. |
 | type | string |  Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
 | content |  string  |  The content of the report. |
@@ -1040,6 +1015,7 @@ _Create a single report for Kozea :_
 #### Example
 ```json
 {
+        "circle_id": 2,
 	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
@@ -1049,10 +1025,7 @@ _Create a single report for Kozea :_
 ```json
 {
 	"report_id": 10,
-	"circle": {
-		"circle_id": 2,
-		"circle_name": "DevOp's",
-	},
+	"circle_id": 2,
 	"type": "GOUVERNANCE",
 	"created_at": "2017-02-27T14:42:46Z",
 	"content": "Architecture Backoffice"
