@@ -778,7 +778,6 @@ _List all roles from Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle_id | int  | Id associate to circle. |
 
 #### Response 
 
@@ -790,8 +789,7 @@ _List all roles from Kozea :_
         "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-        "circle_id": 2
+        "role_checklist": null
 }]
 ```
 ***
@@ -812,8 +810,7 @@ _Get a single role from Kozea :_
         "role-purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-	"circle_id": 2
+        "role_checklist": null
 }
 ```
 ***
@@ -834,7 +831,6 @@ _Update a single role from Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle_id | string  | Id of the circle's role. |
 
 #### Example
 ```json
@@ -844,8 +840,7 @@ _Update a single role from Kozea :_
         "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-        "circle_id": 2
+        "role_checklist": null
 }
 ```
 #### Response 
@@ -857,8 +852,7 @@ _Update a single role from Kozea :_
         "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-	"circle_id": 2
+        "role_checklist": null
 }
 ```
 ***
@@ -879,7 +873,6 @@ _Create a single role for Kozea :_
 | role_domain | string  | Domain of the role. |
 | role_accountabilities | string  | Accountability of the role. |
 | role_checklist | string  | Checklist of the role. |
-| circle_id | string  | Id of the circle's role. |
 
 #### Example
 ```json
@@ -889,8 +882,7 @@ _Create a single role for Kozea :_
         "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-        "circle_id": 2
+        "role_checklist": null
 }
 ```
 #### Response 
@@ -902,8 +894,7 @@ _Create a single role for Kozea :_
         "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
         "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
         "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null,
-	"circle_id": 2
+        "role_checklist": null
 }
 ```
 ***
