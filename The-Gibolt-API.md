@@ -913,7 +913,7 @@ _Delete a single role from Kozea :_
 
 _List all reports from Kozea :_
 
-`/circles/:circle_id/reports`
+`/reports`
 
 #### Parameters 
 
@@ -929,8 +929,7 @@ _List all reports from Kozea :_
 	"report_id": 10,
 	"circle_id": 2,
 	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z",
-	"content": ""
+	"created_at": "2017-02-27T14:42:46Z"
 }]
 ```
 ***
@@ -939,7 +938,7 @@ _List all reports from Kozea :_
 
 _Get a single report from Kozea :_
 
-`/circles/:circle_id/reports/:report_id`
+`/reports/:report_id`
 
 #### Response 
 
@@ -948,8 +947,7 @@ _Get a single report from Kozea :_
 	"report_id": 10,
 	"circle_id": 2,
 	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z",
-	"content": ""
+	"created_at": "2017-02-27T14:42:46Z"
 }
 ```
 ***
@@ -958,13 +956,12 @@ _Get a single report from Kozea :_
 
 _Update a single report from Kozea :_
 
-`/circles/:circle_id/reports/:report_id`
+`/reports/:report_id`
 
 #### Inputs 
 
  Name  | Type | Description |
 | ------------- | ------------- | ------------- |
-| content |  string  |  The content of the report. |
 | type |  string  |  The type of the meeting. |
 | circle_id | int |  The id of the circle. |
 
@@ -982,8 +979,7 @@ _Update a single report from Kozea :_
 	"report_id": 10,
 	"circle_id": 2,
 	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z",
-	"content": "Architecture Backoffice"
+	"created_at": "2017-02-27T14:42:46Z"
 }
 ```
 ***
@@ -992,7 +988,7 @@ _Update a single report from Kozea :_
 
 _Create a single report for Kozea :_
 
-`/circles/:circle_id/reports`
+`/reports`
 
 #### Parameters 
 
@@ -1001,15 +997,13 @@ _Create a single report for Kozea :_
 | circle_id | int | Id associate to the circle. |
 | type | string |  Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
 | created_at | string  | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ` |
-| content |  string  |  The content of the report. |
 
 #### Example
 ```json
 {
         "circle_id": 2,
 	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z",
-	"content": "Architecture Backoffice"
+	"created_at": "2017-02-27T14:42:46Z"
 }
 ```
 #### Response 
@@ -1018,8 +1012,7 @@ _Create a single report for Kozea :_
 	"report_id": 10,
 	"circle_id": 2,
 	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z",
-	"content": "Architecture Backoffice"
+	"created_at": "2017-02-27T14:42:46Z"
 }
 ```
 ***
@@ -1028,6 +1021,6 @@ _Create a single report for Kozea :_
 
 _Delete a single report from Kozea :_
 
-`/circles/:circle_id/reports/:report_id`
+`/reports/:report_id`
 ***
 ***
