@@ -94,7 +94,7 @@ _Get a single repository from Kozea :_
 
 _List all milestones from a repository :_
 
-`/repos/:repo_id/milestones`
+`/repos/:repo_name/milestones`
 
 #### Parameters 
 
@@ -128,7 +128,7 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/repos/:repo_id/milestones/:milestone_id`
+`/repos/:repo_name/milestones/:milestone_id`
 
 #### Response 
 
@@ -151,7 +151,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/repos/:repo_id/milestones/:milestone_id`
+`/repos/:repo_name/milestones/:milestone_id`
 
 #### Inputs 
 
@@ -190,7 +190,7 @@ _Update a single milestone from Kozea :_
 
 _Create a single milestone for Kozea :_
 
-`/repos/:repo_id/milestones`
+`/repos/:repo_name/milestones`
 
 #### Parameters
 
