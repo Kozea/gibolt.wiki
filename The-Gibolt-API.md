@@ -74,7 +74,7 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:repo_id`
+`/repos/:repo_name`
 
 #### Response 
 
