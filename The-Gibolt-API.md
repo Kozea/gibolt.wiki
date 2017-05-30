@@ -74,7 +74,7 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:repo_id`
+`/repos/:repo_name`
 
 #### Response 
 
@@ -94,7 +94,7 @@ _Get a single repository from Kozea :_
 
 _List all milestones from a repository :_
 
-`/repos/:repo_id/milestones`
+`/repos/:repo_name/milestones`
 
 #### Parameters 
 
@@ -109,6 +109,7 @@ _List all milestones from a repository :_
 [
 
 	{
+                "milestone_number": 1,
 		"milestone_id": 2238860,
 		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 		"description": "",
@@ -128,12 +129,13 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/repos/:repo_id/milestones/:milestone_id`
+`/repos/:repo_name/milestones/:milestone_number`
 
 #### Response 
 
 ```json
 {
+        "milestone_number": 1,
 	"milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
@@ -151,7 +153,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/repos/:repo_id/milestones/:milestone_id`
+`/repos/:repo_name/milestones/:milestone_number`
 
 #### Inputs 
 
@@ -165,6 +167,7 @@ _Update a single milestone from Kozea :_
 #### Example
 ```json
 {
+        "milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"state": "open",
@@ -174,6 +177,7 @@ _Update a single milestone from Kozea :_
 #### Response 
 ```json
 {
+        "milestone_number": 1,
 	"milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
@@ -190,7 +194,7 @@ _Update a single milestone from Kozea :_
 
 _Create a single milestone for Kozea :_
 
-`/repos/:repo_id/milestones`
+`/repos/:repo_name/milestones`
 
 #### Parameters
 
@@ -213,6 +217,7 @@ _Create a single milestone for Kozea :_
 #### Response 
 ```json
 {
+        "milestone_number": 2
 	"milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
