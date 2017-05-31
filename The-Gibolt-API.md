@@ -462,13 +462,12 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_name/tickets/:ticket_number/comments/:comment_id`
+`/repos/:repo_name/tickets/comments/:comment_id`
 
 #### Response 
 ```json
 {
 	"comment_id": 282734049,
-	"ticket_number": 10,
 	"user": {
 		"user_id": 25582218,
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
