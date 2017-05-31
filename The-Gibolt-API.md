@@ -431,7 +431,7 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo_id/tickets/:ticket_id/comments`
+`/repos/:repo_name/tickets/:ticket_id/comments`
 
 #### Response 
 
@@ -458,7 +458,7 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_id/tickets/:ticket_id/comments/:comment_id`
+`/repos/:repo_name/tickets/:ticket_id/comments/:comment_id`
 
 #### Response 
 ```json
@@ -482,7 +482,7 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/repos/:repo_id/milestones/:milestone_id/labels`
+`/repos/:repo_name/milestones/:milestone_id/labels`
 
 #### Response 
 
@@ -503,7 +503,7 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/repos/:repo_id/labels/:milestone_id`
+`/repos/:repo_name/labels/:milestone_id`
 
 #### Response 
 
@@ -520,7 +520,7 @@ _Get a single label from a milestone :_
 
 _Update a single label from Kozea :_
 
-`/repos/:repo_id/labels/:label_id`
+`/repos/:repo_name/labels/:label_id`
 
 #### Inputs 
 
@@ -550,7 +550,7 @@ _Update a single label from Kozea :_
 
 _Create a label from Kozea :_
 
-`/repos/:repo_id/labels`
+`/repos/:repo_name/labels`
 
 #### Parameters 
 
@@ -580,7 +580,7 @@ _Create a label from Kozea :_
 
 _Delete a single label from Kozea :_
 
-`/repos/:repo_id/labels/:label_id`
+`/repos/:repo_name/labels/:label_id`
 
 ***
 ***
