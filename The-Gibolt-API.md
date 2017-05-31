@@ -217,7 +217,7 @@ _Create a single milestone for Kozea :_
 #### Response 
 ```json
 {
-        "milestone_number": 2
+        "milestone_number": 2,
 	"milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
