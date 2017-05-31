@@ -258,6 +258,7 @@ _List all tickets from Kozea :_
 [
 
 	{
+                "ticket_number": 10,
 		"ticket_id": 211734332,
 		"ticket_title": "L'API est codée",
 		"body": "",
@@ -287,12 +288,13 @@ _List all tickets from Kozea :_
 
 _Get a single ticket from Kozea :_
 
-`/tickets/:ticket_id`
+`/tickets/:ticket_number`
 
 #### Response 
 
 ```json
 {
+        "ticket_number": 10,
 	"ticket_id": 211734332,
 	"ticket_title": "L'API est codée",
 	"body": "",
@@ -320,7 +322,7 @@ _Get a single ticket from Kozea :_
 
 _Update a single ticket from Kozea :_
 
-`/tickets/:ticket_id`
+`/tickets/:ticket_number`
 
 #### Inputs
 
@@ -347,6 +349,7 @@ _Update a single ticket from Kozea :_
 #### Response
 ```json
 {
+        "ticket_number": 10,
 	"ticket_id": 211734332,
 	"ticket_title": "L'API est codée",
 	"body": "",
@@ -401,6 +404,7 @@ _Create a single ticket for Kozea :_
 #### Response
 ```json
 {
+        "ticket_number": 10,
 	"ticket_id": 211734332,
 	"ticket_title": "L'API est codée",
 	"body": "",
@@ -431,7 +435,7 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo_name/tickets/:ticket_id/comments`
+`/repos/:repo_name/tickets/:ticket_number/comments`
 
 #### Response 
 
@@ -440,7 +444,7 @@ _List all comments from a ticket :_
 
 	{
 		"comment_id": 282734049,
-		"ticket_id": 211734332,
+		"ticket_number": 10,
 		"user": {
 			"user_id": 25582218,
 			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
@@ -458,13 +462,13 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_name/tickets/:ticket_id/comments/:comment_id`
+`/repos/:repo_name/tickets/:ticket_number/comments/:comment_id`
 
 #### Response 
 ```json
 {
 	"comment_id": 282734049,
-	"ticket_id": 211734332,
+	"ticket_number": 10,
 	"user": {
 		"user_id": 25582218,
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
