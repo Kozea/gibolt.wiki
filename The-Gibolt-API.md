@@ -276,7 +276,7 @@ _List all tickets from Kozea :_
 		"milestone_id": 2238860,
 		"updated_at": "2017-05-02T11:50:17Z",
 		"closed_at": null,
-		"repo_id": 33362563
+		"repo_name": gibolt
 
 	}
 
@@ -312,7 +312,7 @@ _Get a single ticket from Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_id": 33362563
+	"repo_name": gibolt
 
 }
 ```
@@ -367,7 +367,7 @@ _Update a single ticket from Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_id": 33362563
+	"repo_name": gibolt
 
 }
 ```
@@ -422,7 +422,7 @@ _Create a single ticket for Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_id": 33362563
+	"repo_name": gibolt
 
 }
 ```
