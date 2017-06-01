@@ -276,7 +276,7 @@ _List all tickets from Kozea :_
 		"milestone_id": 2238860,
 		"updated_at": "2017-05-02T11:50:17Z",
 		"closed_at": null,
-		"repo_name": gibolt
+		"repo_name": "gibolt"
 
 	}
 
@@ -312,7 +312,7 @@ _Get a single ticket from Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_name": gibolt
+	"repo_name": "gibolt"
 
 }
 ```
@@ -367,7 +367,7 @@ _Update a single ticket from Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_name": gibolt
+	"repo_name": "gibolt"
 
 }
 ```
@@ -422,7 +422,7 @@ _Create a single ticket for Kozea :_
 	"milestone_id": 2238860,
 	"updated_at": "2017-05-02T11:50:17Z",
 	"closed_at": null,
-	"repo_name": gibolt
+	"repo_name": "gibolt"
 
 }
 ```
@@ -485,7 +485,7 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/repos/:repo_name/milestones/:milestone_id/labels`
+`/repos/:repo_name/milestones/:milestone_number/labels`
 
 #### Response 
 
@@ -506,7 +506,7 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/repos/:repo_name/labels/:milestone_id`
+`/repos/:repo_name/labels/:label_name`
 
 #### Response 
 
@@ -523,7 +523,7 @@ _Get a single label from a milestone :_
 
 _Update a single label from Kozea :_
 
-`/repos/:repo_name/labels/:label_id`
+`/repos/:repo_name/labels/:label_name`
 
 #### Inputs 
 
@@ -583,7 +583,7 @@ _Create a label from Kozea :_
 
 _Delete a single label from Kozea :_
 
-`/repos/:repo_name/labels/:label_id`
+`/repos/:repo_name/labels/:label_name`
 
 ***
 ***
