@@ -610,7 +610,7 @@ _List all users from Kozea :_
 
 _Get a single user from Kozea :_
 
-`/users/:user_id`
+`/users/:user_name`
 
 #### Response 
 
