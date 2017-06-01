@@ -288,7 +288,7 @@ _List all tickets from Kozea :_
 
 _Get a single ticket from Kozea :_
 
-`/tickets/:ticket_number`
+`/repos/:repo_name/tickets/:ticket_number`
 
 #### Response 
 
