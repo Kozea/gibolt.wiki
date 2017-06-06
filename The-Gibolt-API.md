@@ -322,7 +322,7 @@ _Get a single ticket from Kozea :_
 
 _Update a single ticket from Kozea :_
 
-`/tickets/:ticket_number`
+`/repos/:repo_name/tickets/:ticket_number`
 
 #### Inputs
 
