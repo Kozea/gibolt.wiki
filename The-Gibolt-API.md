@@ -377,7 +377,7 @@ _Update a single ticket from Kozea :_
 
 _Create a single ticket for Kozea :_
 
-`/tickets`
+`/repos/:repo_name/tickets`
 
 #### Parameters
 
