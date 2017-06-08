@@ -268,7 +268,7 @@ _List all tickets from Kozea :_
 		},
 		"state": "open",
                 "labels":    [{
-		        "label_id": 514462113
+		        "label_name": "Devop's"
 	        }],
 		"assignees": [{
 			"user_id": 25310926
@@ -304,7 +304,7 @@ _Get a single ticket from Kozea :_
 	},
 	"state": "open",
 	"labels": [{
-		"label_id": 514462113
+		"label_name": "Devop's"
 	}],
 	"assignees": [{
 		"user_id": 25310926
@@ -359,7 +359,7 @@ _Update a single ticket from Kozea :_
 	},
 	"state": "open",
 	"labels": [{
-		"label_id": 514462113
+		"label_name": "Devop's"
 	}],
 	"assignees": [{
 		"user_id": 25310926
@@ -414,7 +414,7 @@ _Create a single ticket for Kozea :_
 	},
 	"state": "open",
 	"labels": [{
-		"label_id": 514462113
+		"label_name": "Devop's"
 	}],
 	"assignees": [{
 		"user_id": 25310926
