@@ -22,6 +22,9 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 * ### [Comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments-1)
    * #### [List ticket's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---list-tickets-comments)
    * #### [Get a single ticket's comments](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---get-a-single-tickets-comments)
+   * #### [Update a single comment](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---update-a-single-comment)
+   * #### [Create a single comment](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---create-a-single-comment)
+   * #### [Delete a single comment](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#comments---delete-a-single-comment)
 * ### [Labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels-1)
    * #### [List labels](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---list-labels)
    * #### [Get a single label](https://github.com/Kozea/gibolt/wiki/The-Gibolt-API#labels---get-a-single-label)
@@ -63,10 +66,18 @@ _List all repositories from Kozea :_
 
 ```json
 [{
-	"repo_id": 1851271,
-	"repo_name": "Multicorn",
-	"description": "Data Access Library"
-}]
+		"occurences": 105
+	},
+	[{
+		"objects": [
+			[{
+				"repo_id": 33362563,
+				"repo_name": "gibolt",
+				"description": "Git for Usain Bolt"
+			}]
+		]
+	}]
+]
 ```
 ***
 #### Repositories - Get a single repository 
@@ -74,16 +85,22 @@ _List all repositories from Kozea :_
 
 _Get a single repository from Kozea :_
 
-`/repos/:repo_name`
+`/api/repos/:repo_name`
 
 #### Response 
 
 ```json
-{
-	"repo_id": 1851271,
-	"repo_name": "Multicorn",
-	"description": "Data Access Library"
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"repo_id": 33362563,
+			"repo_name": "gibolt",
+			"description": "Git for Usain Bolt"
+		}]
+	}]
+]
 ```
 
 ***
@@ -94,7 +111,7 @@ _Get a single repository from Kozea :_
 
 _List all milestones from a repository :_
 
-`/repos/:repo_name/milestones`
+`/api/repos/:repo_name/milestones`
 
 #### Parameters 
 
@@ -106,21 +123,25 @@ _List all milestones from a repository :_
 #### Response 
 
 ```json
-[
-
-	{
-                "milestone_number": 1,
-		"milestone_id": 2238860,
-		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-		"description": "",
-		"open_issues": 8,
-		"closed_issues": 2,
-		"state": "open",
-		"updated_at": "2017-03-27T15:46:56Z",
-		"due_on": "2017-04-30T07:00:00Z",
-		"closed_at": null
-	}
-
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [
+			[{
+				"closed_at": null,
+				"closed_issues": 6,
+				"description": "",
+				"due_on": "2017-08-31T07:00:00Z",
+				"milestone_id": 2238860,
+				"milestone_number": 5,
+				"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+				"open_issues": 7,
+				"state": "open",
+				"updated_at": "2017-05-22T10:02:57Z"
+			}]
+		]
+	}]
 ]
 ```
 ***
@@ -129,23 +150,29 @@ _List all milestones from a repository :_
 
 _Get a single milestone from Kozea :_
 
-`/repos/:repo_name/milestones/:milestone_number`
+`/api/repos/:repo_name/milestones/:milestone_number`
 
 #### Response 
 
 ```json
-{
-        "milestone_number": 1,
-	"milestone_id": 2238860,
-	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-	"description": "",
-	"open_issues": 8,
-	"closed_issues": 2,
-	"state": "open",
-	"updated_at": "2017-03-27T15:46:56Z",
-	"due_on": "2017-04-30T07:00:00Z",
-	"closed_at": null
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"closed_at": null,
+			"closed_issues": 6,
+			"description": "",
+			"due_on": "2017-08-31T07:00:00Z",
+			"milestone_id": 2238860,
+			"milestone_number": 5,
+			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+			"open_issues": 7,
+			"state": "open",
+			"updated_at": "2017-05-22T10:02:57Z"
+		}]
+	}]
+]
 ```
 ***
 #### Milestones - Update a single milestone
@@ -153,7 +180,7 @@ _Get a single milestone from Kozea :_
 
 _Update a single milestone from Kozea :_
 
-`/repos/:repo_name/milestones/:milestone_number`
+`/api/repos/:repo_name/milestones/:milestone_number`
 
 #### Inputs 
 
@@ -167,7 +194,7 @@ _Update a single milestone from Kozea :_
 #### Example
 ```json
 {
-        "milestone_id": 2238860,
+    "milestone_id": 2238860,
 	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
 	"description": "",
 	"state": "open",
@@ -176,25 +203,31 @@ _Update a single milestone from Kozea :_
 ```
 #### Response 
 ```json
-{
-        "milestone_number": 1,
-	"milestone_id": 2238860,
-	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-	"description": "",
-	"open_issues": 8,
-	"closed_issues": 2,
-	"state": "open",
-	"updated_at": "2017-03-27T15:46:56Z",
-	"due_on": "2017-04-30T07:00:00Z",
-	"closed_at": null
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"closed_at": null,
+			"closed_issues": 0,
+			"description": "",
+			"due_on": "2017-04-30T07:00:00Z",
+			"milestone_id": 2238860,
+			"milestone_number": 2,
+			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+			"open_issues": 0,
+			"state": "open",
+			"updated_at": "2017-03-27T15:46:56Z"
+		}]
+	}]
+]
 ```
 #### Milestones - Create a single milestone
 ![post](https://i.imgur.com/NtGNajW.png)
 
 _Create a single milestone for Kozea :_
 
-`/repos/:repo_name/milestones`
+`/api/repos/:repo_name/milestones`
 
 #### Parameters
 
@@ -216,18 +249,24 @@ _Create a single milestone for Kozea :_
 ```
 #### Response 
 ```json
-{
-        "milestone_number": 2,
-	"milestone_id": 2238860,
-	"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-	"description": "",
-	"open_issues": 8,
-	"closed_issues": 2,
-	"state": "open",
-	"updated_at": "2017-03-27T15:46:56Z",
-	"due_on": "2017-04-30T07:00:00Z",
-	"closed_at": null
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"closed_at": null,
+			"closed_issues": 0,
+			"description": "",
+			"due_on": "2017-04-30T07:00:00Z",
+			"milestone_id": 2238860,
+			"milestone_number": 2,
+			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+			"open_issues": 0,
+			"state": "open",
+			"updated_at": "2017-03-27T15:46:56Z"
+		}]
+	}]
+]
 ```
 ***
 ***
@@ -235,9 +274,9 @@ _Create a single milestone for Kozea :_
 #### Tickets - List tickets 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all tickets from Kozea :_
+_List all tickets for the authenticated user from Kozea :_
 
-`/tickets`
+`/api/tickets`
 
 #### Parameters 
 
@@ -255,66 +294,90 @@ _List all tickets from Kozea :_
 #### Response 
 
 ```json
-[
-
-	{
-                "ticket_number": 10,
-		"ticket_id": 211734332,
-		"ticket_title": "L'API est codée",
-		"body": "",
-		"user": {
-			"user_id": 952243,
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
-		},
-		"state": "open",
-                "labels":    [{
-		        "label_id": "Devop's"
-	        }],
-		"assignees": [{
-			"user_id": 25310926
-		}],
-		"milestone_id": 2238860,
-		"updated_at": "2017-05-02T11:50:17Z",
-		"closed_at": null,
-		"repo_name": "gibolt"
-
-	}
-
+[{
+		"occurences": 3
+	},
+	[{
+		"objects": [
+			[{
+				"assignees": [{
+						"user_id": 25310926
+					},
+					{
+						"user_id": 27198899
+					}
+				],
+				"body": "",
+				"closed_at": null,
+				"labels": [{
+						"label_id": 514462139
+					},
+					{
+						"label_id": 514462112
+					}
+				],
+				"milestone_id": 2238860,
+				"repo_name": "gibolt",
+				"state": "open",
+				"ticket_id": 229043027,
+				"ticket_number": 52,
+				"ticket_title": "Le modèle de la base de données est réalisé",
+				"updated_at": "2017-05-18T12:04:28Z",
+				"user": {
+					"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+					"user_id": 952243
+				}
+			}]
+		]
+	}]
 ]
 ```
 ***
 #### Tickets - Get a single ticket
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single ticket from Kozea :_
+_Get a single ticket for a repository from Kozea :_
 
-`/repos/:repo_name/tickets/:ticket_number`
+`/api/repos/:repo_name/tickets/:ticket_number`
 
 #### Response 
 
 ```json
-{
-        "ticket_number": 10,
-	"ticket_id": 211734332,
-	"ticket_title": "L'API est codée",
-	"body": "",
-	"user": {
-		"user_id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
+[{
+	    "occurences": 1
 	},
-	"state": "open",
-	"labels": [{
-		"label_id": "Devop's"
-	}],
-	"assignees": [{
-		"user_id": 25310926
-	}],
-	"milestone_id": 2238860,
-	"updated_at": "2017-05-02T11:50:17Z",
-	"closed_at": null,
-	"repo_name": "gibolt"
-
-}
+	[{
+		"objects": [{
+			"assignees": [{
+					"user_id": 25310926
+				},
+				{
+					"user_id": 27198899
+				}
+			],
+			"body": "",
+			"closed_at": null,
+			"labels": [{
+					"label_id": 514462139
+				},
+				{
+					"label_id": 514462112
+				}
+			],
+			"milestone_id": 2238860,
+			"repo_name": "gibolt",
+			"state": "open",
+			"ticket_id": 229043027,
+			"ticket_number": 52,
+			"ticket_title": "Le modèle de la base de données est réalisé",
+			"updated_at": "2017-05-18T12:04:28Z",
+			"user": {
+				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+				"user_id": 952243
+			}
+		}]
+	}]
+]
 ```
 ***
 #### Tickets - Update a single ticket
@@ -322,7 +385,7 @@ _Get a single ticket from Kozea :_
 
 _Update a single ticket from Kozea :_
 
-`/repos/:repo_name/tickets/:ticket_number`
+`/api/repos/:repo_name/tickets/:ticket_number`
 
 #### Inputs
 
@@ -331,7 +394,7 @@ _Update a single ticket from Kozea :_
 | ticket_title | string  |  	The title of the issue. |
 | body | string  | The contents of the issue..|
 | state | string  | State of the issue. Either open or closed.|
-| milestone | integer  | The number of the milestone to associate this issue with.|
+| milestone_number | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
 | assignees | array of strings  | Names for Users to assign to this issue. Pass one or more user names to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
 
@@ -340,36 +403,46 @@ _Update a single ticket from Kozea :_
 {
 	"ticket_title": "L'API est codée",
 	"body": "",
-	"assignees": [{
-		"user_id": 25310926
-	}],
-	"state": "open"
+	"milestone_number": 5,
+	"assignees": [
+		"Romlie"
+	],
+	"state": "open",
+	"labels": [
+		"Dévops",
+		"Urgent"
+	]
 }
 ```
 #### Response
 ```json
-{
-        "ticket_number": 10,
-	"ticket_id": 211734332,
-	"ticket_title": "L'API est codée",
-	"body": "",
-	"user": {
-		"user_id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
+[{
+		"occurences": 1
 	},
-	"state": "open",
-	"labels": [{
-		"label_name": "Devop's"
-	}],
-	"assignees": [{
-		"user_id": 25310926
-	}],
-	"milestone_id": 2238860,
-	"updated_at": "2017-05-02T11:50:17Z",
-	"closed_at": null,
-	"repo_name": "gibolt"
-
-}
+	[{
+		"objects": [{
+			"assignees": [{
+				"user_name": "Romlie"
+			}],
+			"body": "",
+			"closed_at": null,
+			"labels": [{
+				"label_name": "Dévops"
+			}],
+			"milestone_id": 2238860,
+			"repo_name": "gibolt",
+			"state": "open",
+			"ticket_id": 211734332,
+			"ticket_number": 10,
+			"ticket_title": "L'API est codée",
+			"updated_at": "2017-05-02T11:50:17Z",
+			"user": {
+				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+				"user_id": 952243
+			}
+		}]
+	}]
+]
 ```
 ***
 #### Tickets - Create a single ticket
@@ -377,7 +450,7 @@ _Update a single ticket from Kozea :_
 
 _Create a single ticket for Kozea :_
 
-`/repos/:repo_name/tickets`
+`/api/repos/:repo_name/tickets`
 
 #### Parameters
 
@@ -386,7 +459,7 @@ _Create a single ticket for Kozea :_
 | ticket_title | string  |  **Required**. The title of the issue. |
 | body | string  | The contents of the issue..|
 | state | string  | State of the issue. Either open or closed.|
-| milestone | integer  | The number of the milestone to associate this issue with.|
+| milestone_number | integer  | The number of the milestone to associate this issue with.|
 | labels | array of strings  | Labels to associate with this issue. Pass one or more Labels to replace the set of Labels on this Issue. Send an empty array ([]) to clear all Labels from the Issue. .|
 | assignees | array of strings  | Names for Users to assign to this issue. Pass one or more user names to replace the set of assignees on this Issue. Send an empty array ([]) to clear all assignees from the Issue.|
 
@@ -395,36 +468,46 @@ _Create a single ticket for Kozea :_
 {
 	"ticket_title": "L'API est codée",
 	"body": "",
-	"assignees": [{
-		"user_id": 25310926
-	}],
-	"state": "open"
+	"milestone_number": 5,
+	"assignees": [
+		"Romlie"
+	],
+	"state": "open",
+	"labels": [
+		"Dévops",
+		"Urgent"
+	]
 }
 ```
 #### Response
 ```json
-{
-        "ticket_number": 10,
-	"ticket_id": 211734332,
-	"ticket_title": "L'API est codée",
-	"body": "",
-	"user": {
-		"user_id": 952243,
-		"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
+[{
+		"occurences": 1
 	},
-	"state": "open",
-	"labels": [{
-		"label_name": "Devop's"
-	}],
-	"assignees": [{
-		"user_id": 25310926
-	}],
-	"milestone_id": 2238860,
-	"updated_at": "2017-05-02T11:50:17Z",
-	"closed_at": null,
-	"repo_name": "gibolt"
-
-}
+	[{
+		"objects": [{
+			"assignees": [{
+				"user_name": "Romlie"
+			}],
+			"body": "",
+			"closed_at": null,
+			"labels": [{
+				"label_name": "Dévops"
+			}],
+			"milestone_id": 2238860,
+			"repo_name": "gibolt",
+			"state": "open",
+			"ticket_id": 211734332,
+			"ticket_number": 10,
+			"ticket_title": "L'API est codée",
+			"updated_at": "2017-05-02T11:50:17Z",
+			"user": {
+				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+				"user_id": 952243
+			}
+		}]
+	}]
+]
 ```
 
 ***
@@ -435,25 +518,29 @@ _Create a single ticket for Kozea :_
 
 _List all comments from a ticket :_
 
-`/repos/:repo_name/tickets/:ticket_number/comments`
+`/api/repos/:repo_name/tickets/:ticket_number/comments`
 
 #### Response 
 
 ```json
-[
-
-	{
-		"comment_id": 282734049,
-		"ticket_number": 10,
-		"user": {
-			"user_id": 25582218,
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
-		},
-		"created_at": "2017-02-27T14:42:46Z",
-		"updated_at": "2017-02-27T14:42:46Z",
-		"body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
-	}
-
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [
+			[{
+				"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
+				"comment_id": 302079284,
+				"created_at": "2017-05-17T12:47:58Z",
+				"ticket_number": "52",
+				"updtated_at": "2017-05-18T12:04:28Z",
+				"user": {
+					"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+					"user_id": 25310926
+				}
+			}]
+		]
+	}]
 ]
 ```
 ***
@@ -462,20 +549,124 @@ _List all comments from a ticket :_
 
 _Get a single comments from a repository :_
 
-`/repos/:repo_name/tickets/comments/:comment_id`
+`/api/repos/:repo_name/tickets/comments/:comment_id`
 
 #### Response 
 ```json
-{
-	"comment_id": 282734049,
-	"user": {
-		"user_id": 25582218,
-		"avatar_url": "https://avatars2.githubusercontent.com/u/25582218?v=3"
+[{
+		"occurences": 1
 	},
-	"created_at": "2017-02-27T14:42:46Z",
-	"updated_at": "2017-02-27T14:42:46Z",
-	"body": "Il serait nécessaire de pouvoir fermer les tickets directement sur Gibolt\r\nLe besoin réside ici dans un aspect pratique qui viserait à empêcher les utilisateurs de Gibolt d'alterner entre différentes plateformes après chaque clôture de tickets. L'équipe développement semble particulièrement intéressée par cette fonctionnalité"
+	[{
+		"objects": [{
+			"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11 e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
+			"comment_id": 302079284,
+			"created_at": "2017-05-17T12:47:58Z",
+			"updtated_at": "2017-05-18T12:04:28Z",
+			"user": {
+				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+				"user_id": 25310926
+			}
+		}]
+	}]
+]
+```
+***
+#### Comments - Update a single comment
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_Update a single comment for a ticket from Kozea :_
+
+`/api/repos/:repo_name/tickets/comments/:comment_id`
+
+#### Parameters
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| body | string  | **Required** The body of the comment. |
+
+#### Example
+```json
+{
+	"body": "comment"
 }
+```
+#### Response 
+```json
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"body": "comment",
+			"comment_id": 307403961,
+			"created_at": "2017-06-09T14:27:53Z",
+			"updtated_at": "2017-06-09T14:27:53Z",
+			"user": {
+				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+				"user_id": 25310926
+			}
+		}]
+	}]
+]
+```
+***
+#### Comments - Create a single comment
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a comment for a ticket from Kozea :_
+
+`/api/repos/:repo_name/tickets/:ticket_number/comments`
+
+#### Inputs 
+
+ Name  | Type | Description |
+| ------------- | ------------- | ------------- |
+| body | string  | **Required** The body of the comment. |
+
+#### Example
+```json
+{
+	"body": "comment"
+}
+```
+#### Response 
+```json
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"body": "comment",
+			"comment_id": 307403961,
+			"created_at": "2017-06-09T14:27:53Z",
+			"updtated_at": "2017-06-09T14:27:53Z",
+			"user": {
+				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+				"user_id": 25310926
+			}
+		}]
+	}]
+]
+```
+***
+#### Comments - Delete a single comment 
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single comment from Kozea :_
+
+`/api/repos/:repo_name/tickets/comments/:comment_id`
+
+#### Response 
+```json
+[{
+		"occurences": 0
+	},
+	[{
+		"objects": [
+			[]
+		]
+	}]
+]
 ```
 ***
 ***
@@ -485,19 +676,23 @@ _Get a single comments from a repository :_
 
 _List all labels from a milestone :_
 
-`/repos/:repo_name/milestones/:milestone_number/labels`
+`/api/repos/:repo_name/milestones/:milestone_number/labels`
 
 #### Response 
 
 ```json
-[
-
-	{
-		"label_id": 514462113,
-		"label_name": "Bientôt",
-		"color": "f1c40f"
-	}
-
+[{
+		"occurences": 5
+	},
+	[{
+		"objects": [
+			[{
+				"color": "f1c40f",
+				"label_id": 514462113,
+				"label_name": "Bientôt"
+			}]
+		]
+	}]
 ]
 ```
 ***
@@ -506,16 +701,22 @@ _List all labels from a milestone :_
 
 _Get a single label from a milestone :_
 
-`/repos/:repo_name/labels/:label_name`
+`/api/repos/:repo_name/labels/:label_name`
 
 #### Response 
 
 ```json
-{
-	"label_id": 514462113,
-	"label_name": "Bientôt",
-	"color": "f1c40f"
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"color": "f1c40f",
+			"label_id": 514462113,
+			"label_name": "Bientôt"
+		}]
+	}]
+]
 ```
 ***
 #### Labels - Update a single label
@@ -523,7 +724,7 @@ _Get a single label from a milestone :_
 
 _Update a single label from Kozea :_
 
-`/repos/:repo_name/labels/:label_name`
+`/api/repos/:repo_name/labels/:label_name`
 
 #### Inputs 
 
@@ -541,11 +742,17 @@ _Update a single label from Kozea :_
 ```
 #### Response 
 ```json
-{
-	"label_id": 514462113,
-	"label_name": "Bientôt",
-	"color": "f1c40f"
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"color": "f1c40f",
+			"label_id": 514462113,
+			"label_name": "Bientôt"
+		}]
+	}]
+]
 ```
 ***
 #### Labels - Create a single label
@@ -553,7 +760,7 @@ _Update a single label from Kozea :_
 
 _Create a label from Kozea :_
 
-`/repos/:repo_name/labels`
+`/api/repos/:repo_name/labels`
 
 #### Parameters 
 
@@ -571,11 +778,17 @@ _Create a label from Kozea :_
 ```
 #### Response 
 ```json
-{
-	"label_id": 514462113,
-	"label_name": "Bientôt",
-	"color": "f1c40f"
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"color": "f1c40f",
+			"label_id": 514462113,
+			"label_name": "Bientôt"
+		}]
+	}]
+]
 ```
 ***
 #### Labels - Delete a single label 
@@ -583,8 +796,20 @@ _Create a label from Kozea :_
 
 _Delete a single label from Kozea :_
 
-`/repos/:repo_name/labels/:label_name`
+`/api/repos/:repo_name/labels/:label_name`
 
+#### Response 
+```json
+[{
+		"occurences": 0
+	},
+	[{
+		"objects": [
+			[]
+		]
+	}]
+]
+```
 ***
 ***
 ### Users
@@ -593,16 +818,24 @@ _Delete a single label from Kozea :_
 
 _List all users from Kozea :_
 
-`/users`
+`/api/users`
 
 #### Response 
 
 ```json
 [{
-	"user_id": 952243,
-	"user_name": "liZe",
-        "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
-}]
+		"occurences": 56
+	},
+	[{
+		"objects": [
+			[{
+				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+				"user_id": 25310926,
+				"user_name": "Romlie"
+			}]
+		]
+	}]
+]
 ```
 ***
 #### Users - Get a single user
@@ -610,16 +843,22 @@ _List all users from Kozea :_
 
 _Get a single user from Kozea :_
 
-`/users/:user_name`
+`/api/users/:user_name`
 
 #### Response 
 
 ```json
-{
-	"user_id": 952243,
-	"user_name": "liZe",
-        "avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3"
-}
+[{
+		"occurences": 1
+	},
+	[{
+		"objects": [{
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926,
+			"user_name": "Romlie"
+		}]
+	}]
+]
 ```
 
 ***
@@ -630,7 +869,7 @@ _Get a single user from Kozea :_
 
 _List all circles from Kozea :_
 
-`/circles`
+`/api/circles`
 
 #### Parameters
 
@@ -644,15 +883,29 @@ _List all circles from Kozea :_
 #### Response 
 
 ```json
-[{
-	"circle_id": 2,
-	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-	"roles": [{
-		"role_id": 5
+{
+	"primary_keys": [
+		"circle_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"circle_id": 1,
+		"circle_name": "devops",
+		"circle_purpose": "purpose",
+		"circle_domain": "domain",
+		"circle_accountabilities": "accoutabilitruc",
+		"roles": [{
+				"role_id": 1
+			},
+			{
+				"role_id": 2
+			},
+			{
+				"role_id": 3
+			}
+		]
 	}]
+}
 }]
 ```
 ***
@@ -667,14 +920,27 @@ _Get a single circle from Kozea :_
 
 ```json
 {
-	"circle_id": 2,
-	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-	"roles": [{
-		"role_id": 5
-	}]
+	"primary_keys": [
+		"circle_id"
+	],
+	"objects": [{
+		"circle_id": 1,
+		"circle_name": "devops",
+		"circle_purpose": "purpose",
+		"circle_domain": "domain",
+		"circle_accountabilities": "accoutabilities",
+		"roles": [{
+				"role_id": 1
+			},
+			{
+				"role_id": 2
+			},
+			{
+				"role_id": 3
+			}
+		]
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -693,27 +959,37 @@ _Update a single circle from Kozea :_
 | circle_purpose | string  | Purpose of the circle. |
 | circle_domain | string  | Domain of the circle. |
 | circle_accountabilities | string  | Accountability of the circle. |
+| role_id | array of strings | Id associate to role. |
 
 #### Example
 ```json
 { 
 	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique."
+    "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+    "circle_domain": "Support informatique interne.",
+    "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+    "roles": [{
+		"role_id": 5
+	}]
 }
 ```
 #### Response 
 ```json
 {
-	"circle_id": 2,
-	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-	"roles": [{
-		"role_id": 5
-	}]
+	"primary_keys": [
+		"circle_id"
+	],
+	"objects": [{
+		"circle_id": 1,
+		"circle_name": "DevOp's",
+		"circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+		"circle_domain": "Support informatique interne.",
+		"circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+		"roles": [{
+			"role_id": 5
+		}]
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -722,7 +998,7 @@ _Update a single circle from Kozea :_
 
 _Create a single circle for Kozea :_
 
-`/circles`
+`/api/circles`
 
 #### Parameters 
 
@@ -732,15 +1008,15 @@ _Create a single circle for Kozea :_
 | circle_purpose | string  | Purpose of the circle. |
 | circle_domain | string  | Domain of the circle. |
 | circle_accountabilities | string  | Accountability of the circle. |
-| role_id | int | Id associate to role. |
+| role_id | array of strings | Id associate to role. |
 
 #### Example
 ```json
 { 
 	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+    "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+    "circle_domain": "Support informatique interne",
+    "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
 	"roles": [{
 		"role_id": 5
 	}]
@@ -749,14 +1025,20 @@ _Create a single circle for Kozea :_
 #### Response 
 ```json
 {
-	"circle_id": 2,
-	"circle_name": "DevOp's",
-        "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-        "circle_domain": "Support informatique interne",
-        "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-	"roles": [{
-		"role_id": 5
-	}]
+	"primary_keys": [
+		"circle_id"
+	],
+	"objects": [{
+		"circle_id": 1,
+		"circle_name": "DevOp's",
+		"circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+		"circle_domain": "Support informatique interne.",
+		"circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+		"roles": [{
+			"role_id": 5
+		}]
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -765,8 +1047,29 @@ _Create a single circle for Kozea :_
 
 _Delete a single circle from Kozea :_
 
-`/circles/:circle_id`
+`/api/circles/:circle_id`
 
+#### Response 
+```json
+{
+	"primary_keys": ["circle_id"],
+	"objects": [{
+		"circle_id": 1,
+		"circle_name": "devops2",
+		"circle_purpose": "purpose2",
+		"circle_domain": "domain2",
+		"circle_accountabilities": "accountabilitititititites",
+		"roles": [{
+			"role_id": 1
+		}, {
+			"role_id": 2
+		}, {
+			"role_id": 3
+		}]
+	}],
+	"occurences": 1
+}
+```
 ***
 ***
 ### Roles
@@ -775,7 +1078,7 @@ _Delete a single circle from Kozea :_
 
 _List all roles from Kozea :_
 
-`/roles`
+`/api/roles`
 
 #### Parameters 
 
@@ -790,15 +1093,22 @@ _List all roles from Kozea :_
 #### Response 
 
 ```json
-[{
-        "user_id": 952243,
-        "role_id": 5,
-	"role_name": "1er lien",
-        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
-}]
+{
+	"primary_keys": [
+		"role_id"
+	],
+	"occurences": 4,
+	"objects": [{
+		"role_id": 1,
+		"user_id": 1057114,
+		"circle_id": null,
+		"role_name": "Développeur",
+		"role_purpose": "purpose",
+		"role_domain": "domain",
+		"role_accountabilities": "accoutabilitruc",
+		"role_checklist": "checklist"
+	}]
+}
 ```
 ***
 #### Roles - Get a single role
@@ -806,19 +1116,26 @@ _List all roles from Kozea :_
 
 _Get a single role from Kozea :_
 
-`/roles/:role_id`
+`/api/roles/:role_id`
 
 #### Response 
 
 ```json
 {
-        "user_id": 952243,
-	"role_id": 5,
-	"role_name": "1er lien",
-        "role-purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
+	"primary_keys": [
+		"role_id"
+	],
+	"objects": [{
+		"role_id": 1,
+		"user_id": 1057114,
+		"circle_id": null,
+		"role_name": "Développeur",
+		"role_purpose": "purpose",
+		"role_domain": "domain",
+		"role_accountabilities": "accoutabilitruc",
+		"role_checklist": "checklist"
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -827,7 +1144,7 @@ _Get a single role from Kozea :_
 
 _Update a single role from Kozea :_
 
-`/roles/:role_id`
+`/api/roles/:role_id`
 
 #### Inputs 
 
@@ -842,25 +1159,30 @@ _Update a single role from Kozea :_
 
 #### Example
 ```json
-{ 
-	"role_name": "1er lien",
-        "user_id": 952243,
-        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
+{
+	"role_name": "dev",
+	"user_id": "25310926",
+	"role_purpose": "purpose",
+	"role_domain": "domain",
+	"role_accountabilities": "accountabilities",
+	"role_checklist": "checklist"
 }
 ```
 #### Response 
 ```json
 {
-	"role_id": 5,
-        "user_id": 952243,
-	"role_name": "1er lien",
-        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
+	"primary_keys": ["role_id"],
+	"objects": [{
+		"role_id": 1,
+		"user_id": 25310926,
+		"circle_id": null,
+		"role_name": "dev",
+		"role_purpose": "purpose",
+		"role_domain": "domain",
+		"role_accountabilities": "accountabilities",
+		"role_checklist": "checklist"
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -869,7 +1191,7 @@ _Update a single role from Kozea :_
 
 _Create a single role for Kozea :_
 
-`/roles`
+`/api/roles`
 
 #### Parameters 
 
@@ -885,24 +1207,29 @@ _Create a single role for Kozea :_
 #### Example
 ```json
 {
-	"role_name": "1er lien",
-        "user_id": 952243,
-        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
+	"role_name": "dev2",
+	"user_id": "25310926",
+	"role_purpose": "purpose",
+	"role_domain": "domain",
+	"role_accountabilities": "accountabilities",
+	"role_checklist": "checklist"
 }
 ```
 #### Response 
 ```json
 {
-	"role_id": 5,
-        "user_id": 952243,
-	"role_name": "1er lien",
-        "role_purpose": "Le 1er Lien hérite de la Mission du Sous-Cercle définie par son Super-Cercle.",
-        "role_domain": "Le 1er Lien hérite de toute portion du Périmètre de l’ensemble du Sous-Cercle, comme définie par son Super-Cercle, qui n’a pas encore été déléguée via le Processus de Gouvernance à un Rôle du Sous-Cercle ; à condition toutefois, que le 1er Lien ne puisse définir des Politiques qui gouvernent plus avant ce Périmètre que via le Processus de Gouvernance du Sous-Cercle.",
-        "role_accountabilities": "Affecter et retirer des Rôles Définis les Partenaires et autre Personne. Nommer des Personnes pour servir comme Membres de Cercle du Sous-Cercle, et les retirer lorsque nécessaire.",
-        "role_checklist": null
+	"primary_keys": ["role_id"],
+	"objects": [{
+		"role_id": 5,
+		"user_id": 25310926,
+		"circle_id": null,
+		"role_name": "dev2",
+		"role_purpose": "purpose",
+		"role_domain": "domain",
+		"role_accountabilities": "accountabilities",
+		"role_checklist": "checklist"
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -911,8 +1238,24 @@ _Create a single role for Kozea :_
 
 _Delete a single role from Kozea :_
 
-`/roles/:role_id`
-
+`/api/roles/:role_id`
+#### Response 
+```json
+{
+	"primary_keys": ["role_id"],
+	"objects": [{
+		"role_id": 1,
+		"user_id": 25310926,
+		"circle_id": null,
+		"role_name": "dev",
+		"role_purpose": "purpose",
+		"role_domain": "domain",
+		"role_accountabilities": "accountabilities",
+		"role_checklist": "checklist"
+	}],
+	"occurences": 1
+}
+```
 ***
 ***
 ### Reports
@@ -921,7 +1264,7 @@ _Delete a single role from Kozea :_
 
 _List all reports from Kozea :_
 
-`/reports`
+`/api/reports`
 
 #### Parameters 
 
@@ -933,12 +1276,18 @@ _List all reports from Kozea :_
 #### Response 
 
 ```json
-[{
-	"report_id": 10,
-	"circle_id": 2,
-	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z"
-}]
+{
+	"primary_keys": [
+		"report_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"report_id": 1,
+		"circle_id": "1",
+		"type": "Triage",
+		"created_at": "2000-01-01T01:01:01"
+	}]
+}
 ```
 ***
 #### Reports - Get a single report
@@ -946,16 +1295,22 @@ _List all reports from Kozea :_
 
 _Get a single report from Kozea :_
 
-`/reports/:report_id`
+`/api/reports/:report_id`
 
 #### Response 
 
 ```json
 {
-	"report_id": 10,
-	"circle_id": 2,
-	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z"
+	"primary_keys": [
+		"report_id"
+	],
+	"objects": [{
+		"report_id": 1,
+		"circle_id": "1",
+		"type": "Triage",
+		"created_at": "2000-01-01T01:01:01"
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -964,7 +1319,7 @@ _Get a single report from Kozea :_
 
 _Update a single report from Kozea :_
 
-`/reports/:report_id`
+`/api/reports/:report_id`
 
 #### Inputs 
 
@@ -976,18 +1331,21 @@ _Update a single report from Kozea :_
 #### Example
 ```json
 {
-	"content": "Architecture Backoffice",
-        "type": "GOUVERNANCE",
-        "circle_id": 2
+	"type": "triage",
+	"circle_id": "1"
 }
 ```
 #### Response 
 ```json
 {
-	"report_id": 10,
-	"circle_id": 2,
-	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z"
+	"primary_keys": ["report_id"],
+	"objects": [{
+		"report_id": 1,
+		"circle_id": "1",
+		"type": "triage",
+		"created_at": null
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -996,7 +1354,7 @@ _Update a single report from Kozea :_
 
 _Create a single report for Kozea :_
 
-`/reports`
+`/api/reports`
 
 #### Parameters 
 
@@ -1009,18 +1367,21 @@ _Create a single report for Kozea :_
 #### Example
 ```json
 {
-        "circle_id": 2,
-	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z"
+	"type": "triage",
+	"circle_id": "1"
 }
 ```
 #### Response 
 ```json
 {
-	"report_id": 10,
-	"circle_id": 2,
-	"type": "GOUVERNANCE",
-	"created_at": "2017-02-27T14:42:46Z"
+	"primary_keys": ["report_id"],
+	"objects": [{
+		"report_id": 3,
+		"circle_id": "1",
+		"type": "triage",
+		"created_at": null
+	}],
+	"occurences": 1
 }
 ```
 ***
@@ -1029,6 +1390,20 @@ _Create a single report for Kozea :_
 
 _Delete a single report from Kozea :_
 
-`/reports/:report_id`
+`/api/reports/:report_id`
+
+#### Response 
+```json
+{
+	"primary_keys": ["report_id"],
+	"objects": [{
+		"report_id": 3,
+		"circle_id": "1",
+		"type": "triage",
+		"created_at": null
+	}],
+	"occurences": 1
+}
+```
 ***
 ***
