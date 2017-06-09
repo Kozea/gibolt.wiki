@@ -57,7 +57,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 
 _List all repositories from Kozea :_
 
-`/repos`
+`/api/repos`
 
 #### Response 
 
