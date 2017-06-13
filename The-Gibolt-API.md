@@ -906,7 +906,6 @@ _List all circles from Kozea :_
 		]
 	}]
 }
-}]
 ```
 ***
 #### Circles - Get a single circle
