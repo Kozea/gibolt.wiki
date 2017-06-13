@@ -65,19 +65,17 @@ _List all repositories from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 105
-	},
-	[{
-		"objects": [
-			[{
-				"repo_id": 33362563,
-				"repo_name": "gibolt",
-				"description": "Git for Usain Bolt"
-			}]
-		]
+{
+	"primary_keys": [
+		"repo_id"
+	],
+	"occurences": 105,
+	"objects": [{
+		"repo_id": 33362563,
+		"repo_name": "gibolt",
+		"description": "Git for Usain Bolt"
 	}]
-]
+}
 ```
 ***
 #### Repositories - Get a single repository 
@@ -90,17 +88,17 @@ _Get a single repository from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"repo_id": 33362563,
-			"repo_name": "gibolt",
-			"description": "Git for Usain Bolt"
-		}]
+{
+	"primary_keys": [
+		"repo_id"
+	],
+	"occurences": 105,
+	"objects": [{
+		"repo_id": 33362563,
+		"repo_name": "gibolt",
+		"description": "Git for Usain Bolt"
 	}]
-]
+}
 ```
 
 ***
@@ -123,26 +121,24 @@ _List all milestones from a repository :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [
-			[{
-				"closed_at": null,
-				"closed_issues": 6,
-				"description": "",
-				"due_on": "2017-08-31T07:00:00Z",
-				"milestone_id": 2238860,
-				"milestone_number": 5,
-				"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-				"open_issues": 7,
-				"state": "open",
-				"updated_at": "2017-05-22T10:02:57Z"
-			}]
-		]
+{
+	"primary_keys": [
+		"milestone_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"closed_at": null,
+		"closed_issues": 6,
+		"description": "",
+		"due_on": "2017-08-31T07:00:00Z",
+		"milestone_id": 2238860,
+		"milestone_number": 5,
+		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"open_issues": 7,
+		"state": "open",
+		"updated_at": "2017-05-22T10:02:57Z"
 	}]
-]
+}
 ```
 ***
 #### Milestones - Get a single milestone 
@@ -155,24 +151,24 @@ _Get a single milestone from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"closed_at": null,
-			"closed_issues": 6,
-			"description": "",
-			"due_on": "2017-08-31T07:00:00Z",
-			"milestone_id": 2238860,
-			"milestone_number": 5,
-			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-			"open_issues": 7,
-			"state": "open",
-			"updated_at": "2017-05-22T10:02:57Z"
-		}]
+{
+	"primary_keys": [
+		"milestone_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"closed_at": null,
+		"closed_issues": 6,
+		"description": "",
+		"due_on": "2017-08-31T07:00:00Z",
+		"milestone_id": 2238860,
+		"milestone_number": 5,
+		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"open_issues": 7,
+		"state": "open",
+		"updated_at": "2017-05-22T10:02:57Z"
 	}]
-]
+}
 ```
 ***
 #### Milestones - Update a single milestone
@@ -203,24 +199,24 @@ _Update a single milestone from Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"closed_at": null,
-			"closed_issues": 0,
-			"description": "",
-			"due_on": "2017-04-30T07:00:00Z",
-			"milestone_id": 2238860,
-			"milestone_number": 2,
-			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-			"open_issues": 0,
-			"state": "open",
-			"updated_at": "2017-03-27T15:46:56Z"
-		}]
+{
+	"primary_keys": [
+		"milestone_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"closed_at": null,
+		"closed_issues": 6,
+		"description": "",
+		"due_on": "2017-08-31T07:00:00Z",
+		"milestone_id": 2238860,
+		"milestone_number": 5,
+		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"open_issues": 7,
+		"state": "open",
+		"updated_at": "2017-05-22T10:02:57Z"
 	}]
-]
+}
 ```
 #### Milestones - Create a single milestone
 ![post](https://i.imgur.com/NtGNajW.png)
@@ -249,24 +245,24 @@ _Create a single milestone for Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"closed_at": null,
-			"closed_issues": 0,
-			"description": "",
-			"due_on": "2017-04-30T07:00:00Z",
-			"milestone_id": 2238860,
-			"milestone_number": 2,
-			"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
-			"open_issues": 0,
-			"state": "open",
-			"updated_at": "2017-03-27T15:46:56Z"
-		}]
+{
+	"primary_keys": [
+		"milestone_id"
+	],
+	"occurences": 1,
+	"objects": [{
+		"closed_at": null,
+		"closed_issues": 6,
+		"description": "",
+		"due_on": "2017-08-31T07:00:00Z",
+		"milestone_id": 2238860,
+		"milestone_number": 5,
+		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
+		"open_issues": 7,
+		"state": "open",
+		"updated_at": "2017-05-22T10:02:57Z"
 	}]
-]
+}
 ```
 ***
 ***
@@ -294,43 +290,39 @@ _List all tickets for the authenticated user from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 3
-	},
-	[{
-		"objects": [
-			[{
-				"assignees": [{
-						"user_id": 25310926
-					},
-					{
-						"user_id": 27198899
-					}
-				],
-				"body": "",
-				"closed_at": null,
-				"labels": [{
-						"label_id": 514462139
-					},
-					{
-						"label_id": 514462112
-					}
-				],
-				"milestone_id": 2238860,
-				"repo_name": "gibolt",
-				"state": "open",
-				"ticket_id": 229043027,
-				"ticket_number": 52,
-				"ticket_title": "Le modèle de la base de données est réalisé",
-				"updated_at": "2017-05-18T12:04:28Z",
-				"user": {
-					"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-					"user_id": 952243
-				}
-			}]
-		]
+{
+	"primary_keys": ["ticket_number"],
+	"occurences": 3,
+	"objects": [{
+		"assignees": [{
+				"user_id": 25310926
+			},
+			{
+				"user_id": 27198899
+			}
+		],
+		"body": "",
+		"closed_at": null,
+		"labels": [{
+				"label_id": 514462139
+			},
+			{
+				"label_id": 514462112
+			}
+		],
+		"milestone_id": 2238860,
+		"repo_name": "gibolt",
+		"state": "open",
+		"ticket_id": 229043027,
+		"ticket_number": 52,
+		"ticket_title": "Le modèle de la base de données est réalisé",
+		"updated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_id": 952243
+		}
 	}]
-]
+}
 ```
 ***
 #### Tickets - Get a single ticket
@@ -343,41 +335,39 @@ _Get a single ticket for a repository from Kozea :_
 #### Response 
 
 ```json
-[{
-	    "occurences": 1
-	},
-	[{
-		"objects": [{
-			"assignees": [{
-					"user_id": 25310926
-				},
-				{
-					"user_id": 27198899
-				}
-			],
-			"body": "",
-			"closed_at": null,
-			"labels": [{
-					"label_id": 514462139
-				},
-				{
-					"label_id": 514462112
-				}
-			],
-			"milestone_id": 2238860,
-			"repo_name": "gibolt",
-			"state": "open",
-			"ticket_id": 229043027,
-			"ticket_number": 52,
-			"ticket_title": "Le modèle de la base de données est réalisé",
-			"updated_at": "2017-05-18T12:04:28Z",
-			"user": {
-				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-				"user_id": 952243
+{
+	"primary_keys": ["ticket_number"],
+	"occurences": 3,
+	"objects": [{
+		"assignees": [{
+				"user_id": 25310926
+			},
+			{
+				"user_id": 27198899
 			}
-		}]
+		],
+		"body": "",
+		"closed_at": null,
+		"labels": [{
+				"label_id": 514462139
+			},
+			{
+				"label_id": 514462112
+			}
+		],
+		"milestone_id": 2238860,
+		"repo_name": "gibolt",
+		"state": "open",
+		"ticket_id": 229043027,
+		"ticket_number": 52,
+		"ticket_title": "Le modèle de la base de données est réalisé",
+		"updated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_id": 952243
+		}
 	}]
-]
+}
 ```
 ***
 #### Tickets - Update a single ticket
@@ -416,33 +406,36 @@ _Update a single ticket from Kozea :_
 ```
 #### Response
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"assignees": [{
-				"user_name": "Romlie"
-			}],
-			"body": "",
-			"closed_at": null,
-			"labels": [{
-				"label_name": "Dévops"
-			}],
-			"milestone_id": 2238860,
-			"repo_name": "gibolt",
-			"state": "open",
-			"ticket_id": 211734332,
-			"ticket_number": 10,
-			"ticket_title": "L'API est codée",
-			"updated_at": "2017-05-02T11:50:17Z",
-			"user": {
-				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-				"user_id": 952243
+{
+	"primary_keys": ["ticket_number"],
+	"occurences": 3,
+	"objects": [{
+		"assignees": [{
+				"user_id": 25310926
 			}
-		}]
+		],
+		"body": "",
+		"closed_at": null,
+		"labels": [{
+				"label_id": 514462139
+			},
+			{
+				"label_id": 514462112
+			}
+		],
+		"milestone_id": 2238860,
+		"repo_name": "gibolt",
+		"state": "open",
+		"ticket_id": 229043027,
+		"ticket_number": 52,
+		"ticket_title": "L'API est codée",
+		"updated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_id": 952243
+		}
 	}]
-]
+}
 ```
 ***
 #### Tickets - Create a single ticket
@@ -481,33 +474,36 @@ _Create a single ticket for Kozea :_
 ```
 #### Response
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"assignees": [{
-				"user_name": "Romlie"
-			}],
-			"body": "",
-			"closed_at": null,
-			"labels": [{
-				"label_name": "Dévops"
-			}],
-			"milestone_id": 2238860,
-			"repo_name": "gibolt",
-			"state": "open",
-			"ticket_id": 211734332,
-			"ticket_number": 10,
-			"ticket_title": "L'API est codée",
-			"updated_at": "2017-05-02T11:50:17Z",
-			"user": {
-				"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
-				"user_id": 952243
+{
+	"primary_keys": ["ticket_number"],
+	"occurences": 3,
+	"objects": [{
+		"assignees": [{
+				"user_id": 25310926
 			}
-		}]
+		],
+		"body": "",
+		"closed_at": null,
+		"labels": [{
+				"label_id": 514462139
+			},
+			{
+				"label_id": 514462112
+			}
+		],
+		"milestone_id": 2238860,
+		"repo_name": "gibolt",
+		"state": "open",
+		"ticket_id": 229043027,
+		"ticket_number": 52,
+		"ticket_title": "L'API est codée",
+		"updated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_id": 952243
+		}
 	}]
-]
+}
 ```
 
 ***
@@ -523,25 +519,21 @@ _List all comments from a ticket :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [
-			[{
-				"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
-				"comment_id": 302079284,
-				"created_at": "2017-05-17T12:47:58Z",
-				"ticket_number": "52",
-				"updtated_at": "2017-05-18T12:04:28Z",
-				"user": {
-					"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-					"user_id": 25310926
-				}
-			}]
-		]
+{
+	"primary_keys": ["comment_id"],
+	"occurences": 1,
+	"objects": [{
+		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
+		"comment_id": 302079284,
+		"created_at": "2017-05-17T12:47:58Z",
+		"ticket_number": "52",
+		"updtated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926
+		}
 	}]
-]
+}
 ```
 ***
 #### Comments - Get a single ticket's comments
@@ -553,22 +545,21 @@ _Get a single comments from a repository :_
 
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11 e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
-			"comment_id": 302079284,
-			"created_at": "2017-05-17T12:47:58Z",
-			"updtated_at": "2017-05-18T12:04:28Z",
-			"user": {
-				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-				"user_id": 25310926
-			}
-		}]
+{
+	"primary_keys": ["comment_id"],
+	"occurences": 1,
+	"objects": [{
+		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
+		"comment_id": 302079284,
+		"created_at": "2017-05-17T12:47:58Z",
+		"ticket_number": "52",
+		"updtated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926
+		}
 	}]
-]
+}
 ```
 ***
 #### Comments - Update a single comment
@@ -592,22 +583,21 @@ _Update a single comment for a ticket from Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"body": "comment",
-			"comment_id": 307403961,
-			"created_at": "2017-06-09T14:27:53Z",
-			"updtated_at": "2017-06-09T14:27:53Z",
-			"user": {
-				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-				"user_id": 25310926
-			}
-		}]
+{
+	"primary_keys": ["comment_id"],
+	"occurences": 1,
+	"objects": [{
+		"body": "comment",
+		"comment_id": 302079284,
+		"created_at": "2017-05-17T12:47:58Z",
+		"ticket_number": "52",
+		"updtated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926
+		}
 	}]
-]
+}
 ```
 ***
 #### Comments - Create a single comment
@@ -631,22 +621,21 @@ _Create a comment for a ticket from Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"body": "comment",
-			"comment_id": 307403961,
-			"created_at": "2017-06-09T14:27:53Z",
-			"updtated_at": "2017-06-09T14:27:53Z",
-			"user": {
-				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-				"user_id": 25310926
-			}
-		}]
+{
+	"primary_keys": ["comment_id"],
+	"occurences": 1,
+	"objects": [{
+		"body": "comment",
+		"comment_id": 302079284,
+		"created_at": "2017-05-17T12:47:58Z",
+		"ticket_number": "52",
+		"updtated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926
+		}
 	}]
-]
+}
 ```
 ***
 #### Comments - Delete a single comment 
@@ -658,15 +647,21 @@ _Delete a single comment from Kozea :_
 
 #### Response 
 ```json
-[{
-		"occurences": 0
-	},
-	[{
-		"objects": [
-			[]
-		]
+{
+	"primary_keys": ["comment_id"],
+	"occurences": 1,
+	"objects": [{
+		"body": "comment",
+		"comment_id": 302079284,
+		"created_at": "2017-05-17T12:47:58Z",
+		"ticket_number": "52",
+		"updtated_at": "2017-05-18T12:04:28Z",
+		"user": {
+			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+			"user_id": 25310926
+		}
 	}]
-]
+}
 ```
 ***
 ***
@@ -681,19 +676,16 @@ _List all labels from a milestone :_
 #### Response 
 
 ```json
-[{
-		"occurences": 5
-	},
-	[{
-		"objects": [
-			[{
-				"color": "f1c40f",
-				"label_id": 514462113,
-				"label_name": "Bientôt"
-			}]
-		]
+{
+	"primary_keys": ["label_name"],
+	"occurences": 5,
+	"objects": [{
+		"color": "f1c40f",
+		"label_id": 514462113,
+		"label_name": "Bientôt"
 	}]
-]
+
+}
 ```
 ***
 #### Labels - Get a single label
@@ -706,17 +698,16 @@ _Get a single label from a milestone :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"color": "f1c40f",
-			"label_id": 514462113,
-			"label_name": "Bientôt"
-		}]
+{
+	"primary_keys": ["label_name"],
+	"occurences": 5,
+	"objects": [{
+		"color": "f1c40f",
+		"label_id": 514462113,
+		"label_name": "Bientôt"
 	}]
-]
+
+}
 ```
 ***
 #### Labels - Update a single label
@@ -742,17 +733,16 @@ _Update a single label from Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"color": "f1c40f",
-			"label_id": 514462113,
-			"label_name": "Bientôt"
-		}]
+{
+	"primary_keys": ["label_name"],
+	"occurences": 5,
+	"objects": [{
+		"color": "f1c40f",
+		"label_id": 514462113,
+		"label_name": "Bientôt"
 	}]
-]
+
+}
 ```
 ***
 #### Labels - Create a single label
@@ -778,17 +768,16 @@ _Create a label from Kozea :_
 ```
 #### Response 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"color": "f1c40f",
-			"label_id": 514462113,
-			"label_name": "Bientôt"
-		}]
+{
+	"primary_keys": ["label_name"],
+	"occurences": 5,
+	"objects": [{
+		"color": "f1c40f",
+		"label_id": 514462113,
+		"label_name": "Bientôt"
 	}]
-]
+
+}
 ```
 ***
 #### Labels - Delete a single label 
@@ -800,15 +789,16 @@ _Delete a single label from Kozea :_
 
 #### Response 
 ```json
-[{
-		"occurences": 0
-	},
-	[{
-		"objects": [
-			[]
-		]
+{
+	"primary_keys": ["label_name"],
+	"occurences": 5,
+	"objects": [{
+		"color": "f1c40f",
+		"label_id": 514462113,
+		"label_name": "Bientôt"
 	}]
-]
+
+}
 ```
 ***
 ***
@@ -823,19 +813,16 @@ _List all users from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 56
-	},
-	[{
-		"objects": [
-			[{
-				"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-				"user_id": 25310926,
-				"user_name": "Romlie"
-			}]
-		]
+{
+	"primary_keys": ["user_name"],
+	"occurences": 56,
+	"objects": [{
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"user_id": 25310926,
+		"user_name": "Romlie"
 	}]
-]
+
+}
 ```
 ***
 #### Users - Get a single user
@@ -848,17 +835,16 @@ _Get a single user from Kozea :_
 #### Response 
 
 ```json
-[{
-		"occurences": 1
-	},
-	[{
-		"objects": [{
-			"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-			"user_id": 25310926,
-			"user_name": "Romlie"
-		}]
+{
+	"primary_keys": ["user_name"],
+	"occurences": 56,
+	"objects": [{
+		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
+		"user_id": 25310926,
+		"user_name": "Romlie"
 	}]
-]
+
+}
 ```
 
 ***
