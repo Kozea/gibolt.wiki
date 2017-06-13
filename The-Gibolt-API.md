@@ -964,7 +964,7 @@ _Update a single circle from Kozea :_
 #### Example
 ```json
 { 
-	"circle_name": "DevOp's",
+    "circle_name": "DevOp's",
     "circle_purpose": "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
     "circle_domain": "Support informatique interne.",
     "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
