@@ -92,7 +92,7 @@ _Get a single repository from Kozea :_
 	"primary_keys": [
 		"repo_name"
 	],
-	"occurences": 105,
+	"occurences": 1,
 	"objects": [{
 		"repo_id": 33362563,
 		"repo_name": "gibolt",
@@ -132,6 +132,7 @@ _List all milestones from a repository :_
 		"closed_issues": 6,
 		"description": "",
 		"due_on": "2017-08-31T07:00:00Z",
+                "repo_name": "Gibolt",
 		"milestone_id": 2238860,
 		"milestone_number": 5,
 		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -154,7 +155,7 @@ _Get a single milestone from Kozea :_
 ```json
 {
 	"primary_keys": [
-		"milestone_number"
+		"milestone_number",
 		"repo_name"
 	],
 	"occurences": 1,
@@ -163,6 +164,7 @@ _Get a single milestone from Kozea :_
 		"closed_issues": 6,
 		"description": "",
 		"due_on": "2017-08-31T07:00:00Z",
+                "repo_name": "Gibolt",
 		"milestone_id": 2238860,
 		"milestone_number": 5,
 		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -212,6 +214,7 @@ _Update a single milestone from Kozea :_
 		"closed_issues": 6,
 		"description": "",
 		"due_on": "2017-08-31T07:00:00Z",
+                "repo_name": "Gibolt",
 		"milestone_id": 2238860,
 		"milestone_number": 5,
 		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -259,6 +262,7 @@ _Create a single milestone for Kozea :_
 		"closed_issues": 6,
 		"description": "",
 		"due_on": "2017-08-31T07:00:00Z",
+                "repo_name": "Gibolt",
 		"milestone_id": 2238860,
 		"milestone_number": 5,
 		"milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production",
@@ -347,7 +351,7 @@ _Get a single ticket for a repository from Kozea :_
 	    "ticket_number",
 	    "repo_name"
 	],
-	"occurences": 3,
+	"occurences": 1,
 	"objects": [{
 		"assignees": [{
 				"user_id": 25310926
@@ -421,7 +425,7 @@ _Update a single ticket from Kozea :_
 	    "ticket_number",
 	    "repo_name"
 	],
-	"occurences": 3,
+	"occurences": 1,
 	"objects": [{
 		"assignees": [{
 				"user_id": 25310926
@@ -492,7 +496,7 @@ _Create a single ticket for Kozea :_
 	    "ticket_number",
 	    "repo_name"
     ],
-	"occurences": 3,
+	"occurences": 1,
 	"objects": [{
 		"assignees": [{
 				"user_id": 25310926
@@ -545,6 +549,7 @@ _List all comments from a ticket :_
 		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
 		"comment_id": 302079284,
 		"created_at": "2017-05-17T12:47:58Z",
+                "repo_name": "Gibolt",
 		"ticket_number": "52",
 		"updtated_at": "2017-05-18T12:04:28Z",
 		"user": {
@@ -574,6 +579,7 @@ _Get a single comments from a repository :_
 		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
 		"comment_id": 302079284,
 		"created_at": "2017-05-17T12:47:58Z",
+                "repo_name": "Gibolt",
 		"ticket_number": "52",
 		"updtated_at": "2017-05-18T12:04:28Z",
 		"user": {
@@ -615,6 +621,7 @@ _Update a single comment for a ticket from Kozea :_
 		"body": "comment",
 		"comment_id": 302079284,
 		"created_at": "2017-05-17T12:47:58Z",
+                "repo_name": "Gibolt",
 		"ticket_number": "52",
 		"updtated_at": "2017-05-18T12:04:28Z",
 		"user": {
@@ -656,6 +663,7 @@ _Create a comment for a ticket from Kozea :_
 		"body": "comment",
 		"comment_id": 302079284,
 		"created_at": "2017-05-17T12:47:58Z",
+                "repo_name": "Gibolt",
 		"ticket_number": "52",
 		"updtated_at": "2017-05-18T12:04:28Z",
 		"user": {
@@ -685,6 +693,7 @@ _Delete a single comment from Kozea :_
 		"body": "comment",
 		"comment_id": 302079284,
 		"created_at": "2017-05-17T12:47:58Z",
+                "repo_name": "Gibolt",
 		"ticket_number": "52",
 		"updtated_at": "2017-05-18T12:04:28Z",
 		"user": {
@@ -714,6 +723,7 @@ _List all labels from a milestone :_
 	],
 	"occurences": 5,
 	"objects": [{
+                "repo_name": "Gibolt",
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
@@ -736,8 +746,9 @@ _Get a single label from a milestone :_
 	    "label_name",
 	    "repo_name"
 	],
-	"occurences": 5,
+	"occurences": 1,
 	"objects": [{
+                "repo_name": "Gibolt",
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
@@ -774,8 +785,9 @@ _Update a single label from Kozea :_
 	    "label_name",
 	    "repo_name"
 	],
-	"occurences": 5,
+	"occurences": 1,
 	"objects": [{
+                "repo_name": "Gibolt",
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
@@ -812,8 +824,9 @@ _Create a label from Kozea :_
 	    "label_name",
 	    "repo_name"
 	],
-	"occurences": 5,
+	"occurences": 1,
 	"objects": [{
+                "repo_name": "Gibolt",
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
@@ -836,8 +849,9 @@ _Delete a single label from Kozea :_
 	    "label_name",
 	    "repo_name"
 	],
-	"occurences": 5,
+	"occurences": 1,
 	"objects": [{
+                "repo_name": "Gibolt",
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
@@ -886,7 +900,7 @@ _Get a single user from Kozea :_
 	"primary_keys": [
 	    "user_name"
 	],
-	"occurences": 56,
+	"occurences": 1,
 	"objects": [{
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
 		"user_id": 25310926,
