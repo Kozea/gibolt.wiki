@@ -67,7 +67,7 @@ _List all repositories from Kozea :_
 ```json
 {
 	"primary_keys": [
-		"repo_id"
+		"repo_name"
 	],
 	"occurences": 105,
 	"objects": [{
@@ -90,7 +90,7 @@ _Get a single repository from Kozea :_
 ```json
 {
 	"primary_keys": [
-		"repo_id"
+		"repo_name"
 	],
 	"occurences": 105,
 	"objects": [{
@@ -123,7 +123,8 @@ _List all milestones from a repository :_
 ```json
 {
 	"primary_keys": [
-		"milestone_id"
+		"milestone_number",
+		"repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -153,7 +154,8 @@ _Get a single milestone from Kozea :_
 ```json
 {
 	"primary_keys": [
-		"milestone_id"
+		"milestone_number"
+		"repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -201,7 +203,8 @@ _Update a single milestone from Kozea :_
 ```json
 {
 	"primary_keys": [
-		"milestone_id"
+		"milestone_number",
+		"repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -247,7 +250,8 @@ _Create a single milestone for Kozea :_
 ```json
 {
 	"primary_keys": [
-		"milestone_id"
+		"milestone_number",
+		"repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -291,7 +295,10 @@ _List all tickets for the authenticated user from Kozea :_
 
 ```json
 {
-	"primary_keys": ["ticket_number"],
+	"primary_keys": [
+	    "ticket_number",
+	    "repo_name"
+	],
 	"occurences": 3,
 	"objects": [{
 		"assignees": [{
@@ -336,7 +343,10 @@ _Get a single ticket for a repository from Kozea :_
 
 ```json
 {
-	"primary_keys": ["ticket_number"],
+	"primary_keys": [
+	    "ticket_number",
+	    "repo_name"
+	],
 	"occurences": 3,
 	"objects": [{
 		"assignees": [{
@@ -407,7 +417,10 @@ _Update a single ticket from Kozea :_
 #### Response
 ```json
 {
-	"primary_keys": ["ticket_number"],
+	"primary_keys": [
+	    "ticket_number",
+	    "repo_name"
+	],
 	"occurences": 3,
 	"objects": [{
 		"assignees": [{
@@ -475,7 +488,10 @@ _Create a single ticket for Kozea :_
 #### Response
 ```json
 {
-	"primary_keys": ["ticket_number"],
+	"primary_keys": [
+	    "ticket_number",
+	    "repo_name"
+    ],
 	"occurences": 3,
 	"objects": [{
 		"assignees": [{
@@ -520,7 +536,11 @@ _List all comments from a ticket :_
 
 ```json
 {
-	"primary_keys": ["comment_id"],
+	"primary_keys": [
+	    "comment_id",
+	    "repo_name",
+	    "ticket_number"
+	],
 	"occurences": 1,
 	"objects": [{
 		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
@@ -546,7 +566,11 @@ _Get a single comments from a repository :_
 #### Response 
 ```json
 {
-	"primary_keys": ["comment_id"],
+	"primary_keys": [
+	    "comment_id",
+	    "repo_name",
+	    "ticket_number"
+	],
 	"occurences": 1,
 	"objects": [{
 		"body": "\r\n![database_diagram](https://cloud.githubusercontent.com/assets/25310926/26201267/70d1637c-3bd2-11e7-9edc-417241e3f572.png)\r\n\r\n\r\n",
@@ -584,7 +608,11 @@ _Update a single comment for a ticket from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["comment_id"],
+	"primary_keys": [
+	    "comment_id",
+	    "repo_name",
+	    "ticket_number"
+	],
 	"occurences": 1,
 	"objects": [{
 		"body": "comment",
@@ -622,7 +650,11 @@ _Create a comment for a ticket from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["comment_id"],
+	"primary_keys": [
+	    "comment_id",
+	    "repo_name",
+	    "ticket_number"
+	],
 	"occurences": 1,
 	"objects": [{
 		"body": "comment",
@@ -648,7 +680,11 @@ _Delete a single comment from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["comment_id"],
+	"primary_keys": [
+	    "comment_id",
+	    "repo_name",
+	    "ticket_number"
+	],
 	"occurences": 1,
 	"objects": [{
 		"body": "comment",
@@ -677,14 +713,17 @@ _List all labels from a milestone :_
 
 ```json
 {
-	"primary_keys": ["label_name"],
+	"primary_keys":[
+	    "label_name",
+	    "repo_name",
+	    "milestone_number"
+	],
 	"occurences": 5,
 	"objects": [{
 		"color": "f1c40f",
 		"label_id": 514462113,
 		"label_name": "Bientôt"
-	}]
-
+	}] 
 }
 ```
 ***
@@ -699,7 +738,11 @@ _Get a single label from a milestone :_
 
 ```json
 {
-	"primary_keys": ["label_name"],
+	"primary_keys":[
+	    "label_name",
+	    "repo_name",
+	    "milestone_number"
+	],
 	"occurences": 5,
 	"objects": [{
 		"color": "f1c40f",
@@ -734,7 +777,11 @@ _Update a single label from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["label_name"],
+	"primary_keys":[
+	    "label_name",
+	    "repo_name",
+	    "milestone_number"
+	],
 	"occurences": 5,
 	"objects": [{
 		"color": "f1c40f",
@@ -769,7 +816,11 @@ _Create a label from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["label_name"],
+	"primary_keys":[
+	    "label_name",
+	    "repo_name",
+	    "milestone_number"
+	],
 	"occurences": 5,
 	"objects": [{
 		"color": "f1c40f",
@@ -790,7 +841,11 @@ _Delete a single label from Kozea :_
 #### Response 
 ```json
 {
-	"primary_keys": ["label_name"],
+	"primary_keys":[
+	    "label_name",
+	    "repo_name",
+	    "milestone_number"
+	],
 	"occurences": 5,
 	"objects": [{
 		"color": "f1c40f",
@@ -814,7 +869,9 @@ _List all users from Kozea :_
 
 ```json
 {
-	"primary_keys": ["user_name"],
+	"primary_keys": [
+	    "user_name"
+	],
 	"occurences": 56,
 	"objects": [{
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
@@ -836,7 +893,9 @@ _Get a single user from Kozea :_
 
 ```json
 {
-	"primary_keys": ["user_name"],
+	"primary_keys": [
+	    "user_name"
+	],
 	"occurences": 56,
 	"objects": [{
 		"avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
