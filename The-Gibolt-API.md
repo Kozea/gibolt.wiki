@@ -538,8 +538,7 @@ _List all comments from a ticket :_
 {
 	"primary_keys": [
 	    "comment_id",
-	    "repo_name",
-	    "ticket_number"
+	    "repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -568,8 +567,7 @@ _Get a single comments from a repository :_
 {
 	"primary_keys": [
 	    "comment_id",
-	    "repo_name",
-	    "ticket_number"
+	    "repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -610,8 +608,7 @@ _Update a single comment for a ticket from Kozea :_
 {
 	"primary_keys": [
 	    "comment_id",
-	    "repo_name",
-	    "ticket_number"
+	    "repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -652,8 +649,7 @@ _Create a comment for a ticket from Kozea :_
 {
 	"primary_keys": [
 	    "comment_id",
-	    "repo_name",
-	    "ticket_number"
+	    "repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -682,8 +678,7 @@ _Delete a single comment from Kozea :_
 {
 	"primary_keys": [
 	    "comment_id",
-	    "repo_name",
-	    "ticket_number"
+	    "repo_name"
 	],
 	"occurences": 1,
 	"objects": [{
@@ -715,8 +710,7 @@ _List all labels from a milestone :_
 {
 	"primary_keys":[
 	    "label_name",
-	    "repo_name",
-	    "milestone_number"
+	    "repo_name"
 	],
 	"occurences": 5,
 	"objects": [{
@@ -740,8 +734,7 @@ _Get a single label from a milestone :_
 {
 	"primary_keys":[
 	    "label_name",
-	    "repo_name",
-	    "milestone_number"
+	    "repo_name"
 	],
 	"occurences": 5,
 	"objects": [{
@@ -779,8 +772,7 @@ _Update a single label from Kozea :_
 {
 	"primary_keys":[
 	    "label_name",
-	    "repo_name",
-	    "milestone_number"
+	    "repo_name"
 	],
 	"occurences": 5,
 	"objects": [{
@@ -818,8 +810,7 @@ _Create a label from Kozea :_
 {
 	"primary_keys":[
 	    "label_name",
-	    "repo_name",
-	    "milestone_number"
+	    "repo_name"
 	],
 	"occurences": 5,
 	"objects": [{
@@ -843,8 +834,7 @@ _Delete a single label from Kozea :_
 {
 	"primary_keys":[
 	    "label_name",
-	    "repo_name",
-	    "milestone_number"
+	    "repo_name"
 	],
 	"occurences": 5,
 	"objects": [{
