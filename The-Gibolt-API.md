@@ -306,10 +306,14 @@ _List all tickets for the authenticated user from Kozea :_
 	"occurences": 3,
 	"objects": [{
 		"assignees": [{
-				"user_id": 25310926
+				"user_id": 25310926,
+                                "user_name": "MaellePnt",
+                                "avatar_url": "http...."
 			},
 			{
-				"user_id": 27198899
+				"user_id": 27198899,
+                                "user_name": "Romlie",
+                                "avatar_url": "http...."
 			}
 		],
 		"body": "",
@@ -323,13 +327,14 @@ _List all tickets for the authenticated user from Kozea :_
 		],
 		"milestone_id": 2238860,
 		"repo_name": "gibolt",
+                "html_url": "https://github.com/Kozea/gibolt/issues/52",
 		"state": "open",
 		"ticket_id": 229043027,
 		"ticket_number": 52,
 		"ticket_title": "Le modèle de la base de données est réalisé",
 		"updated_at": "2017-05-18T12:04:28Z",
 		"user": {
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_name": "Romlie",
 			"user_id": 952243
 		}
 	}]
@@ -354,10 +359,14 @@ _Get a single ticket for a repository from Kozea :_
 	"occurences": 1,
 	"objects": [{
 		"assignees": [{
-				"user_id": 25310926
+				"user_id": 25310926,
+                                "user_name": "MaellePnt",
+                                "avatar_url": "http...."
 			},
 			{
-				"user_id": 27198899
+				"user_id": 27198899,
+                                "user_name": "Romlie",
+                                "avatar_url": "http...."
 			}
 		],
 		"body": "",
@@ -375,9 +384,10 @@ _Get a single ticket for a repository from Kozea :_
 		"ticket_id": 229043027,
 		"ticket_number": 52,
 		"ticket_title": "Le modèle de la base de données est réalisé",
+                "html_url": "https://github.com/Kozea/gibolt/issues/52",
 		"updated_at": "2017-05-18T12:04:28Z",
 		"user": {
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_name": "Romlie",
 			"user_id": 952243
 		}
 	}]
@@ -409,7 +419,7 @@ _Update a single ticket from Kozea :_
 	"body": "",
 	"milestone_number": 5,
 	"assignees": [
-		"Romlie"
+		"Romlie", "MaellePnt"
 	],
 	"state": "open",
 	"labels": [
@@ -428,7 +438,9 @@ _Update a single ticket from Kozea :_
 	"occurences": 1,
 	"objects": [{
 		"assignees": [{
-				"user_id": 25310926
+				"user_id": 25310926,
+                                "user_name": "Romlie",
+                                "avatar_url": "http...."
 			}
 		],
 		"body": "",
@@ -446,9 +458,10 @@ _Update a single ticket from Kozea :_
 		"ticket_id": 229043027,
 		"ticket_number": 52,
 		"ticket_title": "L'API est codée",
+                "html_url": "https://github.com/Kozea/gibolt/issues/52",
 		"updated_at": "2017-05-18T12:04:28Z",
 		"user": {
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_name": "Romlie",
 			"user_id": 952243
 		}
 	}]
@@ -499,7 +512,9 @@ _Create a single ticket for Kozea :_
 	"occurences": 1,
 	"objects": [{
 		"assignees": [{
-				"user_id": 25310926
+				"user_id": 25310926,
+                                "user_name": "Romlie",
+                                "avatar_url": "http...."
 			}
 		],
 		"body": "",
@@ -517,9 +532,10 @@ _Create a single ticket for Kozea :_
 		"ticket_id": 229043027,
 		"ticket_number": 52,
 		"ticket_title": "L'API est codée",
+                "html_url": "https://github.com/Kozea/gibolt/issues/52",
 		"updated_at": "2017-05-18T12:04:28Z",
 		"user": {
-			"avatar_url": "https://avatars3.githubusercontent.com/u/952243?v=3",
+			"user_name": "Romlie",
 			"user_id": 952243
 		}
 	}]
