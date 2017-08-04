@@ -326,6 +326,7 @@ _List all tickets for the authenticated user from Kozea :_
 			}
 		],
 		"milestone_id": 2238860,
+                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
 		"repo_name": "gibolt",
                 "html_url": "https://github.com/Kozea/gibolt/issues/52",
 		"state": "open",
@@ -379,6 +380,7 @@ _Get a single ticket for a repository from Kozea :_
 			}
 		],
 		"milestone_id": 2238860,
+                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
 		"repo_name": "gibolt",
 		"state": "open",
 		"ticket_id": 229043027,
@@ -453,6 +455,7 @@ _Update a single ticket from Kozea :_
 			}
 		],
 		"milestone_id": 2238860,
+                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
 		"repo_name": "gibolt",
 		"state": "open",
 		"ticket_id": 229043027,
@@ -527,6 +530,7 @@ _Create a single ticket for Kozea :_
 			}
 		],
 		"milestone_id": 2238860,
+                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
 		"repo_name": "gibolt",
 		"state": "open",
 		"ticket_id": 229043027,
