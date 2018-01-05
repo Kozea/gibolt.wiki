@@ -40,7 +40,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [Create a single label](The-Gibolt-API#labels---create-a-single-label)
   * #### [Delete a single label](The-Gibolt-API#labels---delete-a-single-label)
 * ### [Users](The-Gibolt-API#users-1)
-  * #### [Authenticated user](The-Gibolt-API#users---authenticated-user)
+  * #### [Authenticated user](The-Gibolt-API#user---authenticated-user)
   * #### [List users](The-Gibolt-API#users---list-users)
   * #### [Get a single user](The-Gibolt-API#users---get-a-single-user)
 * ### [Circles](The-Gibolt-API#circles-1)
