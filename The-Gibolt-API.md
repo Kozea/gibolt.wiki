@@ -2,7 +2,7 @@
 
 All API access from the https://giboltapi.kozea.fr. All data is sent and received as JSON.
 
-## GitHub related routes
+## [GitHub related routes](The-Gibolt-API#github-related-routes)
 
 * ### [Repositories](The-Gibolt-API#repositories-1)
   * #### [List repositories](The-Gibolt-API#repositories---list-repositories)
@@ -35,7 +35,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [List users](The-Gibolt-API#users---list-users)
   * #### [Get a single user](The-Gibolt-API#users---get-a-single-user)
 
-## Holacracy related routes
+## [Holacracy related routes](The-Gibolt-API#holacracy-related-routes)
 
 * ### [Circles](The-Gibolt-API#circles-1)
   * #### [List circles](The-Gibolt-API#circles---list-circles)
@@ -1186,16 +1186,14 @@ _Get a single user from Organization :_
 
 _List all circles from Organization :_
 
-`/api/circles`
+`/api/circles`  
+`/api/circles?parent_circle_id=1`
 
-#### Parameters
+#### Parameters (not mandatory)
 
-| Name                    | Type             | Description                   |
-| ----------------------- | ---------------- | ----------------------------- |
-| circle_purpose          | string           | Purpose of the circle.        |
-| circle_domain           | string           | Domain of the circle.         |
-| circle_accountabilities | string           | Accountability of the circle. |
-| roles                   | array of strings | Id associate to roles.        |
+| Name             | Type    | Description         |
+| ---------------- | ------- | ------------------- |
+| parent_circle_id | integer | Id of parent circle |
 
 #### Response
 
@@ -1212,13 +1210,19 @@ _List all circles from Organization :_
       "circle_accountabilities": "accoutabilitruc",
       "roles": [
         {
-          "role_id": 1
+          "role_id": 1,
+          "role_name": "Premier Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 2
+          "role_id": 2,
+          "role_name": "Second Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 3
+          "role_id": 3,
+          "role_name": "Secrétaire",
+          "user_name": "SamR1"
         }
       ]
     }
@@ -1250,13 +1254,19 @@ _Get a single circle from Organization :_
       "circle_accountabilities": "accoutabilities",
       "roles": [
         {
-          "role_id": 1
+          "role_id": 1,
+          "role_name": "Premier Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 2
+          "role_id": 2,
+          "role_name": "Second Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 3
+          "role_id": 3,
+          "role_name": "Secrétaire",
+          "user_name": "SamR1"
         }
       ]
     }
@@ -1277,13 +1287,13 @@ _Update a single circle from Organization :_
 
 #### Inputs
 
-| Name                    | Type             | Description                   |
-| ----------------------- | ---------------- | ----------------------------- |
-| circle_name             | string           | Name of the circle.           |
-| circle_purpose          | string           | Purpose of the circle.        |
-| circle_domain           | string           | Domain of the circle.         |
-| circle_accountabilities | string           | Accountability of the circle. |
-| role_id                 | array of strings | Id associate to role.         |
+| Name                    | Type    | Description                   |
+| ----------------------- | ------- | ----------------------------- |
+| circle_name             | string  | Name of the circle.           |
+| circle_purpose          | string  | Purpose of the circle.        |
+| circle_domain           | string  | Domain of the circle.         |
+| circle_accountabilities | string  | Accountability of the circle. |
+| parent_circle_id        | integer | Id of parent circle           |
 
 #### Example
 
@@ -1293,12 +1303,7 @@ _Update a single circle from Organization :_
   "circle_purpose":
     "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
   "circle_domain": "Support informatique interne.",
-  "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-  "roles": [
-    {
-      "role_id": 5
-    }
-  ]
+  "circle_accountabilities": "Fournir : Assistance à l’outil informatique."
 }
 ```
 
@@ -1315,11 +1320,7 @@ _Update a single circle from Organization :_
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
       "circle_domain": "Support informatique interne.",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-      "roles": [
-        {
-          "role_id": 5
-        }
-      ]
+      "roles": []
     }
   ],
   "occurences": 1
@@ -1338,13 +1339,13 @@ _Create a single circle for Kozea :_
 
 #### Parameters
 
-| Name                    | Type             | Description                   |
-| ----------------------- | ---------------- | ----------------------------- |
-| circle_name             | string           | Name of the circle.           |
-| circle_purpose          | string           | Purpose of the circle.        |
-| circle_domain           | string           | Domain of the circle.         |
-| circle_accountabilities | string           | Accountability of the circle. |
-| role_id                 | array of strings | Id associate to role.         |
+| Name                    | Type    | Description                   |
+| ----------------------- | ------- | ----------------------------- |
+| circle_name             | string  | Name of the circle.           |
+| circle_purpose          | string  | Purpose of the circle.        |
+| circle_domain           | string  | Domain of the circle.         |
+| circle_accountabilities | string  | Accountability of the circle. |
+| parent_circle_id        | integer | Id of parent circle           |
 
 #### Example
 
@@ -1354,12 +1355,7 @@ _Create a single circle for Kozea :_
   "circle_purpose":
     "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
   "circle_domain": "Support informatique interne",
-  "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-  "roles": [
-    {
-      "role_id": 5
-    }
-  ]
+  "circle_accountabilities": "Fournir : Assistance à l’outil informatique."
 }
 ```
 
@@ -1376,11 +1372,7 @@ _Create a single circle for Kozea :_
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
       "circle_domain": "Support informatique interne.",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-      "roles": [
-        {
-          "role_id": 5
-        }
-      ]
+      "roles": []
     }
   ],
   "occurences": 1
@@ -1411,13 +1403,19 @@ _Delete a single circle from Organization :_
       "circle_accountabilities": "accountabilitititititites",
       "roles": [
         {
-          "role_id": 1
+          "role_id": 1,
+          "role_name": "Premier Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 2
+          "role_id": 2,
+          "role_name": "Second Lien",
+          "user_name": "SamR1"
         },
         {
-          "role_id": 3
+          "role_id": 3,
+          "role_name": "Secrétaire",
+          "user_name": "SamR1"
         }
       ]
     }
@@ -1440,16 +1438,6 @@ _List all roles from Organization :_
 
 `/api/roles`
 
-#### Parameters
-
-| Name                  | Type   | Description                 |
-| --------------------- | ------ | --------------------------- |
-| user_id               | int    | Id associate to the user.   |
-| role_purpose          | string | Purpose of the role.        |
-| role_domain           | string | Domain of the role.         |
-| role_accountabilities | string | Accountability of the role. |
-| role_checklist        | string | Checklist of the role.      |
-
 #### Response
 
 ```json
@@ -1460,12 +1448,11 @@ _List all roles from Organization :_
     {
       "role_id": 1,
       "user_id": 1057114,
-      "circle_id": null,
+      "circle_id": 1,
       "role_name": "Développeur",
       "role_purpose": "purpose",
       "role_domain": "domain",
-      "role_accountabilities": "accoutabilitruc",
-      "role_checklist": "checklist"
+      "role_accountabilities": "accoutabilitruc"
     }
   ]
 }
@@ -1490,12 +1477,11 @@ _Get a single role from Organization :_
     {
       "role_id": 1,
       "user_id": 1057114,
-      "circle_id": null,
+      "circle_id": 1,
       "role_name": "Développeur",
       "role_purpose": "purpose",
       "role_domain": "domain",
-      "role_accountabilities": "accoutabilitruc",
-      "role_checklist": "checklist"
+      "role_accountabilities": "accoutabilitruc"
     }
   ],
   "occurences": 1
@@ -1517,11 +1503,11 @@ _Update a single role from Organization :_
 | Name                  | Type   | Description                 |
 | --------------------- | ------ | --------------------------- |
 | role_name             | string | Name of the role.           |
+| circle_id             | int    | Id of circle.               |
 | user_id               | int    | Id of the user.             |
 | role_purpose          | string | Purpose of the role.        |
 | role_domain           | string | Domain of the role.         |
 | role_accountabilities | string | Accountability of the role. |
-| role_checklist        | string | Checklist of the role.      |
 
 #### Example
 
@@ -1531,8 +1517,7 @@ _Update a single role from Organization :_
   "user_id": "25310926",
   "role_purpose": "purpose",
   "role_domain": "domain",
-  "role_accountabilities": "accountabilities",
-  "role_checklist": "checklist"
+  "role_accountabilities": "accountabilities"
 }
 ```
 
@@ -1545,12 +1530,11 @@ _Update a single role from Organization :_
     {
       "role_id": 1,
       "user_id": 25310926,
-      "circle_id": null,
+      "circle_id": 1,
       "role_name": "dev",
       "role_purpose": "purpose",
       "role_domain": "domain",
-      "role_accountabilities": "accountabilities",
-      "role_checklist": "checklist"
+      "role_accountabilities": "accountabilities"
     }
   ],
   "occurences": 1
@@ -1572,11 +1556,11 @@ _Create a single role for Kozea :_
 | Name                  | Type   | Description                 |
 | --------------------- | ------ | --------------------------- |
 | role_name             | string | Name of the role.           |
+| circle_id             | int    | Id of circle.               |
 | user_id               | int    | Id of the user.             |
 | role_purpose          | string | Purpose of the role.        |
 | role_domain           | string | Domain of the role.         |
 | role_accountabilities | string | Accountability of the role. |
-| role_checklist        | string | Checklist of the role.      |
 
 #### Example
 
@@ -1584,10 +1568,10 @@ _Create a single role for Kozea :_
 {
   "role_name": "dev2",
   "user_id": "25310926",
+  "circle_id": 1,
   "role_purpose": "purpose",
   "role_domain": "domain",
-  "role_accountabilities": "accountabilities",
-  "role_checklist": "checklist"
+  "role_accountabilities": "accountabilities"
 }
 ```
 
@@ -1600,7 +1584,7 @@ _Create a single role for Kozea :_
     {
       "role_id": 5,
       "user_id": 25310926,
-      "circle_id": null,
+      "circle_id": 1,
       "role_name": "dev2",
       "role_purpose": "purpose",
       "role_domain": "domain",
@@ -1631,7 +1615,7 @@ _Delete a single role from Organization :_
     {
       "role_id": 1,
       "user_id": 25310926,
-      "circle_id": null,
+      "circle_id": 1,
       "role_name": "dev",
       "role_purpose": "purpose",
       "role_domain": "domain",
@@ -1655,15 +1639,15 @@ _Delete a single role from Organization :_
 
 _List all reports from Organization :_
 
-`/api/reports`
+`/api/reports`  
+`/api/reports?circle_id=1&report_type"Triage"`
 
-#### Parameters
+#### Parameters (not mandatory)
 
-| Name       | Type   | Description                                                                 |
-| ---------- | ------ | --------------------------------------------------------------------------- |
-| circle_id  | int    | Id associate to circle.                                                     |
-| type       | string | Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
-| created_at | string | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`              |
+| Name        | Type   | Description                                                                 |
+| ----------- | ------ | --------------------------------------------------------------------------- |
+| circle_id   | int    | Id associate to circle.                                                     |
+| report_type | string | Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
 
 #### Response
 
@@ -1674,9 +1658,11 @@ _List all reports from Organization :_
   "objects": [
     {
       "report_id": 1,
-      "circle_id": "1",
-      "type": "Triage",
-      "created_at": "2000-01-01T01:01:01"
+      "circle_id": 1,
+      "report_type": "Triage",
+      "created_at": "2000-01-01T01:01:01",
+      "author_id": 3525167,
+      "content": "blah blah"
     }
   ]
 }
@@ -1700,9 +1686,11 @@ _Get a single report from Organization :_
   "objects": [
     {
       "report_id": 1,
-      "circle_id": "1",
-      "type": "Triage",
-      "created_at": "2000-01-01T01:01:01"
+      "circle_id": 1,
+      "report_type": "Triage",
+      "created_at": "2000-01-01T01:01:01",
+      "author_id": 3525167,
+      "content": "blah blah"
     }
   ],
   "occurences": 1
@@ -1721,17 +1709,21 @@ _Update a single report from Organization :_
 
 #### Inputs
 
-| Name      | Type   | Description              |
-| --------- | ------ | ------------------------ |
-| type      | string | The type of the meeting. |
-| circle_id | int    | The id of the circle.    |
+| Name        | Type   | Description                                                                 |
+| ----------- | ------ | --------------------------------------------------------------------------- |
+| circle_id   | int    | Id associate to circle.                                                     |
+| report_type | string | Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| author_id   | int    | Id of authenticated user                                                    |
+| content     | string | Meeting content                                                             |
 
 #### Example
 
 ```json
 {
   "type": "triage",
-  "circle_id": "1"
+  "circle_id": "1",
+  "author_id": 3525167,
+  "content": "blah blah"
 }
 ```
 
@@ -1743,9 +1735,11 @@ _Update a single report from Organization :_
   "objects": [
     {
       "report_id": 1,
-      "circle_id": "1",
-      "type": "triage",
-      "created_at": null
+      "circle_id": 1,
+      "report_type": "Triage",
+      "created_at": "2000-01-01T01:01:01",
+      "author_id": 3525167,
+      "content": "blah blah"
     }
   ],
   "occurences": 1
@@ -1762,20 +1756,23 @@ _Create a single report for Kozea :_
 
 `/api/reports`
 
-#### Parameters
+#### Inputs
 
-| Name       | Type   | Description                                                                 |
-| ---------- | ------ | --------------------------------------------------------------------------- |
-| circle_id  | int    | Id associate to the circle.                                                 |
-| type       | string | Indicates the type of the meeting. Can be either `GOUVERNANCE` or `TRIAGE`. |
-| created_at | string | This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`              |
+| Name        | Type   | Description                                                                 |
+| ----------- | ------ | --------------------------------------------------------------------------- |
+| circle_id   | int    | Id associate to circle.                                                     |
+| report_type | string | Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| author_id   | int    | Id of authenticated user                                                    |
+| content     | string | Meeting content                                                             |
 
 #### Example
 
 ```json
 {
   "type": "triage",
-  "circle_id": "1"
+  "circle_id": "1",
+  "author_id": 3525167,
+  "content": "blah blah"
 }
 ```
 
@@ -1786,10 +1783,12 @@ _Create a single report for Kozea :_
   "primary_keys": ["report_id"],
   "objects": [
     {
-      "report_id": 3,
-      "circle_id": "1",
-      "type": "triage",
-      "created_at": null
+      "report_id": 1,
+      "circle_id": 1,
+      "report_type": "Triage",
+      "created_at": "2000-01-01T01:01:01",
+      "author_id": 3525167,
+      "content": "blah blah"
     }
   ],
   "occurences": 1
@@ -1813,10 +1812,12 @@ _Delete a single report from Organization :_
   "primary_keys": ["report_id"],
   "objects": [
     {
-      "report_id": 3,
-      "circle_id": "1",
-      "type": "triage",
-      "created_at": null
+      "report_id": 1,
+      "circle_id": 1,
+      "report_type": "Triage",
+      "created_at": "2000-01-01T01:01:01",
+      "author_id": 3525167,
+      "content": "blah blah"
     }
   ],
   "occurences": 1
