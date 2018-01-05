@@ -1,18 +1,8 @@
 :octocat: **This describes the resources that make up the Gibolt API.** :octocat:
 
----
-
----
-
-## Schema
-
 All API access from the https://giboltapi.kozea.fr. All data is sent and received as JSON.
 
----
-
----
-
-## Summary
+## GitHub related routes
 
 * ### [Repositories](The-Gibolt-API#repositories-1)
   * #### [List repositories](The-Gibolt-API#repositories---list-repositories)
@@ -40,9 +30,12 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [Create a single label](The-Gibolt-API#labels---create-a-single-label)
   * #### [Delete a single label](The-Gibolt-API#labels---delete-a-single-label)
 * ### [Users](The-Gibolt-API#users-1)
-  * #### [Authenticated user](The-Gibolt-API#user---authenticated-user)
+  * #### [Get authenticated user](The-Gibolt-API#user---get-authenticated-user)
   * #### [List users](The-Gibolt-API#users---list-users)
   * #### [Get a single user](The-Gibolt-API#users---get-a-single-user)
+
+## Holacracy related routes
+
 * ### [Circles](The-Gibolt-API#circles-1)
   * #### [List circles](The-Gibolt-API#circles---list-circles)
   * #### [Get a single circle](The-Gibolt-API#circles---get-a-single-circle)
@@ -969,7 +962,7 @@ _Delete a single label from Kozea :_
 
 ### Users
 
-#### User - Authenticated user
+#### User - Get authenticated user
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
