@@ -24,7 +24,8 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [Create a single comment](The-Gibolt-API#comments---create-a-single-comment)
   * #### [Delete a single comment](The-Gibolt-API#comments---delete-a-single-comment)
 * ### [Labels](The-Gibolt-API#labels-1)
-  * #### [List labels](The-Gibolt-API#labels---list-labels)
+  * #### [List milestone labels](The-Gibolt-API#labels---list-milestone-labels)
+  * #### [List repository labels](The-Gibolt-API#labels---list-repository-labels)
   * #### [Get a single label](The-Gibolt-API#labels---get-a-single-label)
   * #### [Update a single label](The-Gibolt-API#labels---update-a-single-label)
   * #### [Create a single label](The-Gibolt-API#labels---create-a-single-label)
@@ -65,7 +66,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all repositories from Kozea :_
+_List all repositories from Organization :_
 
 `/api/repos`
 
@@ -79,7 +80,12 @@ _List all repositories from Kozea :_
     {
       "repo_id": 33362563,
       "repo_name": "gibolt",
-      "description": "Git for Usain Bolt"
+      "description": "Git for Usain Bolt",
+      "permissions": {
+        "admin": false,
+        "pull": false,
+        "push": false
+      }
     }
   ]
 }
@@ -91,7 +97,7 @@ _List all repositories from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single repository from Kozea :_
+_Get a single repository from Organization :_
 
 `/api/repos/:repo_name`
 
@@ -105,7 +111,12 @@ _Get a single repository from Kozea :_
     {
       "repo_id": 33362563,
       "repo_name": "gibolt",
-      "description": "Git for Usain Bolt"
+      "description": "Git for Usain Bolt",
+      "permissions": {
+        "admin": false,
+        "pull": false,
+        "push": false
+      }
     }
   ]
 }
@@ -144,6 +155,7 @@ _List all milestones from a repository :_
       "closed_issues": 6,
       "description": "",
       "due_on": "2017-08-31T07:00:00Z",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/8",
       "repo_name": "Gibolt",
       "milestone_id": 2238860,
       "milestone_number": 5,
@@ -163,7 +175,7 @@ _List all milestones from a repository :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single milestone from Kozea :_
+_Get a single milestone from Organization :_
 
 `/api/repos/:repo_name/milestones/:milestone_number`
 
@@ -179,6 +191,7 @@ _Get a single milestone from Kozea :_
       "closed_issues": 6,
       "description": "",
       "due_on": "2017-08-31T07:00:00Z",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/8",
       "repo_name": "Gibolt",
       "milestone_id": 2238860,
       "milestone_number": 5,
@@ -198,7 +211,7 @@ _Get a single milestone from Kozea :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single milestone from Kozea :_
+_Update a single milestone from Organization :_
 
 `/api/repos/:repo_name/milestones/:milestone_number`
 
@@ -236,6 +249,7 @@ _Update a single milestone from Kozea :_
       "closed_issues": 6,
       "description": "",
       "due_on": "2017-08-31T07:00:00Z",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/8",
       "repo_name": "Gibolt",
       "milestone_id": 2238860,
       "milestone_number": 5,
@@ -290,6 +304,7 @@ _Create a single milestone for Kozea :_
       "closed_issues": 6,
       "description": "",
       "due_on": "2017-08-31T07:00:00Z",
+      "html_url": "https://github.com/Kozea/gibolt/milestone/8",
       "repo_name": "Gibolt",
       "milestone_id": 2238860,
       "milestone_number": 5,
@@ -313,7 +328,7 @@ _Create a single milestone for Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all tickets for the authenticated user from Kozea :_
+_List all tickets for the authenticated user from Organization :_
 
 `/api/tickets`
 
@@ -334,46 +349,59 @@ _List all tickets for the authenticated user from Kozea :_
 
 ```json
 {
-	"primary_keys": [
-	    "ticket_number",
-	    "repo_name"
-	],
-	"occurences": 3,
-	"objects": [{
-		"assignees": [{
-				"user_id": 25310926,
-                                "user_name": "MaellePnt",
-                                "avatar_url": "http...."
-			},
-			{
-				"user_id": 27198899,
-                                "user_name": "Romlie",
-                                "avatar_url": "http...."
-			}
-		],
-		"body": "",
-		"closed_at": null,
-		"labels": [{
-				"label_id": 514462139
-			},
-			{
-				"label_id": 514462112
-			}
-		],
-		"milestone_id": 2238860,
-                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
-		"repo_name": "gibolt",
-                "html_url": "https://github.com/Kozea/gibolt/issues/52",
-		"state": "open",
-		"ticket_id": 229043027,
-		"ticket_number": 52,
-		"ticket_title": "Le modèle de la base de données est réalisé",
-		"updated_at": "2017-05-18T12:04:28Z",
-		"user": {
-			"user_name": "Romlie",
-			"user_id": 952243
-		}
-	}]
+  "primary_keys": ["ticket_number", "repo_name"],
+  "occurences": 3,
+  "objects": [
+    {
+      "assignees": [
+        {
+          "user_id": 25310926,
+          "user_name": "MaellePnt",
+          "avatar_url": "http...."
+        },
+        {
+          "user_id": 27198899,
+          "user_name": "Romlie",
+          "avatar_url": "http...."
+        }
+      ],
+      "body": "",
+      "closed_at": null,
+      "comments": [],
+      "comments_expanded": false,
+      "expanded": false,
+      "html_url": "https://github.com/Kozea/gibolt/issues/52",
+      "labels": [
+        {
+          "label_color": "6e6186",
+          "label_id": 514462139,
+          "label_name": "Dévops"
+        },
+        {
+          "label_color": "e73c7d",
+          "label_id": 514462112,
+          "label_name": "Urgent"
+        }
+      ],
+      "milestone_id": 2238860,
+      "milestone_number": 5,
+      "milestone_title":
+        "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "nb_comments": 1,
+      "pull_request": null,
+      "repo_name": "gibolt",
+      "state": "open",
+      "selected": false,
+      "ticket_id": 229043027,
+      "ticket_number": 52,
+      "ticket_title": "Le modèle de la base de données est réalisé",
+      "updated_at": "2017-05-18T12:04:28Z",
+      "user": {
+        "user_name": "Romlie",
+        "user_id": 952243
+      }
+    }
+  ]
 }
 ```
 
@@ -383,7 +411,7 @@ _List all tickets for the authenticated user from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single ticket for a repository from Kozea :_
+_Get a single ticket for a repository from Organization :_
 
 `/api/repos/:repo_name/tickets/:ticket_number`
 
@@ -391,46 +419,59 @@ _Get a single ticket for a repository from Kozea :_
 
 ```json
 {
-	"primary_keys": [
-	    "ticket_number",
-	    "repo_name"
-	],
-	"occurences": 1,
-	"objects": [{
-		"assignees": [{
-				"user_id": 25310926,
-                                "user_name": "MaellePnt",
-                                "avatar_url": "http...."
-			},
-			{
-				"user_id": 27198899,
-                                "user_name": "Romlie",
-                                "avatar_url": "http...."
-			}
-		],
-		"body": "",
-		"closed_at": null,
-		"labels": [{
-				"label_id": 514462139
-			},
-			{
-				"label_id": 514462112
-			}
-		],
-		"milestone_id": 2238860,
-                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
-		"repo_name": "gibolt",
-		"state": "open",
-		"ticket_id": 229043027,
-		"ticket_number": 52,
-		"ticket_title": "Le modèle de la base de données est réalisé",
-                "html_url": "https://github.com/Kozea/gibolt/issues/52",
-		"updated_at": "2017-05-18T12:04:28Z",
-		"user": {
-			"user_name": "Romlie",
-			"user_id": 952243
-		}
-	}]
+  "primary_keys": ["ticket_number", "repo_name"],
+  "occurences": 1,
+  "objects": [
+    {
+      "assignees": [
+        {
+          "user_id": 25310926,
+          "user_name": "MaellePnt",
+          "avatar_url": "http...."
+        },
+        {
+          "user_id": 27198899,
+          "user_name": "Romlie",
+          "avatar_url": "http...."
+        }
+      ],
+      "body": "",
+      "closed_at": null,
+      "comments": [],
+      "comments_expanded": false,
+      "expanded": false,
+      "html_url": "https://github.com/Kozea/gibolt/issues/52",
+      "labels": [
+        {
+          "label_color": "6e6186",
+          "label_id": 514462139,
+          "label_name": "Dévops"
+        },
+        {
+          "label_color": "e73c7d",
+          "label_id": 514462112,
+          "label_name": "Urgent"
+        }
+      ],
+      "milestone_id": 2238860,
+      "milestone_number": 5,
+      "milestone_title":
+        "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "nb_comments": 1,
+      "pull_request": null,
+      "repo_name": "gibolt",
+      "state": "open",
+      "selected": false,
+      "ticket_id": 229043027,
+      "ticket_number": 52,
+      "ticket_title": "Le modèle de la base de données est réalisé",
+      "updated_at": "2017-05-18T12:04:28Z",
+      "user": {
+        "user_name": "Romlie",
+        "user_id": 952243
+      }
+    }
+  ]
 }
 ```
 
@@ -440,7 +481,7 @@ _Get a single ticket for a repository from Kozea :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single ticket from Kozea :_
+_Update a single ticket from Organization :_
 
 `/api/repos/:repo_name/tickets/:ticket_number`
 
@@ -472,41 +513,59 @@ _Update a single ticket from Kozea :_
 
 ```json
 {
-	"primary_keys": [
-	    "ticket_number",
-	    "repo_name"
-	],
-	"occurences": 1,
-	"objects": [{
-		"assignees": [{
-				"user_id": 25310926,
-                                "user_name": "Romlie",
-                                "avatar_url": "http...."
-			}
-		],
-		"body": "",
-		"closed_at": null,
-		"labels": [{
-				"label_id": 514462139
-			},
-			{
-				"label_id": 514462112
-			}
-		],
-		"milestone_id": 2238860,
-                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
-		"repo_name": "gibolt",
-		"state": "open",
-		"ticket_id": 229043027,
-		"ticket_number": 52,
-		"ticket_title": "L'API est codée",
-                "html_url": "https://github.com/Kozea/gibolt/issues/52",
-		"updated_at": "2017-05-18T12:04:28Z",
-		"user": {
-			"user_name": "Romlie",
-			"user_id": 952243
-		}
-	}]
+  "primary_keys": ["ticket_number", "repo_name"],
+  "occurences": 1,
+  "objects": [
+    {
+      "assignees": [
+        {
+          "user_id": 25310926,
+          "user_name": "MaellePnt",
+          "avatar_url": "http...."
+        },
+        {
+          "user_id": 27198899,
+          "user_name": "Romlie",
+          "avatar_url": "http...."
+        }
+      ],
+      "body": "",
+      "closed_at": null,
+      "comments": [],
+      "comments_expanded": false,
+      "expanded": false,
+      "html_url": "https://github.com/Kozea/gibolt/issues/52",
+      "labels": [
+        {
+          "label_color": "6e6186",
+          "label_id": 514462139,
+          "label_name": "Dévops"
+        },
+        {
+          "label_color": "e73c7d",
+          "label_id": 514462112,
+          "label_name": "Urgent"
+        }
+      ],
+      "milestone_id": 2238860,
+      "milestone_number": 5,
+      "milestone_title":
+        "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "nb_comments": 1,
+      "pull_request": null,
+      "repo_name": "gibolt",
+      "state": "open",
+      "selected": false,
+      "ticket_id": 229043027,
+      "ticket_number": 52,
+      "ticket_title": "Le modèle de la base de données est réalisé",
+      "updated_at": "2017-05-18T12:04:28Z",
+      "user": {
+        "user_name": "Romlie",
+        "user_id": 952243
+      }
+    }
+  ]
 }
 ```
 
@@ -548,41 +607,59 @@ _Create a single ticket for Kozea :_
 
 ```json
 {
-	"primary_keys": [
-	    "ticket_number",
-	    "repo_name"
-    ],
-	"occurences": 1,
-	"objects": [{
-		"assignees": [{
-				"user_id": 25310926,
-                                "user_name": "Romlie",
-                                "avatar_url": "http...."
-			}
-		],
-		"body": "",
-		"closed_at": null,
-		"labels": [{
-				"label_id": 514462139
-			},
-			{
-				"label_id": 514462112
-			}
-		],
-		"milestone_id": 2238860,
-                "milestone_title": "Une version permettant de gérer certains concepts de l'holacratie est en production"
-		"repo_name": "gibolt",
-		"state": "open",
-		"ticket_id": 229043027,
-		"ticket_number": 52,
-		"ticket_title": "L'API est codée",
-                "html_url": "https://github.com/Kozea/gibolt/issues/52",
-		"updated_at": "2017-05-18T12:04:28Z",
-		"user": {
-			"user_name": "Romlie",
-			"user_id": 952243
-		}
-	}]
+  "primary_keys": ["ticket_number", "repo_name"],
+  "occurences": 1,
+  "objects": [
+    {
+      "assignees": [
+        {
+          "user_id": 25310926,
+          "user_name": "MaellePnt",
+          "avatar_url": "http...."
+        },
+        {
+          "user_id": 27198899,
+          "user_name": "Romlie",
+          "avatar_url": "http...."
+        }
+      ],
+      "body": "",
+      "closed_at": null,
+      "comments": [],
+      "comments_expanded": false,
+      "expanded": false,
+      "html_url": "https://github.com/Kozea/gibolt/issues/52",
+      "labels": [
+        {
+          "label_color": "6e6186",
+          "label_id": 514462139,
+          "label_name": "Dévops"
+        },
+        {
+          "label_color": "e73c7d",
+          "label_id": 514462112,
+          "label_name": "Urgent"
+        }
+      ],
+      "milestone_id": 2238860,
+      "milestone_number": 5,
+      "milestone_title":
+        "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "nb_comments": 1,
+      "pull_request": null,
+      "repo_name": "gibolt",
+      "state": "open",
+      "selected": false,
+      "ticket_id": 229043027,
+      "ticket_number": 52,
+      "ticket_title": "Le modèle de la base de données est réalisé",
+      "updated_at": "2017-05-18T12:04:28Z",
+      "user": {
+        "user_name": "Romlie",
+        "user_id": 952243
+      }
+    }
+  ]
 }
 ```
 
@@ -614,10 +691,11 @@ _List all comments from a ticket :_
       "created_at": "2017-05-17T12:47:58Z",
       "repo_name": "Gibolt",
       "ticket_number": "52",
-      "updtated_at": "2017-05-18T12:04:28Z",
+      "updated_at": "2017-05-18T12:04:28Z",
       "user": {
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "user_id": 25310926
+        "user_id": 25310926,
+        "user_name": "MaellePnt"
       }
     }
   ]
@@ -648,10 +726,11 @@ _Get a single comments from a repository :_
       "created_at": "2017-05-17T12:47:58Z",
       "repo_name": "Gibolt",
       "ticket_number": "52",
-      "updtated_at": "2017-05-18T12:04:28Z",
+      "updated_at": "2017-05-18T12:04:28Z",
       "user": {
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "user_id": 25310926
+        "user_id": 25310926,
+        "user_name": "MaellePnt"
       }
     }
   ]
@@ -664,7 +743,7 @@ _Get a single comments from a repository :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single comment for a ticket from Kozea :_
+_Update a single comment for a ticket from Organization :_
 
 `/api/repos/:repo_name/tickets/comments/:comment_id`
 
@@ -698,7 +777,8 @@ _Update a single comment for a ticket from Kozea :_
       "updtated_at": "2017-05-18T12:04:28Z",
       "user": {
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "user_id": 25310926
+        "user_id": 25310926,
+        "user_name": "MaellePnt"
       }
     }
   ]
@@ -711,7 +791,7 @@ _Update a single comment for a ticket from Kozea :_
 
 ![post](https://i.imgur.com/NtGNajW.png)
 
-_Create a comment for a ticket from Kozea :_
+_Create a comment for a ticket from Organization :_
 
 `/api/repos/:repo_name/tickets/:ticket_number/comments`
 
@@ -745,7 +825,8 @@ _Create a comment for a ticket from Kozea :_
       "updtated_at": "2017-05-18T12:04:28Z",
       "user": {
         "avatar_url": "https://avatars2.githubusercontent.com/u/25310926?v=3",
-        "user_id": 25310926
+        "user_id": 25310926,
+        "user_name": "MaellePnt"
       }
     }
   ]
@@ -758,7 +839,7 @@ _Create a comment for a ticket from Kozea :_
 
 ![delete](https://i.imgur.com/K6P14hF.png)
 
-_Delete a single comment from Kozea :_
+_Delete a single comment from Organization :_
 
 `/api/repos/:repo_name/tickets/comments/:comment_id`
 
@@ -791,7 +872,7 @@ _Delete a single comment from Kozea :_
 
 ### Labels
 
-#### Labels - List labels
+#### Labels - List milestone labels
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
@@ -818,11 +899,38 @@ _List all labels from a milestone :_
 
 ---
 
+#### Labels - List repository labels
+
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all labels from a repository :_
+
+`/api/repos/:repo_name/labels`
+
+#### Response
+
+```json
+{
+  "primary_keys": ["label_name", "repo_name"],
+  "occurences": 5,
+  "objects": [
+    {
+      "repo_name": "Gibolt",
+      "color": "f1c40f",
+      "label_id": 514462113,
+      "label_name": "Bientôt"
+    }
+  ]
+}
+```
+
+---
+
 #### Labels - Get a single label
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single label from a milestone :_
+_Get a single label from a repository :_
 
 `/api/repos/:repo_name/labels/:label_name`
 
@@ -849,7 +957,7 @@ _Get a single label from a milestone :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single label from Kozea :_
+_Update a single label from Organization :_
 
 `/api/repos/:repo_name/labels/:label_name`
 
@@ -892,7 +1000,7 @@ _Update a single label from Kozea :_
 
 ![post](https://i.imgur.com/NtGNajW.png)
 
-_Create a label from Kozea :_
+_Create a label from Organization :_
 
 `/api/repos/:repo_name/labels`
 
@@ -935,24 +1043,16 @@ _Create a label from Kozea :_
 
 ![delete](https://i.imgur.com/K6P14hF.png)
 
-_Delete a single label from Kozea :_
+_Delete a single label from Organization :_
 
 `/api/repos/:repo_name/labels/:label_name`
 
-#### Response
+#### Response (204)
 
 ```json
 {
-  "primary_keys": ["label_name", "repo_name"],
-  "occurences": 1,
-  "objects": [
-    {
-      "repo_name": "Gibolt",
-      "color": "f1c40f",
-      "label_id": 514462113,
-      "label_name": "Bientôt"
-    }
-  ]
+  "status": "success",
+  "message": "Label Test deleted for repo gibolt."
 }
 ```
 
@@ -1026,7 +1126,7 @@ _Get the authenticated user :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all users from Kozea :_
+_List all users from Organization :_
 
 `/api/users`
 
@@ -1052,7 +1152,7 @@ _List all users from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single user from Kozea :_
+_Get a single user from Organization :_
 
 `/api/users/:user_name`
 
@@ -1076,13 +1176,15 @@ _Get a single user from Kozea :_
 
 ---
 
+## Holacracy related routes
+
 ### Circles
 
 #### Circles - List circles
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all circles from Kozea :_
+_List all circles from Organization :_
 
 `/api/circles`
 
@@ -1130,7 +1232,7 @@ _List all circles from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single circle from Kozea :_
+_Get a single circle from Organization :_
 
 `/circles/:circle_id`
 
@@ -1169,7 +1271,7 @@ _Get a single circle from Kozea :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single circle from Kozea :_
+_Update a single circle from Organization :_
 
 `/circles/:circle_id`
 
@@ -1291,7 +1393,7 @@ _Create a single circle for Kozea :_
 
 ![delete](https://i.imgur.com/K6P14hF.png)
 
-_Delete a single circle from Kozea :_
+_Delete a single circle from Organization :_
 
 `/api/circles/:circle_id`
 
@@ -1334,7 +1436,7 @@ _Delete a single circle from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all roles from Kozea :_
+_List all roles from Organization :_
 
 `/api/roles`
 
@@ -1375,7 +1477,7 @@ _List all roles from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single role from Kozea :_
+_Get a single role from Organization :_
 
 `/api/roles/:role_id`
 
@@ -1406,7 +1508,7 @@ _Get a single role from Kozea :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single role from Kozea :_
+_Update a single role from Organization :_
 
 `/api/roles/:role_id`
 
@@ -1516,7 +1618,7 @@ _Create a single role for Kozea :_
 
 ![delete](https://i.imgur.com/K6P14hF.png)
 
-_Delete a single role from Kozea :_
+_Delete a single role from Organization :_
 
 `/api/roles/:role_id`
 
@@ -1551,7 +1653,7 @@ _Delete a single role from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_List all reports from Kozea :_
+_List all reports from Organization :_
 
 `/api/reports`
 
@@ -1586,7 +1688,7 @@ _List all reports from Kozea :_
 
 ![get](https://i.imgur.com/19sGqFi.png)
 
-_Get a single report from Kozea :_
+_Get a single report from Organization :_
 
 `/api/reports/:report_id`
 
@@ -1613,7 +1715,7 @@ _Get a single report from Kozea :_
 
 ![put](https://i.imgur.com/LrJWD3J.png)
 
-_Update a single report from Kozea :_
+_Update a single report from Organization :_
 
 `/api/reports/:report_id`
 
@@ -1700,7 +1802,7 @@ _Create a single report for Kozea :_
 
 ![delete](https://i.imgur.com/K6P14hF.png)
 
-_Delete a single report from Kozea :_
+_Delete a single report from Organization :_
 
 `/api/reports/:report_id`
 
