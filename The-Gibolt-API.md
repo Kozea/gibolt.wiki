@@ -1486,7 +1486,7 @@ _Add and/or remove circles - milestones associations for Organization :_
 | milestone_number | integer | Milestone number |
 | repo_name        | string  | Respository name |
 
-If an existing milestone in database is not in the paylaod, it will be deleted.
+If an existing assocation in database is not in the payload, it will be deleted.
 
 #### Example
 
