@@ -1,2 +1,2 @@
 ![Database schema](https://lh6.googleusercontent.com/ucqPoKmfOP-S6mwIyskcGgGxVjl-DdZ6jadjyLDt4wzRWTL4F2pjYFN5u8yDbhuiJ1dvp7Q9pZk4ZvifvhQK=w1920-h943)
-(editable version (w/[yEd](https://www.yworks.com/products/yed)) : [modèle_données.graphml](https://drive.google.com/drive/folders/1wDcHPnSbQVdX4iWABm5tLsb17Cle8TQx)) 
+(editable version (w/ [yEd](https://www.yworks.com/products/yed)) : [modèle_données.graphml](https://drive.google.com/drive/folders/1wDcHPnSbQVdX4iWABm5tLsb17Cle8TQx)) 
