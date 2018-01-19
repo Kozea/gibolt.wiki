@@ -1,2 +1,2 @@
-![Database schema](https://user-images.githubusercontent.com/3525167/34871858-583b4af2-f78f-11e7-8904-4d722c7ba216.png)
-see Issue [#52](https://github.com/Kozea/gibolt/issues/52)
+![Database schema](https://lh6.googleusercontent.com/ucqPoKmfOP-S6mwIyskcGgGxVjl-DdZ6jadjyLDt4wzRWTL4F2pjYFN5u8yDbhuiJ1dvp7Q9pZk4ZvifvhQK=w1920-h943)
+(editable version (w/[yEd](https://www.yworks.com/products/yed)) : [modèle_données.graphml](https://drive.google.com/drive/folders/1wDcHPnSbQVdX4iWABm5tLsb17Cle8TQx)) 
