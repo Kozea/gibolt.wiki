@@ -49,13 +49,12 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [List roles](The-Gibolt-API#roles---list-roles)
   * #### [Get a single role](The-Gibolt-API#roles---get-a-single-role)
   * #### [Update a single role](The-Gibolt-API#roles---update-a-single-role)
-  * #### [Patch a single role](The-Gibolt-API#roles---patch-a-single-role)
   * #### [Create a single role](The-Gibolt-API#roles---create-a-single-role)
   * #### [Delete a single role](The-Gibolt-API#roles---delete-a-single-role)
 * ### [Reports](The-Gibolt-API#reports-1)
   * #### [List reports](The-Gibolt-API#reports---list-reports)
   * #### [Get a single report](The-Gibolt-API#reports---get-a-single-report)
-  * #### [Update a single report](The-Gibolt-API#reports---update-a-single-report)
+  * #### [Patch a single report](The-Gibolt-API#reports---patch-a-single-report)
   * #### [Create a single report](The-Gibolt-API#reports---create-a-single-report)
   * #### [Delete a single report](The-Gibolt-API#reports---delete-a-single-report)
 * ### [Items](The-Gibolt-API#items-1)
@@ -1646,61 +1645,6 @@ _Update a single role from Organization :_
 
 ---
 
-#### Roles - Patch a single role
-
-\[Patch\]
-
-_Patch a single role from Organization :_
-
-`/api/roles/:role_id`
-
-#### Inputs
-
-One or several inputs can be sent
-
-| Name                  | Type   | Description                 |
-| --------------------- | ------ | --------------------------- |
-| role_name             | string | Name of the role.           |
-| circle_id             | int    | Id of circle.               |
-| user_id               | int    | Id of the user.             |
-| role_purpose          | string | Purpose of the role.        |
-| role_domain           | string | Domain of the role.         |
-| role_accountabilities | string | Accountability of the role. |
-
-#### Example
-
-```json
-{
-  "role_name": "dev",
-  "user_id": "25310926",
-  "role_purpose": "purpose",
-  "role_domain": "domain",
-  "role_accountabilities": "accountabilities"
-}
-```
-
-#### Response
-
-```json
-{
-  "primary_keys": ["role_id"],
-  "objects": [
-    {
-      "role_id": 1,
-      "user_id": 25310926,
-      "circle_id": 1,
-      "role_name": "dev",
-      "role_purpose": "purpose",
-      "role_domain": "domain",
-      "role_accountabilities": "accountabilities"
-    }
-  ],
-  "occurences": 1
-}
-```
-
----
-
 #### Roles - Create a single role
 
 ![post](https://i.imgur.com/NtGNajW.png)
@@ -1816,11 +1760,19 @@ _List all reports from Organization :_
   "objects": [
     {
       "report_id": 1,
-      "circle_id": 1,
-      "report_type": "Triage",
-      "created_at": "2000-01-01T01:01:01",
+      "circle_id": 2,
+      "report_type": "Gouvernance",
+      "created_at": "2018-01-19T10:01:21.530235",
       "author_id": 3525167,
-      "content": "blah blah"
+      "content": "\n\n### Ordre du jour:\nblah blah\n\n\n  ",
+      "modified_at": null,
+      "modified_by": null,
+      "circle": [
+        {
+          "circle_id": 2,
+          "circle_name": "Dévops"
+        }
+      ]
     }
   ]
 }
@@ -1841,66 +1793,25 @@ _Get a single report from Organization :_
 ```json
 {
   "primary_keys": ["report_id"],
+  "occurences": 1,
   "objects": [
     {
       "report_id": 1,
-      "circle_id": 1,
-      "report_type": "Triage",
-      "created_at": "2000-01-01T01:01:01",
+      "circle_id": 2,
+      "report_type": "Gouvernance",
+      "created_at": "2018-01-19T10:01:21.530235",
       "author_id": 3525167,
-      "content": "blah blah"
+      "content": "\n\n### Ordre du jour:\nblah blah\n\n\n  ",
+      "modified_at": null,
+      "modified_by": null,
+      "circle": [
+        {
+          "circle_id": 2,
+          "circle_name": "Dévops"
+        }
+      ]
     }
-  ],
-  "occurences": 1
-}
-```
-
----
-
-#### Reports - Update a single report
-
-![put](https://i.imgur.com/LrJWD3J.png)
-
-_Update a single report from Organization :_
-
-`/api/reports/:report_id`
-
-#### Inputs
-
-| Name        | Type   | Description                                                                 |
-| ----------- | ------ | --------------------------------------------------------------------------- |
-| circle_id   | int    | Id associate to circle.                                                     |
-| report_type | string | Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
-| author_id   | int    | Id of authenticated user                                                    |
-| content     | string | Meeting content                                                             |
-
-#### Example
-
-```json
-{
-  "type": "triage",
-  "circle_id": "1",
-  "author_id": 3525167,
-  "content": "blah blah"
-}
-```
-
-#### Response
-
-```json
-{
-  "primary_keys": ["report_id"],
-  "objects": [
-    {
-      "report_id": 1,
-      "circle_id": 1,
-      "report_type": "Triage",
-      "created_at": "2000-01-01T01:01:01",
-      "author_id": 3525167,
-      "content": "blah blah"
-    }
-  ],
-  "occurences": 1
+  ]
 }
 ```
 
@@ -1939,17 +1850,83 @@ _Create a single report for Kozea :_
 ```json
 {
   "primary_keys": ["report_id"],
+  "occurences": 1,
   "objects": [
     {
       "report_id": 1,
-      "circle_id": 1,
-      "report_type": "Triage",
-      "created_at": "2000-01-01T01:01:01",
+      "circle_id": 2,
+      "report_type": "Gouvernance",
+      "created_at": "2018-01-19T10:01:21.530235",
       "author_id": 3525167,
-      "content": "blah blah"
+      "content": "blah blah",
+      "modified_at": null,
+      "modified_by": null,
+      "circle": [
+        {
+          "circle_id": 2,
+          "circle_name": "Dévops"
+        }
+      ]
     }
-  ],
-  "occurences": 1
+  ]
+}
+```
+
+---
+
+#### Reports - Patch a single report
+
+\[Patch\]
+
+_Patch a single report from Organization :_
+
+`/api/report/:role_id`
+
+#### Inputs
+
+One or several inputs can be sent
+
+| Name        | Type   | Description                                                                 |
+| ----------- | ------ | --------------------------------------------------------------------------- |
+| circle_id   | int    | Id associate to circle.                                                     |
+| report_type | string | Indicates the type of the meeting. Can be either `Gouvernance` or `Triage`. |
+| author_id   | int    | Id of authenticated user                                                    |
+| content     | string | Meeting content                                                             |
+| modified_by | int    | Id of authenticated user                                                    |
+
+#### Example
+
+```json
+{
+  "modified_by": "25310926",
+  "content": "NEW CONTENT"
+}
+```
+
+#### Response
+
+```json
+{
+  "primary_keys": ["report_id"],
+  "occurences": 1,
+  "objects": [
+    {
+      "report_id": 1,
+      "circle_id": 2,
+      "report_type": "Gouvernance",
+      "created_at": "2018-01-19T10:01:21.530235",
+      "author_id": 3525167,
+      "content": "NEW CONTENT",
+      "modified_at": "2018-01-19T10:32:13.123541",
+      "modified_by": 3525167,
+      "circle": [
+        {
+          "circle_id": 2,
+          "circle_name": "Dévops"
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -1975,7 +1952,15 @@ _Delete a single report from Organization :_
       "report_type": "Triage",
       "created_at": "2000-01-01T01:01:01",
       "author_id": 3525167,
-      "content": "blah blah"
+      "content": "blah blah",
+      "modified_at": "2018-01-19T10:32:13.123541",
+      "modified_by": 3525167,
+      "circle": [
+        {
+          "circle_id": 2,
+          "circle_name": "Dévops"
+        }
+      ]
     }
   ],
   "occurences": 1
