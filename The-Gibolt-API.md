@@ -1921,3 +1921,203 @@ _Delete a single report from Organization :_
 ---
 
 ---
+
+### Items
+
+#### Items - List items
+
+![get](https://i.imgur.com/19sGqFi.png)
+
+_List all items from Organization :_
+
+`/api/items`  
+`/api/items?role_id=1`
+
+#### Parameters (not mandatory)
+
+| Name    | Type | Description |
+| ------- | ---- | ----------- |
+| role_id | int  | Role id     |
+
+#### Response
+
+```json
+{
+  "primary_keys": ["item_id"],
+  "occurences": 4,
+  "objects": [
+    {
+      "item_id": 1,
+      "role_id": 1,
+      "item_type": "checklist",
+      "content": "Action 1"
+    },
+    {
+      "item_id": 2,
+      "role_id": 1,
+      "item_type": "indicator",
+      "content": "Indicateur 1"
+    },
+    {
+      "item_id": 3,
+      "role_id": 2,
+      "item_type": "checklist",
+      "content": "Action 2"
+    },
+    {
+      "item_id": 4,
+      "role_id": 2,
+      "item_type": "indicator",
+      "content": "Indicateur 2"
+    }
+  ]
+}
+```
+
+---
+
+#### Items - Get a single item
+
+![get](https://i.imgur.com/19sGqFi.png)
+
+_Get a single item from Organization :_
+
+`/api/items/:item_id`
+
+#### Response
+
+```json
+{
+  "primary_keys": ["item_id"],
+  "objects": [
+    {
+      "item_id": 1,
+      "role_id": 1,
+      "item_type": "checklist",
+      "content": "Action 1"
+    }
+  ],
+  "occurences": 1
+}
+```
+
+---
+
+#### Items - Update a single item
+
+![put](https://i.imgur.com/LrJWD3J.png)
+
+_Update a single item for a Role :_
+
+`/api/item/:item_id`
+
+#### Inputs
+
+| Name      | Type   | Description                                                               |
+| --------- | ------ | ------------------------------------------------------------------------- |
+| role_id   | int    | Role id                                                                   |
+| item_type | string | Indicates the type of the item. Can be either `checklist` or `indicator`. |
+| content   | string | Item content                                                              |
+
+#### Example
+
+```json
+{
+  "role_id": 1,
+  "item_type": "checklist",
+  "content": "Action 10"
+}
+```
+
+#### Response
+
+```json
+{
+  "primary_keys": ["item_id"],
+  "objects": [
+    {
+      "item_id": 1,
+      "role_id": 1,
+      "item_type": "checklist",
+      "content": "Action 10"
+    }
+  ],
+  "occurences": 1
+}
+```
+
+---
+
+#### Item - Create a single item
+
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Create a single item for a Role :_
+
+`/api/items`
+
+#### Inputs
+
+| Name      | Type   | Description                                                               |
+| --------- | ------ | ------------------------------------------------------------------------- |
+| role_id   | int    | Role id                                                                   |
+| item_type | string | Indicates the type of the item. Can be either `checklist` or `indicator`. |
+| content   | string | Item content                                                              |
+
+#### Example
+
+```json
+{
+  "role_id": 2,
+  "item_type": "checklist",
+  "content": "Action 100"
+}
+```
+
+#### Response
+
+```json
+{
+  "primary_keys": ["item_id"],
+  "objects": [
+    {
+      "item_id": 10,
+      "role_id": 2,
+      "item_type": "checklist",
+      "content": "Action 100"
+    }
+  ],
+  "occurences": 1
+}
+```
+
+---
+
+#### Item - Delete a single item
+
+![delete](https://i.imgur.com/K6P14hF.png)
+
+_Delete a single itrm from Organization :_
+
+`/api/item/:item_id`
+
+#### Response
+
+```json
+{
+  "primary_keys": ["item_id"],
+  "objects": [
+    {
+      "item_id": 10,
+      "role_id": 2,
+      "item_type": "checklist",
+      "content": "Action 100"
+    }
+  ],
+  "occurences": 1
+}
+```
+
+---
+
+---
