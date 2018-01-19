@@ -56,6 +56,12 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [Update a single report](The-Gibolt-API#reports---update-a-single-report)
   * #### [Create a single report](The-Gibolt-API#reports---create-a-single-report)
   * #### [Delete a single report](The-Gibolt-API#reports---delete-a-single-report)
+* ### [Items](The-Gibolt-API#items-1)
+  * #### [List items](The-Gibolt-API#items---list-items)
+  * #### [Get a single item](The-Gibolt-API#items---get-a-single-item)
+  * #### [Update a single item](The-Gibolt-API#items---update-a-single-item)
+  * #### [Create a single item](The-Gibolt-API#items---create-a-single-item)
+  * #### [Delete a single item](The-Gibolt-API#items---delete-a-single-item)
 
 ---
 
