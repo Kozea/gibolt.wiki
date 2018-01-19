@@ -47,6 +47,7 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [List roles](The-Gibolt-API#roles---list-roles)
   * #### [Get a single role](The-Gibolt-API#roles---get-a-single-role)
   * #### [Update a single role](The-Gibolt-API#roles---update-a-single-role)
+  * #### [Patch a single role](The-Gibolt-API#roles---patch-a-single-role)
   * #### [Create a single role](The-Gibolt-API#roles---create-a-single-role)
   * #### [Delete a single role](The-Gibolt-API#roles---delete-a-single-role)
 * ### [Reports](The-Gibolt-API#reports-1)
@@ -1468,6 +1469,13 @@ _Delete a single circle from Organization :_
 _List all roles from Organization :_
 
 `/api/roles`
+`/api/roles?circle_id=1`
+
+#### Parameters (not mandatory)
+
+| Name      | Type    | Description  |
+| --------- | ------- | ------------ |
+| circle_id | integer | Id of circle |
 
 #### Response
 
@@ -1530,6 +1538,61 @@ _Update a single role from Organization :_
 `/api/roles/:role_id`
 
 #### Inputs
+
+| Name                  | Type   | Description                 |
+| --------------------- | ------ | --------------------------- |
+| role_name             | string | Name of the role.           |
+| circle_id             | int    | Id of circle.               |
+| user_id               | int    | Id of the user.             |
+| role_purpose          | string | Purpose of the role.        |
+| role_domain           | string | Domain of the role.         |
+| role_accountabilities | string | Accountability of the role. |
+
+#### Example
+
+```json
+{
+  "role_name": "dev",
+  "user_id": "25310926",
+  "role_purpose": "purpose",
+  "role_domain": "domain",
+  "role_accountabilities": "accountabilities"
+}
+```
+
+#### Response
+
+```json
+{
+  "primary_keys": ["role_id"],
+  "objects": [
+    {
+      "role_id": 1,
+      "user_id": 25310926,
+      "circle_id": 1,
+      "role_name": "dev",
+      "role_purpose": "purpose",
+      "role_domain": "domain",
+      "role_accountabilities": "accountabilities"
+    }
+  ],
+  "occurences": 1
+}
+```
+
+---
+
+#### Roles - Patch a single role
+
+\[Patch\]
+
+_Patch a single role from Organization :_
+
+`/api/roles/:role_id`
+
+#### Inputs
+
+One or several inputs can be sent
 
 | Name                  | Type   | Description                 |
 | --------------------- | ------ | --------------------------- |
