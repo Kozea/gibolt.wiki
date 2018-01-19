@@ -1200,29 +1200,50 @@ _List all circles from Organization :_
 ```json
 {
   "primary_keys": ["circle_id"],
-  "occurences": 1,
+  "occurences": 2,
   "objects": [
     {
       "circle_id": 1,
-      "circle_name": "devops",
-      "circle_purpose": "purpose",
-      "circle_domain": "domain",
-      "circle_accountabilities": "accoutabilitruc",
+      "parent_circle_id": null,
+      "circle_name": "1er cercle",
+      "circle_purpose": "1er cercle",
+      "circle_domain": "1er cercle",
+      "circle_accountabilities": "1er cercle\n",
+      "is_active": true,
       "roles": [
         {
           "role_id": 1,
-          "role_name": "Premier Lien",
-          "user_name": "SamR1"
-        },
+          "user_id": 1,
+          "role_name": "Premier lien"
+        }
+      ],
+      "circle_milestones": []
+    },
+    {
+      "circle_id": 2,
+      "parent_circle_id": 1,
+      "circle_name": "Dévops",
+      "circle_purpose": "Dévops",
+      "circle_domain": "Dévops",
+      "circle_accountabilities": "Dévops\n",
+      "is_active": true,
+      "roles": [
         {
           "role_id": 2,
-          "role_name": "Second Lien",
-          "user_name": "SamR1"
+          "user_id": 3,
+          "role_name": "Premier lien"
+        }
+      ],
+      "circle_milestones": [
+        {
+          "circle_id": 2,
+          "milestone_number": 1,
+          "repo_name": "musical-robot"
         },
         {
-          "role_id": 3,
-          "role_name": "Secrétaire",
-          "user_name": "SamR1"
+          "circle_id": 2,
+          "milestone_number": 3,
+          "repo_name": "musical-robot"
         }
       ]
     }
@@ -1247,26 +1268,30 @@ _Get a single circle from Organization :_
   "primary_keys": ["circle_id"],
   "objects": [
     {
-      "circle_id": 1,
-      "circle_name": "devops",
-      "circle_purpose": "purpose",
-      "circle_domain": "domain",
-      "circle_accountabilities": "accoutabilities",
+      "circle_id": 2,
+      "parent_circle_id": 1,
+      "circle_name": "Dévops",
+      "circle_purpose": "Dévops",
+      "circle_domain": "Dévops",
+      "circle_accountabilities": "Dévops\n",
+      "is_active": true,
       "roles": [
         {
-          "role_id": 1,
-          "role_name": "Premier Lien",
-          "user_name": "SamR1"
-        },
-        {
           "role_id": 2,
-          "role_name": "Second Lien",
-          "user_name": "SamR1"
+          "user_id": 3,
+          "role_name": "Premier lien"
+        }
+      ],
+      "circle_milestones": [
+        {
+          "circle_id": 2,
+          "milestone_number": 1,
+          "repo_name": "musical-robot"
         },
         {
-          "role_id": 3,
-          "role_name": "Secrétaire",
-          "user_name": "SamR1"
+          "circle_id": 2,
+          "milestone_number": 3,
+          "repo_name": "musical-robot"
         }
       ]
     }
@@ -1320,7 +1345,8 @@ _Update a single circle from Organization :_
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
       "circle_domain": "Support informatique interne.",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-      "roles": []
+      "roles": [],
+      "circle_milestones": []
     }
   ],
   "occurences": 1
@@ -1372,7 +1398,8 @@ _Create a single circle for Kozea :_
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
       "circle_domain": "Support informatique interne.",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
-      "roles": []
+      "roles": [],
+      "circle_milestones": []
     }
   ],
   "occurences": 1
@@ -1396,26 +1423,30 @@ _Delete a single circle from Organization :_
   "primary_keys": ["circle_id"],
   "objects": [
     {
-      "circle_id": 1,
-      "circle_name": "devops2",
-      "circle_purpose": "purpose2",
-      "circle_domain": "domain2",
-      "circle_accountabilities": "accountabilitititititites",
+      "circle_id": 2,
+      "parent_circle_id": 1,
+      "circle_name": "Dévops",
+      "circle_purpose": "Dévops",
+      "circle_domain": "Dévops",
+      "circle_accountabilities": "Dévops\n",
+      "is_active": true,
       "roles": [
         {
-          "role_id": 1,
-          "role_name": "Premier Lien",
-          "user_name": "SamR1"
-        },
-        {
           "role_id": 2,
-          "role_name": "Second Lien",
-          "user_name": "SamR1"
+          "user_id": 3,
+          "role_name": "Premier lien"
+        }
+      ],
+      "circle_milestones": [
+        {
+          "circle_id": 2,
+          "milestone_number": 1,
+          "repo_name": "musical-robot"
         },
         {
-          "role_id": 3,
-          "role_name": "Secrétaire",
-          "user_name": "SamR1"
+          "circle_id": 2,
+          "milestone_number": 3,
+          "repo_name": "musical-robot"
         }
       ]
     }
