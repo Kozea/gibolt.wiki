@@ -395,6 +395,7 @@ _List all tickets for the authenticated user from Organization :_
       "milestone_number": 5,
       "milestone_title":
         "Une version permettant de gérer certains concepts de l'holacratie est en production",
+      "milestone_state": "open",
       "nb_comments": 1,
       "pull_request": null,
       "repo_name": "gibolt",
