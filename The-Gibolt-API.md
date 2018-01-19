@@ -43,6 +43,8 @@ All API access from the https://giboltapi.kozea.fr. All data is sent and receive
   * #### [Update a single circle](The-Gibolt-API#circles---update-a-single-circle)
   * #### [Create a single circle](The-Gibolt-API#circles---create-a-single-circle)
   * #### [Delete a single circle](The-Gibolt-API#circles---delete-a-single-circle)
+* ### [Milestones-circles](The-Gibolt-API#milestones-1)
+  * #### [Update circles associated to a milestone](The-Gibolt-API#milestones---update-circles-associated-to-a-milestone)
 * ### [Roles](The-Gibolt-API#roles-1)
   * #### [List roles](The-Gibolt-API#roles---list-roles)
   * #### [Get a single role](The-Gibolt-API#roles---get-a-single-role)
@@ -1459,6 +1461,62 @@ _Delete a single circle from Organization :_
     }
   ],
   "occurences": 1
+}
+```
+
+---
+
+---
+
+### Milestones-circles
+
+#### Milestones-circles - Update circles associated to a milestone
+
+![post](https://i.imgur.com/NtGNajW.png)
+
+_Add and/or remove circles - milestones associations for Organization :_
+
+`/api/milestone_circles/:milestone_number`
+
+#### Parameters
+
+| Name             | Type    | Description      |
+| ---------------- | ------- | ---------------- |
+| circle_id        | integer | Circle id        |
+| milestone_number | integer | Milestone number |
+| repo_name        | string  | Respository name |
+
+If an existing milestone in database is not in the paylaod, it will be deleted.
+
+#### Example
+
+```json
+[
+  {
+    "circle_id": 1,
+    "milestone_number": 13,
+    "repo_name": "musical-robot"
+  }
+]
+```
+
+#### Response
+
+* code 200
+
+```json
+{
+  "status": "success",
+  "message": "Milestone_circle update successful."
+}
+```
+
+* code 400
+
+```json
+{
+  "status": "error",
+  "message": "Error during Milestone_circle table update."
 }
 ```
 
