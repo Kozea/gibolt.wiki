@@ -1,2 +1,2 @@
-![Database schema](https://lh6.googleusercontent.com/ucqPoKmfOP-S6mwIyskcGgGxVjl-DdZ6jadjyLDt4wzRWTL4F2pjYFN5u8yDbhuiJ1dvp7Q9pZk4ZvifvhQK=w1920-h943)
-(editable version (w/ [yEd](https://www.yworks.com/products/yed)) : [modèle_données.graphml](https://drive.google.com/drive/folders/1wDcHPnSbQVdX4iWABm5tLsb17Cle8TQx)) 
+![Database schema](https://user-images.githubusercontent.com/3525167/37899543-1eaec034-30ec-11e8-9399-c370aa3ef197.png)
+(version Gibolt: [PR #145](https://github.com/Kozea/gibolt/pull/145))
