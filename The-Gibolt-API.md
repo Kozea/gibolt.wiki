@@ -1214,45 +1214,290 @@ _List all circles from Organization :_
     {
       "circle_id": 1,
       "parent_circle_id": null,
-      "circle_name": "1er cercle",
-      "circle_purpose": "1er cercle",
-      "circle_domain": "1er cercle",
-      "circle_accountabilities": "1er cercle\n",
+      "label_id": 9,
+      "circle_name": "1er Cercle",
+      "circle_purpose": "",
+      "circle_domain": "Kozea",
+      "circle_accountabilities": "A définir\n",
       "is_active": true,
-      "roles": [
+      "circle_parent": [],
+      "circle_children": [
         {
-          "role_id": 1,
-          "user_id": 1,
-          "role_name": "Premier lien"
+          "circle_id": 2,
+          "parent_circle_id": 1,
+          "label_id": 10,
+          "circle_name": "Dévops",
+          "circle_purpose":
+            "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+          "circle_domain":
+            "Support informatique interne  Entretien et gestion de parc informatique  Extraction de données  Réalisation de produits  Expertise, excellence et innovation technique  Ingénierie informatique.",
+          "circle_accountabilities": "\n",
+          "is_active": true,
+          "roles": [
+            {
+              "role_id": 10,
+              "circle_id": 2,
+              "role_name": "Administration système ",
+              "role_purpose":
+                "Maintenir les serveurs dans un état fonctionnel suffisant en dehors des heures ouvrées",
+              "role_domain": "Serveurs.",
+              "role_accountabilities":
+                "Assurer la mise en production des services.\nAssurer la sécurité des services.\nAssurer la continuité des services.\nAssurer la disponibilité des services.\nAssurer la performance des services.\n",
+              "is_active": true,
+              "role_type": "assigned",
+              "duration": null,
+              "role_focuses": [
+                {
+                  "role_focus_id": 9,
+                  "role_id": 10,
+                  "focus_name": "Jour",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 9,
+                      "role_focus_id": 9,
+                      "user_id": 3,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": [
+                    {
+                      "item_id": 3,
+                      "role_focus_id": 9,
+                      "item_type": "checklist",
+                      "content":
+                        "Mettre à jour les serveurs toutes les semaines"
+                    }
+                  ]
+                },
+                {
+                  "role_focus_id": 10,
+                  "role_id": 10,
+                  "focus_name": "Astreinte",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 10,
+                      "role_focus_id": 10,
+                      "user_id": 2,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": []
+                }
+              ]
+            },
+            {
+              "role_id": 17,
+              "circle_id": 2,
+              "role_name": "Premier lien",
+              "role_purpose":
+                "Le Premier Lien porte la Raison d’Être de l’ensemble du Cercle.",
+              "role_domain": "Affectation des Rôles du Cercle.",
+              "role_accountabilities":
+                "- Structurer la Gouvernance du Cercle pour manifester sa Raison d’Être et mettre en œuvre ses Redevabilités.\n- Affecter des Associés aux Rôles du Cercle ; suivre l’adéquation entre les Rôles et les Associés qui y sont affectés ; offrir du feedback pour améliorer cette adéquation ; et réaffecter les Rôles à d’autres Associés au besoin pour obtenir une meilleure adéquation.\n- Répartir les ressources disponibles du Cercle sur les différents Projets et/ou Rôles.\n- Établir des priorités et des Stratégies pour le Cercle.\n- Définir des indicateurs pour le Cercle.\n- Éliminer au sein du Cercle les contraintes sur la mise en œuvre de la Raison d’Être et des Redevabilités du Super-Cercle\nLe Premier Lien porte également tous les Domaines et Redevabilités du Cercle qui ne sont pas délégués au sein du Cercle.\n",
+              "is_active": true,
+              "role_type": "leadlink",
+              "duration": null,
+              "role_focuses": [
+                {
+                  "role_focus_id": 17,
+                  "role_id": 17,
+                  "focus_name": "",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 17,
+                      "role_focus_id": 17,
+                      "user_id": 2,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": []
+                }
+              ]
+            }
+          ]
         }
       ],
-      "circle_milestones": []
+      "roles": [
+        {
+          "role_id": 84,
+          "circle_id": 1,
+          "role_name": "Premier lien",
+          "role_purpose":
+            "Le Premier Lien porte la Raison d’Être de l’ensemble du Cercle.",
+          "role_domain": "Affectation des Rôles du Cercle.",
+          "role_accountabilities":
+            "- Structurer la Gouvernance du Cercle pour manifester sa Raison d’Être et mettre en œuvre ses Redevabilités.\n- Affecter des Associés aux Rôles du Cercle ; suivre l’adéquation entre les Rôles et les Associés qui y sont affectés ; offrir du feedback pour améliorer cette adéquation ; et réaffecter les Rôles à d’autres Associés au besoin pour obtenir une meilleure adéquation.\n- Répartir les ressources disponibles du Cercle sur les différents Projets et/ou Rôles.\n- Établir des priorités et des Stratégies pour le Cercle.\n- Définir des indicateurs pour le Cercle.\n- Éliminer au sein du Cercle les contraintes sur la mise en œuvre de la Raison d’Être et des Redevabilités du Super-Cercle\nLe Premier Lien porte également tous les Domaines et Redevabilités du Cercle qui ne sont pas délégués au sein du Cercle.",
+          "is_active": true,
+          "role_type": null,
+          "duration": null,
+          "role_focuses": [
+            {
+              "role_focus_id": 84,
+              "role_id": 84,
+              "focus_name": "",
+              "role_focus_users": [
+                {
+                  "role_focus_user_id": 84,
+                  "role_focus_id": 84,
+                  "user_id": 1,
+                  "start_date": null,
+                  "end_date": null
+                }
+              ],
+              "items": [
+                {
+                  "item_id": 22,
+                  "role_focus_id": 84,
+                  "item_type": "checklist",
+                  "content": "Assignation des rôles vacants"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "circle_milestones": [
+        {
+          "circle_id": 1,
+          "milestone_number": 64,
+          "repo_name": "kozea",
+          "is_active": true
+        }
+      ],
+      "label": [
+        {
+          "label_id": 9,
+          "label_type": "circle",
+          "text": "1er cercle",
+          "color": "#1a1b31"
+        }
+      ]
     },
     {
       "circle_id": 2,
       "parent_circle_id": 1,
+      "label_id": 10,
       "circle_name": "Dévops",
-      "circle_purpose": "Dévops",
-      "circle_domain": "Dévops",
-      "circle_accountabilities": "Dévops\n",
+      "circle_purpose":
+        "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+      "circle_domain":
+        "Support informatique interne  Entretien et gestion de parc informatique  Extraction de données  Réalisation de produits  Expertise, excellence et innovation technique  Ingénierie informatique.",
+      "circle_accountabilities": "\n",
       "is_active": true,
+      "circle_parent": [
+        {
+          "circle_id": 1,
+          "parent_circle_id": null,
+          "label_id": 9,
+          "circle_name": "1er Cercle",
+          "circle_purpose": "",
+          "circle_domain": "Kozea",
+          "circle_accountabilities": "A définir\n",
+          "is_active": true
+        }
+      ],
+      "circle_children": [],
       "roles": [
         {
-          "role_id": 2,
-          "user_id": 3,
-          "role_name": "Premier lien"
+          "role_id": 10,
+          "circle_id": 2,
+          "role_name": "Administration système ",
+          "role_purpose":
+            "Maintenir les serveurs dans un état fonctionnel suffisant en dehors des heures ouvrées",
+          "role_domain": "Serveurs.",
+          "role_accountabilities":
+            "Assurer la mise en production des services.\nAssurer la sécurité des services.\nAssurer la continuité des services.\nAssurer la disponibilité des services.\nAssurer la performance des services.\n",
+          "is_active": true,
+          "role_type": "assigned",
+          "duration": null,
+          "role_focuses": [
+            {
+              "role_focus_id": 9,
+              "role_id": 10,
+              "focus_name": "Jour",
+              "role_focus_users": [
+                {
+                  "role_focus_user_id": 9,
+                  "role_focus_id": 9,
+                  "user_id": 3,
+                  "start_date": null,
+                  "end_date": null
+                }
+              ],
+              "items": [
+                {
+                  "item_id": 3,
+                  "role_focus_id": 9,
+                  "item_type": "checklist",
+                  "content": "Mettre à jour les serveurs toutes les semaines"
+                }
+              ]
+            },
+            {
+              "role_focus_id": 10,
+              "role_id": 10,
+              "focus_name": "Astreinte",
+              "role_focus_users": [
+                {
+                  "role_focus_user_id": 10,
+                  "role_focus_id": 10,
+                  "user_id": 2,
+                  "start_date": null,
+                  "end_date": null
+                }
+              ],
+              "items": []
+            }
+          ]
+        },
+        {
+          "role_id": 17,
+          "circle_id": 2,
+          "role_name": "Premier lien",
+          "role_purpose":
+            "Le Premier Lien porte la Raison d’Être de l’ensemble du Cercle.",
+          "role_domain": "Affectation des Rôles du Cercle.",
+          "role_accountabilities":
+            "- Structurer la Gouvernance du Cercle pour manifester sa Raison d’Être et mettre en œuvre ses Redevabilités.\n- Affecter des Associés aux Rôles du Cercle ; suivre l’adéquation entre les Rôles et les Associés qui y sont affectés ; offrir du feedback pour améliorer cette adéquation ; et réaffecter les Rôles à d’autres Associés au besoin pour obtenir une meilleure adéquation.\n- Répartir les ressources disponibles du Cercle sur les différents Projets et/ou Rôles.\n- Établir des priorités et des Stratégies pour le Cercle.\n- Définir des indicateurs pour le Cercle.\n- Éliminer au sein du Cercle les contraintes sur la mise en œuvre de la Raison d’Être et des Redevabilités du Super-Cercle\nLe Premier Lien porte également tous les Domaines et Redevabilités du Cercle qui ne sont pas délégués au sein du Cercle.\n",
+          "is_active": true,
+          "role_type": "leadlink",
+          "duration": null,
+          "role_focuses": [
+            {
+              "role_focus_id": 17,
+              "role_id": 17,
+              "focus_name": "",
+              "role_focus_users": [
+                {
+                  "role_focus_user_id": 17,
+                  "role_focus_id": 17,
+                  "user_id": 2,
+                  "start_date": null,
+                  "end_date": null
+                }
+              ],
+              "items": []
+            }
+          ]
         }
       ],
       "circle_milestones": [
         {
           "circle_id": 2,
-          "milestone_number": 1,
-          "repo_name": "musical-robot"
-        },
+          "milestone_number": 11,
+          "repo_name": "gibolt",
+          "is_active": true
+        }
+      ],
+      "label": [
         {
-          "circle_id": 2,
-          "milestone_number": 3,
-          "repo_name": "musical-robot"
+          "label_id": 10,
+          "label_type": "circle",
+          "text": "Dévops",
+          "color": "#6e6186"
         }
       ]
     }
@@ -1275,37 +1520,174 @@ _Get a single circle from Organization :_
 ```json
 {
   "primary_keys": ["circle_id"],
+  "occurences": 1,
   "objects": [
     {
-      "circle_id": 2,
-      "parent_circle_id": 1,
-      "circle_name": "Dévops",
-      "circle_purpose": "Dévops",
-      "circle_domain": "Dévops",
-      "circle_accountabilities": "Dévops\n",
+      "circle_id": 1,
+      "parent_circle_id": null,
+      "label_id": 9,
+      "circle_name": "1er Cercle",
+      "circle_purpose": "",
+      "circle_domain": "Kozea",
+      "circle_accountabilities": "A définir\n",
       "is_active": true,
+      "circle_parent": [],
+      "circle_children": [
+        {
+          "circle_id": 2,
+          "parent_circle_id": 1,
+          "label_id": 10,
+          "circle_name": "Dévops",
+          "circle_purpose":
+            "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
+          "circle_domain":
+            "Support informatique interne  Entretien et gestion de parc informatique  Extraction de données  Réalisation de produits  Expertise, excellence et innovation technique  Ingénierie informatique.",
+          "circle_accountabilities": "\n",
+          "is_active": true,
+          "roles": [
+            {
+              "role_id": 10,
+              "circle_id": 2,
+              "role_name": "Administration système ",
+              "role_purpose":
+                "Maintenir les serveurs dans un état fonctionnel suffisant en dehors des heures ouvrées",
+              "role_domain": "Serveurs.",
+              "role_accountabilities":
+                "Assurer la mise en production des services.\nAssurer la sécurité des services.\nAssurer la continuité des services.\nAssurer la disponibilité des services.\nAssurer la performance des services.\n",
+              "is_active": true,
+              "role_type": "assigned",
+              "duration": null,
+              "role_focuses": [
+                {
+                  "role_focus_id": 9,
+                  "role_id": 10,
+                  "focus_name": "Jour",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 9,
+                      "role_focus_id": 9,
+                      "user_id": 3,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": [
+                    {
+                      "item_id": 3,
+                      "role_focus_id": 9,
+                      "item_type": "checklist",
+                      "content":
+                        "Mettre à jour les serveurs toutes les semaines"
+                    }
+                  ]
+                },
+                {
+                  "role_focus_id": 10,
+                  "role_id": 10,
+                  "focus_name": "Astreinte",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 10,
+                      "role_focus_id": 10,
+                      "user_id": 2,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": []
+                }
+              ]
+            },
+            {
+              "role_id": 17,
+              "circle_id": 2,
+              "role_name": "Premier lien",
+              "role_purpose":
+                "Le Premier Lien porte la Raison d’Être de l’ensemble du Cercle.",
+              "role_domain": "Affectation des Rôles du Cercle.",
+              "role_accountabilities":
+                "- Structurer la Gouvernance du Cercle pour manifester sa Raison d’Être et mettre en œuvre ses Redevabilités.\n- Affecter des Associés aux Rôles du Cercle ; suivre l’adéquation entre les Rôles et les Associés qui y sont affectés ; offrir du feedback pour améliorer cette adéquation ; et réaffecter les Rôles à d’autres Associés au besoin pour obtenir une meilleure adéquation.\n- Répartir les ressources disponibles du Cercle sur les différents Projets et/ou Rôles.\n- Établir des priorités et des Stratégies pour le Cercle.\n- Définir des indicateurs pour le Cercle.\n- Éliminer au sein du Cercle les contraintes sur la mise en œuvre de la Raison d’Être et des Redevabilités du Super-Cercle\nLe Premier Lien porte également tous les Domaines et Redevabilités du Cercle qui ne sont pas délégués au sein du Cercle.\n",
+              "is_active": true,
+              "role_type": "leadlink",
+              "duration": null,
+              "role_focuses": [
+                {
+                  "role_focus_id": 17,
+                  "role_id": 17,
+                  "focus_name": "",
+                  "role_focus_users": [
+                    {
+                      "role_focus_user_id": 17,
+                      "role_focus_id": 17,
+                      "user_id": 2,
+                      "start_date": null,
+                      "end_date": null
+                    }
+                  ],
+                  "items": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "roles": [
         {
-          "role_id": 2,
-          "user_id": 3,
-          "role_name": "Premier lien"
+          "role_id": 84,
+          "circle_id": 1,
+          "role_name": "Premier lien",
+          "role_purpose":
+            "Le Premier Lien porte la Raison d’Être de l’ensemble du Cercle.",
+          "role_domain": "Affectation des Rôles du Cercle.",
+          "role_accountabilities":
+            "- Structurer la Gouvernance du Cercle pour manifester sa Raison d’Être et mettre en œuvre ses Redevabilités.\n- Affecter des Associés aux Rôles du Cercle ; suivre l’adéquation entre les Rôles et les Associés qui y sont affectés ; offrir du feedback pour améliorer cette adéquation ; et réaffecter les Rôles à d’autres Associés au besoin pour obtenir une meilleure adéquation.\n- Répartir les ressources disponibles du Cercle sur les différents Projets et/ou Rôles.\n- Établir des priorités et des Stratégies pour le Cercle.\n- Définir des indicateurs pour le Cercle.\n- Éliminer au sein du Cercle les contraintes sur la mise en œuvre de la Raison d’Être et des Redevabilités du Super-Cercle\nLe Premier Lien porte également tous les Domaines et Redevabilités du Cercle qui ne sont pas délégués au sein du Cercle.",
+          "is_active": true,
+          "role_type": null,
+          "duration": null,
+          "role_focuses": [
+            {
+              "role_focus_id": 84,
+              "role_id": 84,
+              "focus_name": "",
+              "role_focus_users": [
+                {
+                  "role_focus_user_id": 84,
+                  "role_focus_id": 84,
+                  "user_id": 1,
+                  "start_date": null,
+                  "end_date": null
+                }
+              ],
+              "items": [
+                {
+                  "item_id": 22,
+                  "role_focus_id": 84,
+                  "item_type": "checklist",
+                  "content": "Assignation des rôles vacants"
+                }
+              ]
+            }
+          ]
         }
       ],
       "circle_milestones": [
         {
-          "circle_id": 2,
-          "milestone_number": 1,
-          "repo_name": "musical-robot"
-        },
+          "circle_id": 1,
+          "milestone_number": 64,
+          "repo_name": "kozea",
+          "is_active": true
+        }
+      ],
+      "label": [
         {
-          "circle_id": 2,
-          "milestone_number": 3,
-          "repo_name": "musical-robot"
+          "label_id": 9,
+          "label_type": "circle",
+          "text": "1er cercle",
+          "color": "#1a1b31"
         }
       ]
     }
-  ],
-  "occurences": 1
+  ]
 }
 ```
 
@@ -1354,8 +1736,19 @@ _Update a single circle from Organization :_
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
       "circle_domain": "Support informatique interne.",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+      "is_active": true,
+      "circle_parent": [],
+      "circle_children": [],
       "roles": [],
-      "circle_milestones": []
+      "circle_milestones": [],
+      "label": [
+        {
+          "label_id": 9,
+          "label_type": "circle",
+          "text": "1er cercle",
+          "color": "#1a1b31"
+        }
+      ]
     }
   ],
   "occurences": 1
@@ -1401,14 +1794,27 @@ _Create a single circle for Kozea :_
   "primary_keys": ["circle_id"],
   "objects": [
     {
-      "circle_id": 1,
+      "circle_id": 5,
+      "parent_circle_id": null,
+      "label_id": 14,
       "circle_name": "DevOp's",
       "circle_purpose":
         "Apporter les solutions techniques aux problèmes qu’on peut nous proposer.",
-      "circle_domain": "Support informatique interne.",
+      "circle_domain": "Support informatique interne",
       "circle_accountabilities": "Fournir : Assistance à l’outil informatique.",
+      "is_active": true,
+      "circle_parent": [],
+      "circle_children": [],
       "roles": [],
-      "circle_milestones": []
+      "circle_milestones": [],
+      "label": [
+        {
+          "label_id": 14,
+          "label_type": "circle",
+          "text": "Test",
+          "color": "#ff0000"
+        }
+      ]
     }
   ],
   "occurences": 1
