@@ -1,2 +1,2 @@
-![Database schema](https://user-images.githubusercontent.com/3525167/37899543-1eaec034-30ec-11e8-9399-c370aa3ef197.png)
-(version Gibolt: [PR #145](https://github.com/Kozea/gibolt/pull/145))
+![capture du 2018-03-28 11-36-28](https://user-images.githubusercontent.com/3525167/38021166-7493b2a2-327c-11e8-8e13-521a71b7e13f.png)
+(version Gibolt: [PR #146](https://github.com/Kozea/gibolt/pull/146))
